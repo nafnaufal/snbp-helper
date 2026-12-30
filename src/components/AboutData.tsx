@@ -82,7 +82,7 @@ export function AboutData() {
               <li>Belum ada data keikutsertaan {formatInt(c.ptkinUnconfirmed)} PTKIN di SNBP 2027.</li>
             )}
             {accredNotes.length > 0 && <li>Akreditasi: {accredNotes.join(', ')}.</li>}
-            <li>Tidak perlu akun. Pilihan prodi dan centang jadwal hanya disimpan di browsermu.</li>
+            <li>Tidak perlu akun. Pilihan prodi dan sekolah hanya disimpan di browsermu.</li>
           </ul>
         </Block>
       </div>

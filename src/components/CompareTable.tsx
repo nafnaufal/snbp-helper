@@ -332,8 +332,11 @@ export function CompareTable({ selected }: { selected: Program[] }) {
                   <p className="text-[13px] text-muted">{row.label}</p>
                   <div className="mt-2 grid gap-3">
                     {selected.map((p, idx) => (
-                      <div key={p.id} className="grid grid-cols-[14px_1fr] gap-2">
-                        <SeriesMark s={SERIES[idx]} size={8} className="mt-2" />
+                      <div key={p.id} className="grid grid-cols-[5rem_1fr] gap-3">
+                        <span className="flex min-w-0 items-center gap-1.5 self-start pt-0.5 text-[13px] text-muted">
+                          <SeriesMark s={SERIES[idx]} size={8} />
+                          <span className="truncate">{uniShortOf(p)}</span>
+                        </span>
                         <div className="min-w-0">{row.render(p)}</div>
                       </div>
                     ))}

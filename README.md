@@ -53,6 +53,6 @@ Memperbarui data nanti cukup `npm run d1:remote`. Cache edge habis sendiri dalam
 - `src/components/` — komponen UI. `Workbench` memegang pilihan prodi; pilihan disimpan di URL (`?p=1316,317`) sehingga perbandingan bisa dibagikan.
 - `src/lib/` — tipe data, klien API, formatter, dan helper prodi.
 
-Centang jadwal, provinsi, dan sekolah yang dipilih disimpan di `localStorage` peramban saja.
+Provinsi dan sekolah yang dipilih disimpan di `localStorage` peramban saja.
 
 Bukan layanan resmi SNPMB.

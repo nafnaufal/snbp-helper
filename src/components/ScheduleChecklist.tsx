@@ -6,7 +6,6 @@ import { useMeta } from '@/lib/useMeta';
 import { formatDateRange, parseIsoDate } from '@/lib/format';
 import { LoadingBlock, SourceLink, cx } from './ui';
 
-const STORAGE_KEY = 'banding_snbp_schedule_v1';
 type Track = 'snbp' | 'snbt' | 'umum';
 type Filter = 'all' | 'snbp' | 'snbt';
 
@@ -26,6 +25,7 @@ function classify(item: ScheduleItem): Track {
 
 const keyOf = (item: ScheduleItem, idx: number) => `${idx}|${item.stage ?? ''}|${item.starts_on ?? ''}`;
 const TRACK_LABEL: Record<Track, string> = { snbp: 'SNBP', snbt: 'UTBK-SNBT', umum: '' };
+type Status = 'past' | 'now' | 'next';
 
 export function ScheduleSection() {
   const { meta } = useMeta();
@@ -33,7 +33,7 @@ export function ScheduleSection() {
   const source = meta.schedule.find((s) => s.source_url)?.source_url;
   return (
     <>
-      <ScheduleChecklist schedule={meta.schedule} />
+      <ScheduleList schedule={meta.schedule} />
       {source && (
         <p className="mt-4 text-[13px] text-muted">
           Jadwal dari <SourceLink href={source}>snpmb.id</SourceLink>. Bisa berubah, cek lagi menjelang tiap tahap.
@@ -43,37 +43,33 @@ export function ScheduleSection() {
   );
 }
 
-function ScheduleChecklist({ schedule }: { schedule: ScheduleItem[] }) {
-  const [checked, setChecked] = useState<Set<string>>(new Set());
+function StatusMark({ status }: { status: Status | null }) {
+  if (status === 'past')
+    return (
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" className="text-faint">
+        <circle cx="8" cy="8" r="7" fill="currentColor" />
+        <path d="M5 8.2l2 2 4-4.2" fill="none" stroke="white" strokeWidth="1.6" />
+      </svg>
+    );
+  if (status === 'now')
+    return (
+      <span className="relative block size-4" aria-hidden="true">
+        <span className="absolute inset-0 animate-ping rounded-full bg-accent/30" />
+        <span className="absolute inset-[3px] rounded-full bg-accent" />
+      </span>
+    );
+  return <span className="block size-4 rounded-full border-[1.5px] border-line-strong" aria-hidden="true" />;
+}
+
+function ScheduleList({ schedule }: { schedule: ScheduleItem[] }) {
   const [filter, setFilter] = useState<Filter>('all');
   const [today, setToday] = useState<Date | null>(null);
 
   useEffect(() => {
-    let saved: string[] = [];
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      const arr = raw ? JSON.parse(raw) : [];
-      if (Array.isArray(arr)) saved = arr.map(String);
-    } catch {}
     const now = new Date();
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- state hanya ada di peramban (localStorage, tanggal hari ini)
-    setChecked(new Set(saved));
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- tanggal hari ini hanya diketahui di peramban
     setToday(new Date(now.getFullYear(), now.getMonth(), now.getDate()));
   }, []);
-
-  const persist = (next: Set<string>) => {
-    setChecked(next);
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify([...next]));
-    } catch {}
-  };
-
-  const toggle = (key: string) => {
-    const next = new Set(checked);
-    if (next.has(key)) next.delete(key);
-    else next.add(key);
-    persist(next);
-  };
 
   // Catatan yang sama di banyak tahap cukup ditampilkan sekali di atas daftar.
   const noteCounts = new Map<string, number>();
@@ -81,12 +77,7 @@ function ScheduleChecklist({ schedule }: { schedule: ScheduleItem[] }) {
   const [commonNote, commonCount] = [...noteCounts].sort((a, b) => b[1] - a[1])[0] ?? [null, 0];
   const sharedNote = commonCount > 2 ? commonNote : null;
 
-  const entries = schedule.map((item, idx) => ({ item, key: keyOf(item, idx), track: classify(item) }));
-  const visible = entries.filter((e) => filter === 'all' || e.track === filter || e.track === 'umum');
-  const done = entries.filter((e) => checked.has(e.key)).length;
-  const pct = entries.length ? Math.round((done / entries.length) * 100) : 0;
-
-  const statusOf = (item: ScheduleItem) => {
+  const statusOf = (item: ScheduleItem): Status | null => {
     if (!today) return null;
     const s = parseIsoDate(item.starts_on);
     const e = parseIsoDate(item.ends_on || item.starts_on);
@@ -94,7 +85,11 @@ function ScheduleChecklist({ schedule }: { schedule: ScheduleItem[] }) {
     if (s <= today) return 'now';
     return 'next';
   };
-  const firstUpcoming = today ? visible.find((e) => statusOf(e.item) !== 'past')?.key : undefined;
+
+  const entries = schedule.map((item, idx) => ({ item, key: keyOf(item, idx), track: classify(item), status: statusOf(item) }));
+  const visible = entries.filter((e) => filter === 'all' || e.track === filter || e.track === 'umum');
+  const firstUpcoming = visible.find((e) => e.status === 'next')?.key;
+  const pastCount = visible.filter((e) => e.status === 'past').length;
 
   return (
     <div>
@@ -112,61 +107,52 @@ function ScheduleChecklist({ schedule }: { schedule: ScheduleItem[] }) {
             </button>
           ))}
         </div>
-        <div className="flex items-center gap-3 text-[13px] text-muted">
-          <span>
-            <span className="font-semibold text-ink">{done}</span> dari {entries.length} selesai
-          </span>
-          <span className="h-1.5 w-24 overflow-hidden rounded-full bg-sunken" aria-hidden="true">
-            <span className="block h-full rounded-full bg-ink transition-[width] duration-300" style={{ width: `${pct}%` }} />
-          </span>
-          {done > 0 && (
-            <button type="button" className="btn btn-ghost btn-sm" onClick={() => persist(new Set())}>
-              Reset
-            </button>
-          )}
-        </div>
+        {today && (
+          <p className="text-[13px] text-muted">
+            <span className="font-semibold text-ink">{pastCount}</span> dari {visible.length} tahap sudah lewat
+          </p>
+        )}
       </div>
 
       {sharedNote && <p className="mt-5 text-[13px] text-muted">{sharedNote}.</p>}
 
       <ol className="mt-4 divide-y divide-line border-y border-line">
-        {visible.map(({ item, key, track }) => {
-          const isDone = checked.has(key);
-          const status = statusOf(item);
-          const isNext = key === firstUpcoming;
-          return (
-            <li key={key}>
-              <label
-                className={cx(
-                  'grid cursor-pointer grid-cols-[18px_1fr] gap-x-4 py-4 transition-colors sm:grid-cols-[18px_12rem_1fr] sm:gap-x-6',
-                  status === 'past' && !isDone && 'text-muted',
-                )}
-              >
-                <input type="checkbox" checked={isDone} onChange={() => toggle(key)} className="checkbox mt-0.5" />
-                <span className="col-start-2 text-sm text-ink-2 sm:col-start-auto">
-                  {formatDateRange(item.starts_on, item.ends_on)}
-                </span>
-                <span className="col-start-2 sm:col-start-auto">
-                  <span className={cx('font-medium', isDone && 'text-muted line-through decoration-1')}>{item.stage}</span>
-                  <span className="ml-2 text-[13px] text-muted">{TRACK_LABEL[track]}</span>
-                  {isNext && (
-                    <span
-                      className={cx(
-                        'ml-2 rounded px-1.5 py-0.5 text-xs font-medium',
-                        status === 'now' ? 'bg-accent text-white' : 'bg-sunken text-ink',
-                      )}
-                    >
-                      {status === 'now' ? 'Sedang berjalan' : 'Berikutnya'}
-                    </span>
+        {visible.map(({ item, key, track, status }) => (
+          <li
+            key={key}
+            className={cx(
+              'grid grid-cols-[16px_1fr] gap-x-4 py-4 sm:grid-cols-[16px_12rem_1fr] sm:gap-x-6',
+              status === 'past' && 'text-muted',
+            )}
+          >
+            <span className="mt-0.5">
+              <StatusMark status={status} />
+            </span>
+            <span className={cx('col-start-2 text-sm sm:col-start-auto', status === 'past' ? 'text-muted' : 'text-ink-2')}>
+              {formatDateRange(item.starts_on, item.ends_on)}
+            </span>
+            <span className="col-start-2 sm:col-start-auto">
+              <span className={cx('font-medium', status === 'past' && 'line-through decoration-1')}>
+                {item.stage}
+                {status === 'past' && <span className="sr-only"> (sudah lewat)</span>}
+              </span>
+              <span className="ml-2 text-[13px] text-muted">{TRACK_LABEL[track]}</span>
+              {(status === 'now' || key === firstUpcoming) && (
+                <span
+                  className={cx(
+                    'ml-2 rounded px-1.5 py-0.5 text-xs font-medium whitespace-nowrap',
+                    status === 'now' ? 'bg-accent text-white' : 'bg-sunken text-ink',
                   )}
-                  {item.note && item.note !== sharedNote && (
-                    <span className="mt-1 block text-[13px] leading-relaxed text-muted">{item.note}</span>
-                  )}
+                >
+                  {status === 'now' ? 'Sedang berjalan' : 'Berikutnya'}
                 </span>
-              </label>
-            </li>
-          );
-        })}
+              )}
+              {item.note && item.note !== sharedNote && (
+                <span className="mt-1 block text-[13px] leading-relaxed text-muted">{item.note}</span>
+              )}
+            </span>
+          </li>
+        ))}
       </ol>
     </div>
   );

@@ -21,13 +21,13 @@ export default function Home() {
         <Hero />
         <Workbench />
         <div className="container-x">
-          <Section id="nasional" title="Angka nasional" desc="Total siswa eligible, pendaftar, dan yang diterima SNBP tiga tahun terakhir.">
+          <Section id="nasional" index={6} title="Angka nasional" desc="Total siswa eligible, pendaftar, dan yang diterima SNBP tiga tahun terakhir.">
             <NationalStats />
           </Section>
-          <Section id="jadwal" title="Jadwal SNPMB 2027" desc="Centang yang sudah beres. Tersimpan di browser ini saja.">
+          <Section id="jadwal" index={7} title="Jadwal SNPMB 2027" desc="Status tiap tahap mengikuti tanggal hari ini.">
             <ScheduleSection />
           </Section>
-          <Section id="tentang-data" title="Tentang data" desc="Dari mana angkanya, apa yang belum ada, dan batasannya.">
+          <Section id="tentang-data" index={8} title="Tentang data" desc="Dari mana angkanya, apa yang belum ada, dan batasannya.">
             <AboutData />
           </Section>
         </div>

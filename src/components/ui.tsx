@@ -35,27 +35,36 @@ export function NA({ children = 'Belum ada data' }: { children?: ReactNode }) {
 
 export function Section({
   id,
+  index,
   title,
   desc,
   children,
   first,
 }: {
   id: string;
+  index?: number;
   title: string;
   desc?: ReactNode;
   children: ReactNode;
   first?: boolean;
 }) {
+  const num = index != null ? String(index).padStart(2, '0') : null;
   return (
     <section
       id={id}
       aria-labelledby={`${id}-title`}
-      className={first ? 'pt-10 pb-14 sm:pt-14 sm:pb-20' : 'border-t border-ink py-14 sm:py-20'}
+      className={first ? 'pt-10 pb-14 sm:pt-14 sm:pb-20' : 'border-t-2 border-ink pt-6 pb-14 sm:pt-8 sm:pb-20'}
     >
       <div className="grid-12 gap-y-8">
-        <header className="col-span-4 sm:col-span-8 lg:col-span-3">
-          <div className="lg:sticky lg:top-32">
-            <h2 id={`${id}-title`} className="text-[28px] leading-tight font-semibold tracking-[-0.025em] sm:text-[32px]">
+        {/* Mobile: nomor di kolom 1, judul dan deskripsi di kolom 2-4. Desktop: kolom kiri 3 dari 12. */}
+        <header className="col-span-4 grid grid-cols-4 gap-x-5 sm:col-span-8 sm:grid-cols-8 sm:gap-x-6 lg:col-span-3 lg:block">
+          {num && (
+            <p className="col-span-1 pt-1.5 text-[13px] font-semibold tabular-nums sm:pt-2 lg:pt-0" aria-hidden="true">
+              {num}
+            </p>
+          )}
+          <div className={cx('lg:sticky lg:top-32', num ? 'col-span-3 sm:col-span-7 lg:mt-6' : 'col-span-4 sm:col-span-8')}>
+            <h2 id={`${id}-title`} className="text-[28px] leading-[1.05] font-semibold tracking-[-0.03em] sm:text-[32px]">
               {title}
             </h2>
             {desc && <p className="mt-3 max-w-[40ch] text-[15px] leading-relaxed text-muted">{desc}</p>}

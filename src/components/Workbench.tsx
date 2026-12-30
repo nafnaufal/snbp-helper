@@ -118,7 +118,7 @@ export function Workbench() {
           </div>
         )}
 
-        <Section first id="cari" title="Cari prodi" desc="Ketik nama prodi, kampus, atau kota. Singkatan seperti UI atau ITS juga bisa.">
+        <Section first id="cari" index={1} title="Cari prodi" desc="Ketik nama prodi, kampus, atau kota. Singkatan seperti UI atau ITS juga bisa.">
           {meta ? (
             <SearchPanel
               provinces={meta.provinces}
@@ -133,13 +133,14 @@ export function Workbench() {
 
         <Section
           id="bandingkan"
+          index={2}
           title="Bandingkan"
           desc="Kolom pertama dan kedua dihitung sebagai pilihan 1 dan 2 di SNBP. Kolom ketiga hanya pembanding."
         >
           {firstLoad ? <LoadingBlock rows={6} /> : <CompareTable selected={ordered} />}
         </Section>
 
-        <Section id="tren" title="Tren 2021–2026" desc="Pergerakan angka tiap prodi dari tahun ke tahun.">
+        <Section id="tren" index={3} title="Tren 2021–2026" desc="Pergerakan angka tiap prodi dari tahun ke tahun.">
           {firstLoad || !meta ? (
             <LoadingBlock rows={6} />
           ) : (
@@ -149,6 +150,7 @@ export function Workbench() {
 
         <Section
           id="sekolah"
+          index={4}
           title="Kuota sekolah"
           desc="Berapa siswa dari sekolahmu yang bisa jadi siswa eligible SNBP 2027. Cari dengan nama sekolah atau NPSN."
         >
@@ -157,6 +159,7 @@ export function Workbench() {
 
         <Section
           id="aturan-provinsi"
+          index={5}
           title="Aturan provinsi"
           desc="Kalau daftar dua prodi, minimal satu kampus harus di provinsi yang sama dengan sekolahmu. Kalau satu prodi, bebas."
         >

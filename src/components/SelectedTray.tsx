@@ -31,7 +31,7 @@ export function SelectedTray({
               return (
                 <li
                   key={'empty-' + idx}
-                  className="flex h-12 min-w-[10rem] items-center rounded-md border border-dashed border-line-strong px-3 text-[13px] text-faint"
+                  className="flex h-12 min-w-[10rem] items-center sm:min-w-0 rounded-md border border-dashed border-line-strong px-3 text-[13px] text-faint"
                 >
                   {loading ? 'Memuat…' : `${orderLabel(idx)}: kosong`}
                 </li>
@@ -40,7 +40,7 @@ export function SelectedTray({
             return (
               <li
                 key={p.id}
-                className="flex h-12 min-w-[13rem] items-center gap-2.5 rounded-md border border-line bg-surface pr-1 pl-3 shadow-[0_1px_2px_rgba(0,0,0,0.04)]"
+                className="flex h-12 min-w-[13rem] items-center sm:min-w-0 gap-2.5 rounded-md border border-line bg-surface pr-1 pl-3 shadow-[0_1px_2px_rgba(0,0,0,0.04)]"
               >
                 <SeriesMark s={s} size={9} />
                 <div className="min-w-0 flex-1 leading-tight">
