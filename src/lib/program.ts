@@ -18,10 +18,10 @@ export const SERIES: SeriesStyle[] = [
 ];
 
 export const ACCRED_STATUS: Record<string, { label: string; tone: Tone }> = {
-  terverifikasi_sk: { label: 'SK terverifikasi', tone: 'ok' },
-  peringkat_saja: { label: 'Nomor SK belum dicek', tone: 'warn' },
+  terverifikasi_sk: { label: 'Ada nomor SK', tone: 'ok' },
+  peringkat_saja: { label: 'Belum ada data nomor SK', tone: 'warn' },
   kosong: { label: 'Belum ada data', tone: 'neutral' },
-  kedaluwarsa_perlu_cek: { label: 'Mungkin sudah kedaluwarsa', tone: 'warn' },
+  kedaluwarsa_perlu_cek: { label: 'Masa berlaku SK sudah lewat', tone: 'warn' },
 };
 
 export type Tone = 'ok' | 'warn' | 'danger' | 'neutral';
@@ -33,7 +33,7 @@ export const CAVEAT_LABELS: Record<string, string> = {
   diterima_nol: 'Tercatat 0 diterima',
   peminat_nol: 'Tercatat 0 peminat',
   peminat_diterima_2026_paparan_resmi: 'Angka 2026 dari paparan resmi SNPMB',
-  kapasitas_kosong_tidak_membuka_snbp: 'Kursi kosong, kemungkinan tidak buka SNBP',
+  kapasitas_kosong_tidak_membuka_snbp: 'Belum ada data kursi',
 };
 
 export const METRICS: Record<Metric, { label: string; unit: string; detail: string }> = {

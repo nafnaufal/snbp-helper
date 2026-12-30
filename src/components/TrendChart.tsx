@@ -121,7 +121,7 @@ export function TrendChart({ selected, metric }: { selected: Program[]; metric: 
     <div ref={wrapRef} className="relative w-full">
       {!hasAny ? (
         <div className="grid h-[300px] place-items-center text-[15px] text-muted">
-          Tidak ada data {METRICS[metric].label.toLowerCase()} 2021–2026 untuk prodi terpilih.
+          Belum ada data {METRICS[metric].label.toLowerCase()} untuk prodi ini.
         </div>
       ) : (
         <svg
@@ -280,7 +280,7 @@ function TipRow({ label, v, ratio }: { label: string; v: number | null | undefin
   return (
     <>
       <dt className="text-muted">{label}</dt>
-      <dd className="text-right font-medium">{isMissing(v) ? <span className="na">Tidak ada data</span> : ratio ? formatRatio(v) : formatInt(v)}</dd>
+      <dd className="text-right font-medium">{isMissing(v) ? <span className="na">Belum ada data</span> : ratio ? formatRatio(v) : formatInt(v)}</dd>
     </>
   );
 }

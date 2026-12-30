@@ -14,9 +14,9 @@ function Block({ title, children }: { title: string; children: ReactNode }) {
 export function AboutData({ meta }: { meta: Meta }) {
   const { uktUnis, universities } = meta.counts;
   const upcoming: [string, string][] = [
-    ['Kuota sekolah 2027', 'Diumumkan SNPMB 29 Des 2026, belum dimasukkan ke sini.'],
+    ['Kuota sekolah 2027', 'Diumumkan SNPMB 29 Des 2026. Belum ada data.'],
     ['Kursi dan peminat 2027', 'Biasanya dirilis Februari.'],
-    ['Akreditasi prodi', 'Belum ada jadwal. Yang tampil sekarang akreditasi kampus.'],
+    ['Akreditasi prodi', 'Belum ada data. Yang tampil sekarang akreditasi kampus.'],
     [`UKT ${formatInt(universities - uktUnis)} PTN lain`, 'Ditambahkan bertahap.'],
     ['Cek kelayakan per siswa', 'Setelah data kuota sekolah masuk.'],
   ];
@@ -52,7 +52,7 @@ export function AboutData({ meta }: { meta: Meta }) {
               Tiap PTN punya cara menilai sendiri (nilai rapor, mapel pendukung, prestasi, rekam jejak sekolah) dan tidak
               membukanya.
             </li>
-            <li>Sebagian PTKIN belum pasti ikut, dan sebagian akreditasi belum ada nomor SK-nya.</li>
+            <li>Belum ada data keikutsertaan sebagian PTKIN di SNBP 2027 dan nomor SK sebagian akreditasi kampus.</li>
             <li>Semua berjalan di browsermu. Tidak perlu akun dan tidak ada data yang dikirim.</li>
           </ul>
         </Block>

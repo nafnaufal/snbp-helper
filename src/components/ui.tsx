@@ -29,7 +29,7 @@ export function Badge({ tone = 'neutral', children }: { tone?: Tone; children: R
   );
 }
 
-export function NA({ children = 'Tidak ada data' }: { children?: ReactNode }) {
+export function NA({ children = 'Belum ada data' }: { children?: ReactNode }) {
   return <span className="na">{children}</span>;
 }
 

@@ -77,7 +77,7 @@ export function RuleChecker({ selected, provinces }: { selected: Program[]; prov
 
       {selected.length > 2 && (
         <p className="mt-4 text-[13px] text-muted">
-          SNBP hanya membolehkan dua pilihan, jadi {selected[2].name} tidak ikut dicek. Geser ke kiri di bagian atas kalau mau
+          SNBP hanya membolehkan dua pilihan, jadi {selected[2].name} tidak ikut dihitung. Geser ke kiri di bagian atas kalau mau
           menjadikannya pilihan 1 atau 2.
         </p>
       )}

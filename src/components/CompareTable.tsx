@@ -63,7 +63,7 @@ const ROWS: Row[] = [
         {p.city && <Note>{p.city}</Note>}
         {isPtkinInference(p) && (
           <span className="mt-1.5 block">
-            <Badge tone="warn">Keikutsertaan belum terverifikasi</Badge>
+            <Badge tone="warn">Belum ada data keikutsertaan SNBP 2027</Badge>
           </span>
         )}
       </>
@@ -90,13 +90,13 @@ const ROWS: Row[] = [
   {
     group: 'Kampus',
     label: 'Akreditasi prodi',
-    render: () => <NA>Belum ada di data ini</NA>,
+    render: () => <NA />,
   },
   {
     group: 'Biaya dan syarat',
     label: 'UKT per semester',
     render: (p) => {
-      if (!p.ukt) return <NA>Belum ada data</NA>;
+      if (!p.ukt) return <NA />;
       const meta = [p.ukt.n ? `${p.ukt.n} golongan` : null, p.ukt.yrs ? `Tahun ${p.ukt.yrs}` : null]
         .filter(Boolean)
         .join(', ');
@@ -129,7 +129,7 @@ const ROWS: Row[] = [
           ))}
         </ul>
       ) : (
-        <NA>Tidak tercatat</NA>
+        <NA />
       ),
   },
 ];
@@ -207,13 +207,15 @@ function notesFor(p: Program): string[] {
   const m = histMap(p);
   const out: string[] = [];
   const h26 = m.get(2026);
-  if (!h26 || h26.applicants == null) out.push('Peminat 2026 belum dirilis.');
+  if (!h26 || h26.applicants == null) out.push('Belum ada data peminat 2026.');
   const missing = YEARS.filter((y) => !m.has(y));
-  if (missing.length) out.push(`Tidak ada data tahun ${missing.join(', ')}.`);
-  if (!p.ukt) out.push('UKT belum ada di data ini.');
-  if (p.accredStatus && p.accredStatus !== 'terverifikasi_sk') out.push('Nomor SK akreditasi kampus belum dicek.');
-  if (isPtkinInference(p)) out.push('Belum pasti kampus ini ikut SNBP 2027.');
-  if (!p.reqs?.length) out.push('Syarat khusus (misalnya tidak buta warna) tidak tercatat. Cek laman kampus.');
+  if (missing.length) out.push(`Belum ada data tahun ${missing.join(', ')}.`);
+  if (!p.ukt) out.push('Belum ada data UKT.');
+  if (p.accredStatus === 'peringkat_saja') out.push('Belum ada data nomor SK akreditasi kampus.');
+  if (p.accredStatus === 'kosong') out.push('Belum ada data akreditasi kampus.');
+  if (p.accredStatus === 'kedaluwarsa_perlu_cek') out.push('Masa berlaku SK akreditasi kampus sudah lewat.');
+  if (isPtkinInference(p)) out.push('Belum ada data keikutsertaan kampus ini di SNBP 2027.');
+  if (!p.reqs?.length) out.push('Belum ada data syarat khusus.');
   const over = (p.hist ?? []).filter((r) => r[5]?.includes('diterima_melebihi_daya_tampung')).map((r) => r[0]);
   if (over.length) out.push(`Tahun ${over.join(', ')}: yang diterima lebih banyak dari kursi.`);
   return out;
@@ -307,7 +309,7 @@ export function CompareTable({ selected }: { selected: Program[] }) {
       </div>
 
       <div className="mt-12 rounded-lg bg-sunken p-5 sm:p-6">
-        <h3 className="font-semibold">Yang perlu kamu cek sendiri</h3>
+        <h3 className="font-semibold">Catatan data</h3>
         <div className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {selected.map((p, idx) => (
             <div key={p.id}>

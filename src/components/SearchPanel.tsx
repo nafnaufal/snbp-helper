@@ -182,7 +182,7 @@ export function SearchPanel({
                     {isSelected && <SeriesMark s={SERIES[selIdx]} size={9} />}
                     <span className="font-semibold">{p.name}</span>
                     <span className="text-[13px] text-muted">{formatDegree(p.degree)}</span>
-                    {isPtkinInference(p) && <Badge tone="warn">Belum terverifikasi</Badge>}
+                    {isPtkinInference(p) && <Badge tone="warn">Belum ada data keikutsertaan 2027</Badge>}
                   </p>
                   <p className="mt-0.5 truncate text-sm text-ink-2">{uniDisplay(p)}</p>
                   <p className="text-[13px] text-muted">{[p.city, p.province].filter(Boolean).join(', ')}</p>
@@ -239,7 +239,7 @@ function Stat({ label, value, sub }: { label: string; value: string | null; sub?
           {sub && <span className="ml-1 text-xs font-normal text-muted">({sub})</span>}
         </p>
       ) : (
-        <p className="na">Tidak ada data</p>
+        <p className="na">Belum ada data</p>
       )}
     </div>
   );

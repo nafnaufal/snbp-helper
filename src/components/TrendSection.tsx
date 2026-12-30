@@ -42,8 +42,8 @@ export function TrendSection({ selected, coverage2026 }: { selected: Program[]; 
       </div>
 
       <p className="mt-3 max-w-[70ch] text-[13px] leading-relaxed text-muted">
-        Angka peminat 2026 baru dirilis untuk {formatInt(coverage2026)} prodi. Prodi lain hanya punya data kursi, jadi titik
-        2026 dibiarkan kosong. Sampai 2022 seleksinya masih bernama SNMPTN (area abu-abu).
+        Data peminat 2026 baru ada untuk {formatInt(coverage2026)} prodi. Prodi lain baru ada data kursi, jadi titik 2026
+        dibiarkan kosong. Sampai 2022 seleksinya masih bernama SNMPTN (area abu-abu).
       </p>
 
       <div className="mt-8 border-t border-line">
@@ -84,7 +84,7 @@ function HistoryTable({ selected }: { selected: Program[] }) {
               </tr>
               {YEARS.map((yr) => {
                 const row = m.get(yr) ?? null;
-                const notes = row ? decodeCaveats(row.caveat) : ['Tidak ada data'];
+                const notes = row ? decodeCaveats(row.caveat) : ['Belum ada data'];
                 return (
                   <tr key={yr} className="border-b border-line">
                     <td className="py-2 pr-4">
@@ -103,7 +103,7 @@ function HistoryTable({ selected }: { selected: Program[] }) {
           );
         })}
       </table>
-      <p className="mt-3 text-[13px] text-muted">Sel kosong berarti angkanya tidak ada di sumber. Angka 0 berarti memang tercatat nol.</p>
+      <p className="mt-3 text-[13px] text-muted">Tanda – berarti belum ada data. Angka 0 berarti memang tercatat nol.</p>
     </div>
   );
 }
