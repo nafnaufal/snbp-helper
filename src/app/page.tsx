@@ -1,14 +1,11 @@
-import metaJson from '@/generated/meta.json';
-import type { Meta } from '@/lib/types';
 import { SiteHeader } from '@/components/SiteHeader';
 import { Hero } from '@/components/Hero';
 import { Workbench } from '@/components/Workbench';
-import { ScheduleChecklist } from '@/components/ScheduleChecklist';
+import { NationalStats } from '@/components/NationalStats';
+import { ScheduleSection } from '@/components/ScheduleChecklist';
 import { AboutData } from '@/components/AboutData';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Section } from '@/components/ui';
-
-const meta = metaJson as Meta;
 
 export default function Home() {
   return (
@@ -21,18 +18,21 @@ export default function Home() {
       </a>
       <SiteHeader />
       <main>
-        <Hero meta={meta} />
-        <Workbench coverage2026={meta.counts.coverage2026} />
+        <Hero />
+        <Workbench />
         <div className="container-x">
+          <Section id="nasional" title="Angka nasional" desc="Total siswa eligible, pendaftar, dan yang diterima SNBP tiga tahun terakhir.">
+            <NationalStats />
+          </Section>
           <Section id="jadwal" title="Jadwal SNPMB 2027" desc="Centang yang sudah beres. Tersimpan di browser ini saja.">
-            <ScheduleChecklist schedule={meta.schedule} />
+            <ScheduleSection />
           </Section>
           <Section id="tentang-data" title="Tentang data" desc="Dari mana angkanya, apa yang belum ada, dan batasannya.">
-            <AboutData meta={meta} />
+            <AboutData />
           </Section>
         </div>
       </main>
-      <SiteFooter meta={meta} />
+      <SiteFooter />
     </>
   );
 }

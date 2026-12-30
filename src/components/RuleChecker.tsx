@@ -1,31 +1,24 @@
 'use client';
 
-import { useEffect, useState } from 'react';
 import type { Program } from '@/lib/types';
 import { SERIES, uniShortOf } from '@/lib/program';
 import { SeriesMark, cx } from './ui';
 
-const STORAGE_KEY = 'banding_snbp_school_province_v1';
-
 type Verdict = { tone: 'neutral' | 'ok' | 'danger'; title: string; body: React.ReactNode };
 
-export function RuleChecker({ selected, provinces }: { selected: Program[]; provinces: string[] }) {
-  const [school, setSchool] = useState('');
-
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      // eslint-disable-next-line react-hooks/set-state-in-effect -- membaca pilihan tersimpan sekali saat mount
-      if (saved && provinces.includes(saved)) setSchool(saved);
-    } catch {}
-  }, [provinces]);
-
-  const update = (v: string) => {
-    setSchool(v);
-    try {
-      localStorage.setItem(STORAGE_KEY, v);
-    } catch {}
-  };
+export function RuleChecker({
+  selected,
+  provinces,
+  school: rawSchool,
+  onSchool,
+}: {
+  selected: Program[];
+  provinces: string[];
+  school: string;
+  onSchool: (v: string) => void;
+}) {
+  const school = provinces.includes(rawSchool) ? rawSchool : '';
+  const update = onSchool;
 
   const [p1, p2] = [selected[0] ?? null, selected[1] ?? null];
   const verdict = judge(school, p1, p2);

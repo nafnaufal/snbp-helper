@@ -1,23 +1,27 @@
 'use client';
 
-import { useDeferredValue, useMemo, useState } from 'react';
-import type { Program } from '@/lib/types';
-import { MAX_SELECTED, SERIES, capacity2026, isPtkinInference, latestRatio, uniDisplay } from '@/lib/program';
+import { useEffect, useState } from 'react';
+import type { ProgramCard } from '@/lib/types';
+import { searchPrograms } from '@/lib/api';
+import { useDebounced } from '@/lib/useMeta';
+import { MAX_SELECTED, SERIES, isPtkinInference, uniDisplay } from '@/lib/program';
 import { formatDegree, formatInt, formatRatio } from '@/lib/format';
-import { Badge, EmptyState, SeriesMark, cx } from './ui';
+import { Badge, EmptyState, SeriesMark, Skeleton, cx } from './ui';
 
 const PAGE = 8;
 
+interface Results {
+  key: string;
+  total: number;
+  items: ProgramCard[];
+}
+
 export function SearchPanel({
-  programs,
-  keys,
   provinces,
   degrees,
   selectedIds,
   onToggle,
 }: {
-  programs: Program[];
-  keys: string[];
   provinces: string[];
   degrees: string[];
   selectedIds: number[];
@@ -26,36 +30,37 @@ export function SearchPanel({
   const [query, setQuery] = useState('');
   const [degree, setDegree] = useState('');
   const [province, setProvince] = useState('');
-  const [limit, setLimit] = useState(PAGE);
-  const deferredQuery = useDeferredValue(query);
+  const [results, setResults] = useState<Results | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const q = useDebounced(query.trim(), 200);
+  const key = `${q}|${degree}|${province}`;
 
-  const matches = useMemo(() => {
-    const q = deferredQuery.trim().toLowerCase();
-    const tokens = q ? q.split(/\s+/) : [];
-    const out: Program[] = [];
-    for (let i = 0; i < programs.length; i++) {
-      const p = programs[i];
-      if (degree && p.degree !== degree) continue;
-      if (province && p.province !== province) continue;
-      if (tokens.length && !tokens.every((t) => keys[i].includes(t))) continue;
-      out.push(p);
-    }
-    if (q) {
-      // Utamakan nama yang diawali kata kunci, lalu singkatan PTN yang persis sama.
-      out.sort((a, b) => {
-        const an = a.name.toLowerCase().startsWith(q) ? 0 : 1;
-        const bn = b.name.toLowerCase().startsWith(q) ? 0 : 1;
-        if (an !== bn) return an - bn;
-        const as = (a.uniShort || '').toLowerCase() === q ? 0 : 1;
-        const bs = (b.uniShort || '').toLowerCase() === q ? 0 : 1;
-        if (as !== bs) return as - bs;
-        return a.name.localeCompare(b.name, 'id');
-      });
-    }
-    return out;
-  }, [programs, keys, deferredQuery, degree, province]);
+  // Halaman pertama setiap kali kata kunci atau filter berubah.
+  useEffect(() => {
+    const ctrl = new AbortController();
+    searchPrograms({ q, degree, province, limit: PAGE }, ctrl.signal)
+      .then((r) => {
+        setResults({ key, ...r });
+        setError(null);
+      })
+      .catch((e: Error) => e.name !== 'AbortError' && setError(e.message));
+    return () => ctrl.abort();
+  }, [key, q, degree, province]);
 
-  const shown = matches.slice(0, limit);
+  const loadMore = () => {
+    if (!results) return;
+    searchPrograms({ q, degree, province, limit: PAGE, offset: results.items.length }).then(
+      (r) => {
+        setResults((cur) => (cur && cur.key === key ? { ...cur, items: [...cur.items, ...r.items] } : cur));
+      },
+      (e: Error) => setError(e.message),
+    );
+  };
+
+  const stale = !results || results.key !== key;
+  const matches = results?.items ?? [];
+  const total = results?.total ?? 0;
+  const shown = matches;
   const atLimit = selectedIds.length >= MAX_SELECTED;
   const hasFilters = query || degree || province;
 
@@ -63,7 +68,6 @@ export function SearchPanel({
     setQuery('');
     setDegree('');
     setProvince('');
-    setLimit(PAGE);
   };
 
   return (
@@ -90,8 +94,7 @@ export function SearchPanel({
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);
-              setLimit(PAGE);
-            }}
+                      }}
             placeholder="Contoh: kedokteran ui"
             className="field h-14 rounded-lg pl-11 text-lg"
           />
@@ -108,8 +111,7 @@ export function SearchPanel({
               value={degree}
               onChange={(e) => {
                 setDegree(e.target.value);
-                setLimit(PAGE);
-              }}
+                          }}
             >
               <option value="">Semua</option>
               {degrees.map((d) => (
@@ -129,8 +131,7 @@ export function SearchPanel({
               value={province}
               onChange={(e) => {
                 setProvince(e.target.value);
-                setLimit(PAGE);
-              }}
+                          }}
             >
               <option value="">Semua provinsi</option>
               {provinces.map((p) => (
@@ -152,7 +153,7 @@ export function SearchPanel({
 
       <div className="mt-10 flex items-baseline justify-between gap-4 border-b border-line pb-3">
         <p className="text-[13px] text-muted" aria-live="polite">
-          {formatInt(matches.length)} prodi
+          {results ? `${formatInt(total)} prodi` : 'Mencari…'}
         </p>
         <div className="hidden gap-0 text-[13px] text-muted sm:flex">
           <span className="w-32 text-right">Kursi 2026</span>
@@ -161,17 +162,27 @@ export function SearchPanel({
         </div>
       </div>
 
-      {matches.length === 0 ? (
+      {error ? (
+        <div className="mt-4">
+          <EmptyState>Pencarian gagal. Coba lagi sebentar lagi.</EmptyState>
+        </div>
+      ) : !results ? (
+        <div className="mt-4 space-y-3" role="status" aria-label="Mencari">
+          {Array.from({ length: 4 }, (_, i) => (
+            <Skeleton key={i} className="h-16 w-full" />
+          ))}
+        </div>
+      ) : matches.length === 0 ? (
         <div className="mt-4">
           <EmptyState>Tidak ketemu. Coba kata lain atau hapus filter.</EmptyState>
         </div>
       ) : (
-        <ul className="divide-y divide-line">
+        <ul className={cx('divide-y divide-line transition-opacity', stale && 'opacity-50')}>
           {shown.map((p) => {
             const selIdx = selectedIds.indexOf(p.id);
             const isSelected = selIdx !== -1;
-            const cap = capacity2026(p);
-            const ratio = latestRatio(p);
+            const cap = p.cap2026;
+            const ratio = p.ratio != null && p.ratioYear != null ? { value: p.ratio, year: p.ratioYear } : null;
             return (
               <li
                 key={p.id}
@@ -215,9 +226,9 @@ export function SearchPanel({
         </ul>
       )}
 
-      {matches.length > shown.length && (
+      {!error && !stale && total > shown.length && (
         <div className="mt-6 flex justify-center">
-          <button type="button" className="btn btn-secondary" onClick={() => setLimit((l) => l + PAGE)}>
+          <button type="button" className="btn btn-secondary" onClick={loadMore}>
             Tampilkan lebih banyak
           </button>
         </div>

@@ -104,3 +104,37 @@ export function EmptyState({ children }: { children: ReactNode }) {
 export function Skeleton({ className }: { className?: string }) {
   return <div className={cx('animate-pulse rounded-md bg-sunken', className)} />;
 }
+
+export function LoadingBlock({ rows, label = 'Memuat data…' }: { rows: number; label?: string }) {
+  return (
+    <div role="status" aria-label={label} className="space-y-3">
+      <p className="label">{label}</p>
+      {Array.from({ length: rows }, (_, i) => (
+        <Skeleton key={i} className="h-14 w-full" />
+      ))}
+    </div>
+  );
+}
+
+export function ErrorBox({ title, detail }: { title: string; detail?: string }) {
+  return (
+    <div className="rounded-lg bg-danger-soft p-5 text-danger" role="alert">
+      <p className="font-semibold">{title}</p>
+      <p className="mt-1 text-sm">Coba muat ulang halaman.{detail ? ` (${detail})` : ''}</p>
+    </div>
+  );
+}
+
+export function SourceLink({ href, children = 'Sumber' }: { href: string | null | undefined; children?: ReactNode }) {
+  if (!href) return null;
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-[13px] text-muted underline decoration-line-strong underline-offset-2 hover:text-ink"
+    >
+      {children}
+    </a>
+  );
+}

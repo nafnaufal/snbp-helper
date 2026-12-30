@@ -1,7 +1,10 @@
-import type { Meta } from '@/lib/types';
+'use client';
+
+import { useMeta } from '@/lib/useMeta';
 import { formatIsoDate } from '@/lib/format';
 
-export function SiteFooter({ meta }: { meta: Meta }) {
+export function SiteFooter() {
+  const { meta } = useMeta();
   return (
     <footer className="bg-tint">
       <div className="container-x flex flex-col gap-3 py-10 text-[13px] text-muted sm:flex-row sm:items-center sm:justify-between">
@@ -14,7 +17,7 @@ export function SiteFooter({ meta }: { meta: Meta }) {
           <a href="https://snpmb.id" className="text-ink underline underline-offset-2 hover:text-accent">
             snpmb.id
           </a>{' '}
-          sebelum mendaftar. Data per {formatIsoDate(meta.generated)}.
+          sebelum mendaftar.{meta && ` Data per ${formatIsoDate(meta.dataDate)}.`}
         </p>
       </div>
     </footer>

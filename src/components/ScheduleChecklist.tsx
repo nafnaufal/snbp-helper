@@ -2,8 +2,9 @@
 
 import { useEffect, useState } from 'react';
 import type { ScheduleItem } from '@/lib/types';
+import { useMeta } from '@/lib/useMeta';
 import { formatDateRange, parseIsoDate } from '@/lib/format';
-import { cx } from './ui';
+import { LoadingBlock, SourceLink, cx } from './ui';
 
 const STORAGE_KEY = 'banding_snbp_schedule_v1';
 type Track = 'snbp' | 'snbt' | 'umum';
@@ -26,7 +27,23 @@ function classify(item: ScheduleItem): Track {
 const keyOf = (item: ScheduleItem, idx: number) => `${idx}|${item.stage ?? ''}|${item.starts_on ?? ''}`;
 const TRACK_LABEL: Record<Track, string> = { snbp: 'SNBP', snbt: 'UTBK-SNBT', umum: '' };
 
-export function ScheduleChecklist({ schedule }: { schedule: ScheduleItem[] }) {
+export function ScheduleSection() {
+  const { meta } = useMeta();
+  if (!meta) return <LoadingBlock rows={6} label="Memuat jadwal…" />;
+  const source = meta.schedule.find((s) => s.source_url)?.source_url;
+  return (
+    <>
+      <ScheduleChecklist schedule={meta.schedule} />
+      {source && (
+        <p className="mt-4 text-[13px] text-muted">
+          Jadwal dari <SourceLink href={source}>snpmb.id</SourceLink>. Bisa berubah, cek lagi menjelang tiap tahap.
+        </p>
+      )}
+    </>
+  );
+}
+
+function ScheduleChecklist({ schedule }: { schedule: ScheduleItem[] }) {
   const [checked, setChecked] = useState<Set<string>>(new Set());
   const [filter, setFilter] = useState<Filter>('all');
   const [today, setToday] = useState<Date | null>(null);

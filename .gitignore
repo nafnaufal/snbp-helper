@@ -40,6 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# data turunan (dibuat oleh scripts/prepare-data.mjs)
-/src/generated/
-/public/data.json
+# D1 & wrangler lokal
+/.d1/
+/.wrangler/

@@ -3,13 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "prepare-data": "node scripts/prepare-data.mjs",
-    "predev": "node scripts/prepare-data.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/prepare-data.mjs",
+    "dev:api": "wrangler dev --port 8787",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit && tsc -p worker/tsconfig.json",
+    "d1:build": "node scripts/build-d1.mjs",
+    "d1:local": "node scripts/build-d1.mjs && wrangler d1 execute snbp --local --file .d1/snbp.sql",
+    "d1:remote": "node scripts/build-d1.mjs && wrangler d1 execute snbp --remote --file .d1/snbp.sql",
+    "preview": "next build && wrangler dev --port 8787",
+    "deploy": "next build && wrangler deploy"
   },
   "dependencies": {
     "next": "16.5.3",
@@ -17,6 +20,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261227.1",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -24,6 +28,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.177.0"
   }
 }

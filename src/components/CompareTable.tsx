@@ -1,10 +1,12 @@
 'use client';
 
 import type { ReactNode } from 'react';
-import type { Program } from '@/lib/types';
+import type { Accreditation, Program } from '@/lib/types';
 import {
-  ACCRED_STATUS,
   SERIES,
+  accredBadge,
+  pathwayLabel,
+  uktForSnbp,
   YEARS,
   capacity2026,
   histMap,
@@ -14,8 +16,8 @@ import {
   uniDisplay,
   uniShortOf,
 } from '@/lib/program';
-import { formatDegree, formatInt, formatRatio, formatRupiah } from '@/lib/format';
-import { Badge, Chevron, EmptyState, NA, SeriesMark } from './ui';
+import { formatDegree, formatInt, formatIsoDate, formatRatio, formatRupiah } from '@/lib/format';
+import { Badge, Chevron, EmptyState, NA, SeriesMark, SourceLink } from './ui';
 
 interface Row {
   group: string;
@@ -72,58 +74,9 @@ const ROWS: Row[] = [
   { group: 'Kampus', label: 'Provinsi', render: (p) => p.province || <NA /> },
   { group: 'Kampus', label: 'Jenjang', render: (p) => formatDegree(p.degree) },
   { group: 'Kampus', label: 'Rumpun ilmu', render: (p) => p.group || <NA /> },
-  {
-    group: 'Kampus',
-    label: 'Akreditasi kampus',
-    render: (p) => {
-      const st = ACCRED_STATUS[p.accredStatus] ?? { label: p.accredStatus || 'Belum ada data', tone: 'neutral' as const };
-      return (
-        <>
-          {p.accred ? <span className="font-medium">{p.accred}</span> : <NA />}
-          {p.accredSk && <Note>SK {p.accredSk}</Note>}
-          <span className="mt-1.5 block">
-            <Badge tone={st.tone}>{st.label}</Badge>
-          </span>
-        </>
-      );
-    },
-  },
-  {
-    group: 'Kampus',
-    label: 'Akreditasi prodi',
-    render: (p) => {
-      if (!p.progAccred) return <NA />;
-      const st = ACCRED_STATUS[p.progAccredStatus ?? ''] ?? { label: p.progAccredStatus || 'Belum ada data', tone: 'neutral' as const };
-      return (
-        <>
-          <span className="font-medium">{p.progAccred}</span>
-          {p.progAccredUntil && <Note>Berlaku sampai {p.progAccredUntil}</Note>}
-          {p.progAccredSk && <Note>SK {p.progAccredSk}</Note>}
-          <span className="mt-1.5 block">
-            <Badge tone={st.tone}>{st.label}</Badge>
-          </span>
-        </>
-      );
-    },
-  },
-  {
-    group: 'Biaya dan syarat',
-    label: 'UKT per semester',
-    render: (p) => {
-      if (!p.ukt) return <NA />;
-      const meta = [p.ukt.n ? `${p.ukt.n} golongan` : null, p.ukt.yrs ? `Tahun ${p.ukt.yrs}` : null]
-        .filter(Boolean)
-        .join(', ');
-      return (
-        <>
-          <span className="font-medium">
-            {formatRupiah(p.ukt.mn)} sampai {formatRupiah(p.ukt.mx)}
-          </span>
-          {meta && <Note>{meta}</Note>}
-        </>
-      );
-    },
-  },
+  { group: 'Kampus', label: 'Akreditasi kampus', render: (p) => <AccredCell a={p.accred} /> },
+  { group: 'Kampus', label: 'Akreditasi prodi', render: (p) => <AccredCell a={p.progAccred} /> },
+  { group: 'Biaya dan syarat', label: 'UKT per semester', render: (p) => <UktCell p={p} /> },
   {
     group: 'Biaya dan syarat',
     label: 'Mapel pendukung',
@@ -133,12 +86,15 @@ const ROWS: Row[] = [
     group: 'Biaya dan syarat',
     label: 'Syarat khusus',
     render: (p) =>
-      p.reqs?.length ? (
-        <ul className="space-y-1.5">
+      p.reqs.length ? (
+        <ul className="space-y-2.5">
           {p.reqs.map((r, i) => (
             <li key={i} className="text-sm leading-snug">
               {r.description || r.kind || 'Syarat khusus'}
-              {r.pathway && <span className="ml-1 text-[13px] text-muted">({r.pathway})</span>}
+              <span className="mt-0.5 flex flex-wrap gap-x-3 text-[13px] text-muted">
+                {r.pathway && <span>{pathwayLabel(r.pathway)}</span>}
+                <SourceLink href={r.sourceUrl} />
+              </span>
             </li>
           ))}
         </ul>
@@ -147,6 +103,71 @@ const ROWS: Row[] = [
       ),
   },
 ];
+
+function AccredCell({ a }: { a: Accreditation | null }) {
+  if (!a || !a.grade) return <NA />;
+  const badge = accredBadge(a);
+  return (
+    <>
+      <span className="font-medium">{a.grade}</span>
+      {a.validUntil && <Note>Berlaku sampai {formatIsoDate(a.validUntil)}</Note>}
+      {a.decree && <Note>SK {a.decree}</Note>}
+      {badge && (
+        <span className="mt-1.5 block">
+          <Badge tone={badge.tone}>{badge.label}</Badge>
+        </span>
+      )}
+    </>
+  );
+}
+
+const groupName = (kind: string | null, no: number) =>
+  kind === 'tarif_tunggal' ? 'Tarif tunggal' : kind === 'golongan' ? `Golongan ${no}` : `Kelompok ${no}`;
+
+function UktCell({ p }: { p: Program }) {
+  const { tables, forSnbp } = uktForSnbp(p);
+  if (!tables.length) return <NA />;
+  const [main] = tables;
+  const amounts = main.rows.map((r) => r.amount);
+  const [mn, mx] = [Math.min(...amounts), Math.max(...amounts)];
+  const label = (t: (typeof tables)[number]) =>
+    [pathwayLabel(t.pathway), t.year && `TA ${t.year}`].filter(Boolean).join(' · ');
+  return (
+    <>
+      <span className="font-medium">
+        {mn === mx ? formatRupiah(mn) : `${formatRupiah(mn)} sampai ${formatRupiah(mx)}`}
+      </span>
+      <Note>
+        {label(main)}
+        {main.rows.length > 1 && ` · ${main.rows.length} golongan`}
+      </Note>
+      {!forSnbp && <Note>Belum ada data UKT jalur SNBP.</Note>}
+      <details className="disclosure mt-2">
+        <summary className="inline-flex items-center gap-1 text-[13px] text-muted hover:text-ink">
+          Rincian <Chevron />
+        </summary>
+        <div className="mt-2 space-y-4">
+          {tables.map((t, i) => (
+            <div key={`${t.pathway}|${t.year}`}>
+              {i > 0 && <p className="text-[13px] font-medium">{label(t)}</p>}
+              <table className="mt-1 w-full text-[13px]">
+                <tbody>
+                  {t.rows.map((r) => (
+                    <tr key={`${r.groupKind}-${r.groupNo}`} className="border-t border-line first:border-t-0">
+                      <td className="py-1 pr-3 text-muted">{groupName(r.groupKind, r.groupNo)}</td>
+                      <td className="py-1 text-right tabular-nums">{formatRupiah(r.amount)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <SourceLink href={t.sourceUrl} />
+            </div>
+          ))}
+        </div>
+      </details>
+    </>
+  );
+}
 
 const OTHER_CURRICULA: [keyof Program['subjects'], string][] = [
   ['k13_ipa', 'K13 IPA'],
@@ -224,13 +245,14 @@ function notesFor(p: Program): string[] {
   if (!h26 || h26.applicants == null) out.push('Belum ada data peminat 2026.');
   const missing = YEARS.filter((y) => !m.has(y));
   if (missing.length) out.push(`Belum ada data tahun ${missing.join(', ')}.`);
-  if (!p.ukt) out.push('Belum ada data UKT.');
-  if (p.accredStatus === 'peringkat_saja') out.push('Belum ada data nomor SK akreditasi kampus.');
-  if (p.accredStatus === 'kosong') out.push('Belum ada data akreditasi kampus.');
-  if (p.accredStatus === 'kedaluwarsa_perlu_cek') out.push('Masa berlaku SK akreditasi kampus sudah lewat.');
+  if (!p.ukt.length) out.push('Belum ada data UKT.');
+  if (!p.accred?.grade) out.push('Belum ada data akreditasi kampus.');
+  else if (p.accred.status === 'kedaluwarsa_perlu_cek') out.push('Masa berlaku SK akreditasi kampus sudah lewat.');
+  else if (!p.accred.decree) out.push('Belum ada data nomor SK akreditasi kampus.');
   if (isPtkinInference(p)) out.push('Belum ada data keikutsertaan kampus ini di SNBP 2027.');
-  if (!p.progAccred) out.push('Belum ada data akreditasi prodi.');
-  if (!p.reqs?.length) out.push('Belum ada data syarat khusus.');
+  if (!p.progAccred?.grade) out.push('Belum ada data akreditasi prodi.');
+  else if (p.progAccred.status === 'kedaluwarsa_perlu_cek') out.push('Masa berlaku SK akreditasi prodi sudah lewat.');
+  if (!p.reqs.length) out.push('Belum ada data syarat khusus.');
   const over = (p.hist ?? []).filter((r) => r[5]?.includes('diterima_melebihi_daya_tampung')).map((r) => r[0]);
   if (over.length) out.push(`Tahun ${over.join(', ')}: yang diterima lebih banyak dari kursi.`);
   return out;

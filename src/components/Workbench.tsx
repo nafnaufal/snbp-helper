@@ -1,14 +1,19 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import type { Program } from '@/lib/types';
-import { DEFAULT_IDS, MAX_SELECTED, searchKey, sortDegrees } from '@/lib/program';
+import { fetchPrograms } from '@/lib/api';
+import { useMeta } from '@/lib/useMeta';
+import { DEFAULT_IDS, MAX_SELECTED } from '@/lib/program';
 import { SelectedTray } from './SelectedTray';
 import { SearchPanel } from './SearchPanel';
 import { CompareTable } from './CompareTable';
 import { TrendSection } from './TrendSection';
 import { RuleChecker } from './RuleChecker';
-import { Section, Skeleton } from './ui';
+import { SchoolLookup } from './SchoolLookup';
+import { ErrorBox, LoadingBlock, Section } from './ui';
+
+const PROVINCE_KEY = 'banding_snbp_school_province_v1';
 
 function readIdsFromUrl(): number[] | null {
   const raw = new URLSearchParams(window.location.search).get('p');
@@ -19,103 +24,110 @@ function readIdsFromUrl(): number[] | null {
     .filter((n) => Number.isInteger(n) && n > 0);
 }
 
-export function Workbench({ coverage2026 }: { coverage2026: number }) {
-  const [programs, setPrograms] = useState<Program[] | null>(null);
+export function Workbench() {
+  const { meta, error: metaError } = useMeta();
+  const [selectedIds, setSelectedIds] = useState<number[] | null>(null);
+  const [selected, setSelected] = useState<Program[]>([]);
+  const [loadingPrograms, setLoadingPrograms] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const [selectedIds, setSelectedIds] = useState<number[]>([]);
+  const [schoolProvince, setSchoolProvinceState] = useState('');
 
+  // Pilihan awal: dari URL kalau ada, kalau tidak pakai contoh.
   useEffect(() => {
-    let cancelled = false;
-    fetch('/data.json')
-      .then((r) => {
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.json() as Promise<{ programs: Program[] }>;
-      })
-      .then((json) => {
-        if (cancelled) return;
-        const list = json.programs ?? [];
-        const ids = new Set(list.map((p) => p.id));
-        const fromUrl = readIdsFromUrl();
-        const initial = (fromUrl ?? DEFAULT_IDS).filter((id) => ids.has(id));
-        setPrograms(list);
-        setSelectedIds([...new Set(initial)].slice(0, MAX_SELECTED));
-      })
-      .catch((e: Error) => !cancelled && setError(e.message));
-    return () => {
-      cancelled = true;
-    };
+    const fromUrl = readIdsFromUrl();
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- URL dan localStorage hanya ada di peramban
+    setSelectedIds([...new Set(fromUrl ?? DEFAULT_IDS)].slice(0, MAX_SELECTED));
+    try {
+      setSchoolProvinceState(localStorage.getItem(PROVINCE_KEY) ?? '');
+    } catch {}
   }, []);
+
+  // Ambil detail prodi yang dipilih dari API.
+  useEffect(() => {
+    if (selectedIds === null) return;
+    let alive = true;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- status muat untuk request di bawah
+    setLoadingPrograms(true);
+    fetchPrograms(selectedIds)
+      .then((items) => {
+        if (!alive) return;
+        setSelected(items);
+        setError(null);
+        // Buang id yang tidak ada di database (misalnya dari tautan lama).
+        if (items.length !== selectedIds.length) setSelectedIds(items.map((p) => p.id));
+      })
+      .catch((e: Error) => alive && setError(e.message))
+      .finally(() => alive && setLoadingPrograms(false));
+    return () => {
+      alive = false;
+    };
+  }, [selectedIds]);
 
   // Simpan pilihan di URL supaya perbandingan bisa dibagikan.
   useEffect(() => {
-    if (!programs) return;
+    if (selectedIds === null) return;
     const params = new URLSearchParams(window.location.search);
     params.delete('p');
     const rest = params.toString();
     const search = `?p=${selectedIds.join(',')}${rest ? '&' + rest : ''}`;
     window.history.replaceState(null, '', window.location.pathname + search + window.location.hash);
-  }, [programs, selectedIds]);
+  }, [selectedIds]);
 
-  const byId = useMemo(() => new Map((programs ?? []).map((p) => [p.id, p])), [programs]);
-  const keys = useMemo(() => (programs ?? []).map(searchKey), [programs]);
-  const provinces = useMemo(
-    () => [...new Set((programs ?? []).map((p) => p.province).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'id')),
-    [programs],
-  );
-  const degrees = useMemo(() => sortDegrees([...new Set((programs ?? []).map((p) => p.degree).filter(Boolean))]), [programs]);
-  const selected = useMemo(
-    () => selectedIds.map((id) => byId.get(id)).filter((p): p is Program => Boolean(p)),
-    [selectedIds, byId],
-  );
+  const setSchoolProvince = useCallback((v: string) => {
+    setSchoolProvinceState(v);
+    try {
+      localStorage.setItem(PROVINCE_KEY, v);
+    } catch {}
+  }, []);
 
   const toggle = useCallback((id: number) => {
     setSelectedIds((ids) => {
-      if (ids.includes(id)) return ids.filter((x) => x !== id);
-      if (ids.length >= MAX_SELECTED) return ids;
-      return [...ids, id];
+      const cur = ids ?? [];
+      if (cur.includes(id)) return cur.filter((x) => x !== id);
+      if (cur.length >= MAX_SELECTED) return cur;
+      return [...cur, id];
     });
   }, []);
 
   const move = useCallback((id: number, delta: number) => {
     setSelectedIds((ids) => {
-      const i = ids.indexOf(id);
+      const cur = ids ?? [];
+      const i = cur.indexOf(id);
       const j = i + delta;
-      if (i === -1 || j < 0 || j >= ids.length) return ids;
-      const next = [...ids];
+      if (i === -1 || j < 0 || j >= cur.length) return cur;
+      const next = [...cur];
       [next[i], next[j]] = [next[j], next[i]];
       return next;
     });
   }, []);
 
-  if (error) {
-    return (
-      <div className="container-x py-16">
-        <div className="rounded-lg bg-danger-soft p-5 text-danger">
-          <p className="font-semibold">Data prodi gagal dimuat.</p>
-          <p className="mt-1 text-sm">Coba muat ulang halaman. ({error})</p>
-        </div>
-      </div>
-    );
-  }
-
-  const loading = programs === null;
+  const failed = metaError || error;
+  const firstLoad = selectedIds === null || (loadingPrograms && selected.length === 0 && selectedIds.length > 0);
+  // Saat pilihan berubah, tampilkan urutan terbaru dari prodi yang sudah termuat.
+  const ordered = (selectedIds ?? [])
+    .map((id) => selected.find((p) => p.id === id))
+    .filter((p): p is Program => Boolean(p));
 
   return (
     <>
-      <SelectedTray selected={selected} loading={loading} onRemove={toggle} onMove={move} />
+      <SelectedTray selected={ordered} loading={firstLoad} onRemove={toggle} onMove={move} />
       <div className="container-x">
+        {failed && (
+          <div className="pt-10">
+            <ErrorBox title="Data gagal dimuat." detail={failed} />
+          </div>
+        )}
+
         <Section first id="cari" title="Cari prodi" desc="Ketik nama prodi, kampus, atau kota. Singkatan seperti UI atau ITS juga bisa.">
-          {loading ? (
-            <LoadingBlock rows={5} />
-          ) : (
+          {meta ? (
             <SearchPanel
-              programs={programs}
-              keys={keys}
-              provinces={provinces}
-              degrees={degrees}
-              selectedIds={selectedIds}
+              provinces={meta.provinces}
+              degrees={meta.degrees}
+              selectedIds={selectedIds ?? []}
               onToggle={toggle}
             />
+          ) : (
+            <LoadingBlock rows={5} label="Memuat pencarian…" />
           )}
         </Section>
 
@@ -124,11 +136,23 @@ export function Workbench({ coverage2026 }: { coverage2026: number }) {
           title="Bandingkan"
           desc="Kolom pertama dan kedua dihitung sebagai pilihan 1 dan 2 di SNBP. Kolom ketiga hanya pembanding."
         >
-          {loading ? <LoadingBlock rows={6} /> : <CompareTable selected={selected} />}
+          {firstLoad ? <LoadingBlock rows={6} /> : <CompareTable selected={ordered} />}
         </Section>
 
         <Section id="tren" title="Tren 2021–2026" desc="Pergerakan angka tiap prodi dari tahun ke tahun.">
-          {loading ? <LoadingBlock rows={6} /> : <TrendSection selected={selected} coverage2026={coverage2026} />}
+          {firstLoad || !meta ? (
+            <LoadingBlock rows={6} />
+          ) : (
+            <TrendSection selected={ordered} coverage2026={meta.counts.coverage2026} />
+          )}
+        </Section>
+
+        <Section
+          id="sekolah"
+          title="Kuota sekolah"
+          desc="Berapa siswa dari sekolahmu yang bisa jadi siswa eligible SNBP 2027. Cari dengan nama sekolah atau NPSN."
+        >
+          <SchoolLookup onProvince={setSchoolProvince} />
         </Section>
 
         <Section
@@ -136,20 +160,18 @@ export function Workbench({ coverage2026 }: { coverage2026: number }) {
           title="Aturan provinsi"
           desc="Kalau daftar dua prodi, minimal satu kampus harus di provinsi yang sama dengan sekolahmu. Kalau satu prodi, bebas."
         >
-          {loading ? <LoadingBlock rows={3} /> : <RuleChecker selected={selected} provinces={provinces} />}
+          {firstLoad || !meta ? (
+            <LoadingBlock rows={3} />
+          ) : (
+            <RuleChecker
+              selected={ordered}
+              provinces={meta.schoolProvinces}
+              school={schoolProvince}
+              onSchool={setSchoolProvince}
+            />
+          )}
         </Section>
       </div>
     </>
-  );
-}
-
-function LoadingBlock({ rows }: { rows: number }) {
-  return (
-    <div role="status" aria-label="Memuat data prodi" className="space-y-3">
-      <p className="label">Memuat data prodi…</p>
-      {Array.from({ length: rows }, (_, i) => (
-        <Skeleton key={i} className="h-14 w-full" />
-      ))}
-    </div>
   );
 }

@@ -40,7 +40,7 @@ export function formatIsoDate(iso: string | null | undefined) {
   return nfDate.format(parseIsoDate(iso));
 }
 
-export function formatDateRange(start: string, end: string) {
+export function formatDateRange(start: string, end: string | null) {
   if (!end || start === end) return formatIsoDate(start);
   const s = parseIsoDate(start);
   const e = parseIsoDate(end);

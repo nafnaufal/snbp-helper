@@ -1,6 +1,9 @@
+'use client';
+
 import type { ReactNode } from 'react';
-import type { Meta } from '@/lib/types';
+import { useMeta } from '@/lib/useMeta';
 import { formatInt } from '@/lib/format';
+import { LoadingBlock, SourceLink } from './ui';
 
 function Block({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -11,15 +14,20 @@ function Block({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
-export function AboutData({ meta }: { meta: Meta }) {
-  const { uktUnis, universities } = meta.counts;
+export function AboutData() {
+  const { meta } = useMeta();
+  if (!meta) return <LoadingBlock rows={4} />;
+  const c = meta.counts;
   const upcoming: [string, string][] = [
-    ['Kuota sekolah 2027 di web ini', 'Sudah ada data 42.634 sekolah, belum ditampilkan. Sisa 2 kabupaten masih error di server SNPMB.'],
     ['Kursi dan peminat 2027', 'Biasanya dirilis Februari.'],
-    ['Akreditasi prodi 146 prodi', 'Belum ada data untuk 146 dari 6.608 prodi.'],
-    [`UKT ${formatInt(universities - uktUnis)} PTN lain`, 'Ditambahkan bertahap.'],
-    ['Cek kelayakan per siswa', 'Setelah data kuota sekolah masuk.'],
+    ['Akreditasi prodi', `Belum ada data untuk ${formatInt(c.progAccredMissing)} dari ${formatInt(c.programs)} prodi.`],
+    [`UKT ${formatInt(c.universities - c.uktUnis)} PTN lain`, 'Ditambahkan bertahap.'],
+    ['Kuota sekolah setelah sanggah', 'Angka kuota sekarang dari pengumuman awal.'],
   ];
+  const accredNotes = [
+    c.uniAccredExpired && `masa berlaku SK akreditasi ${c.uniAccredExpired} kampus sudah lewat`,
+    c.uniAccredNoDecree && `${c.uniAccredNoDecree} kampus belum ada data nomor SK-nya`,
+  ].filter(Boolean);
 
   return (
     <div>
@@ -31,8 +39,26 @@ export function AboutData({ meta }: { meta: Meta }) {
               SNPMB.
             </li>
             <li>Mapel pendukung dari Kepmendikdasmen No. 102/M/2025.</li>
-            <li>Akreditasi kampus dan prodi dari direktori BAN-PT dan LAM, dan jadwal SNPMB 2027.</li>
-            <li>UKT untuk {formatInt(uktUnis)} PTN dan syarat khusus yang diumumkan kampus.</li>
+            <li>Akreditasi kampus dan prodi dari direktori BAN-PT dan LAM.</li>
+            <li>
+              UKT {formatInt(c.uktPrograms)} prodi di {formatInt(c.uktUnis)} PTN dan syarat khusus, dari laman resmi kampus.
+              Tiap tabel UKT dan syarat punya tautan sumbernya.
+            </li>
+            <li>
+              Kuota {formatInt(c.schoolsWithQuota)} sekolah, status PDSS, jadwal, dan angka nasional dari SNPMB.
+            </li>
+            {meta.documents.length > 0 && (
+              <li>
+                Dokumen SNPMB 2027:{' '}
+                {meta.documents.map((d, i) => (
+                  <span key={d.url}>
+                    {i > 0 && ', '}
+                    <SourceLink href={d.url}>{d.title}</SourceLink>
+                  </span>
+                ))}
+                .
+              </li>
+            )}
           </ul>
         </Block>
         <Block title="Menyusul">
@@ -52,8 +78,11 @@ export function AboutData({ meta }: { meta: Meta }) {
               Tiap PTN punya cara menilai sendiri (nilai rapor, mapel pendukung, prestasi, rekam jejak sekolah) dan tidak
               membukanya.
             </li>
-            <li>Belum ada data keikutsertaan sebagian PTKIN di SNBP 2027. Masa berlaku SK akreditasi 3 kampus sudah lewat dan 1 kampus belum ada data nomor SK-nya.</li>
-            <li>Semua berjalan di browsermu. Tidak perlu akun dan tidak ada data yang dikirim.</li>
+            {c.ptkinUnconfirmed > 0 && (
+              <li>Belum ada data keikutsertaan {formatInt(c.ptkinUnconfirmed)} PTKIN di SNBP 2027.</li>
+            )}
+            {accredNotes.length > 0 && <li>Akreditasi: {accredNotes.join(', ')}.</li>}
+            <li>Tidak perlu akun. Pilihan prodi dan centang jadwal hanya disimpan di browsermu.</li>
           </ul>
         </Block>
       </div>

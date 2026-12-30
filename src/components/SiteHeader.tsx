@@ -2,6 +2,7 @@ const NAV = [
   ['cari', 'Cari'],
   ['bandingkan', 'Bandingkan'],
   ['tren', 'Tren'],
+  ['sekolah', 'Kuota sekolah'],
   ['aturan-provinsi', 'Aturan provinsi'],
   ['jadwal', 'Jadwal'],
   ['tentang-data', 'Tentang data'],
@@ -18,7 +19,7 @@ export function SiteHeader() {
         <nav aria-label="Navigasi halaman" className="scroll-x -mr-2 min-w-0">
           <ul className="flex items-center">
             {NAV.map(([id, label], i) => (
-              <li key={id} className={i > 1 ? 'hidden md:block' : undefined}>
+              <li key={id} className={i > 1 ? (i > 4 ? 'hidden xl:block' : 'hidden md:block') : undefined}>
                 <a
                   href={`#${id}`}
                   className="block rounded-md px-2.5 py-1.5 text-sm whitespace-nowrap text-ink-2 transition-colors hover:bg-ink/5 hover:text-ink"
