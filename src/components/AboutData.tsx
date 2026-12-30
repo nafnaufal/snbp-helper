@@ -14,9 +14,9 @@ function Block({ title, children }: { title: string; children: ReactNode }) {
 export function AboutData({ meta }: { meta: Meta }) {
   const { uktUnis, universities } = meta.counts;
   const upcoming: [string, string][] = [
-    ['Kuota sekolah 2027', 'Diumumkan SNPMB 29 Des 2026. Belum ada data.'],
+    ['Kuota sekolah 2027 di web ini', 'Sudah ada data 42.634 sekolah, belum ditampilkan. Sisa 2 kabupaten masih error di server SNPMB.'],
     ['Kursi dan peminat 2027', 'Biasanya dirilis Februari.'],
-    ['Akreditasi prodi', 'Belum ada data. Yang tampil sekarang akreditasi kampus.'],
+    ['Akreditasi prodi 146 prodi', 'Belum ada data untuk 146 dari 6.608 prodi.'],
     [`UKT ${formatInt(universities - uktUnis)} PTN lain`, 'Ditambahkan bertahap.'],
     ['Cek kelayakan per siswa', 'Setelah data kuota sekolah masuk.'],
   ];
@@ -31,7 +31,7 @@ export function AboutData({ meta }: { meta: Meta }) {
               SNPMB.
             </li>
             <li>Mapel pendukung dari Kepmendikdasmen No. 102/M/2025.</li>
-            <li>Akreditasi kampus dan jadwal SNPMB 2027.</li>
+            <li>Akreditasi kampus dan prodi dari direktori BAN-PT dan LAM, dan jadwal SNPMB 2027.</li>
             <li>UKT untuk {formatInt(uktUnis)} PTN dan syarat khusus yang diumumkan kampus.</li>
           </ul>
         </Block>
@@ -52,7 +52,7 @@ export function AboutData({ meta }: { meta: Meta }) {
               Tiap PTN punya cara menilai sendiri (nilai rapor, mapel pendukung, prestasi, rekam jejak sekolah) dan tidak
               membukanya.
             </li>
-            <li>Belum ada data keikutsertaan sebagian PTKIN di SNBP 2027 dan nomor SK sebagian akreditasi kampus.</li>
+            <li>Belum ada data keikutsertaan sebagian PTKIN di SNBP 2027. Masa berlaku SK akreditasi 3 kampus sudah lewat dan 1 kampus belum ada data nomor SK-nya.</li>
             <li>Semua berjalan di browsermu. Tidak perlu akun dan tidak ada data yang dikirim.</li>
           </ul>
         </Block>

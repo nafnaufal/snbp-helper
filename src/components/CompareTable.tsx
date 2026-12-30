@@ -90,7 +90,19 @@ const ROWS: Row[] = [
   {
     group: 'Kampus',
     label: 'Akreditasi prodi',
-    render: () => <NA />,
+    render: (p) => {
+      if (!p.progAccred) return <NA />;
+      const st = ACCRED_STATUS[p.progAccredStatus ?? ''] ?? { label: p.progAccredStatus || 'Belum ada data', tone: 'neutral' as const };
+      return (
+        <>
+          <span className="font-medium">{p.progAccred}</span>
+          {p.progAccredUntil && <Note>Berlaku sampai {p.progAccredUntil}</Note>}
+          <span className="mt-1.5 block">
+            <Badge tone={st.tone}>{st.label}</Badge>
+          </span>
+        </>
+      );
+    },
   },
   {
     group: 'Biaya dan syarat',
@@ -215,6 +227,7 @@ function notesFor(p: Program): string[] {
   if (p.accredStatus === 'kosong') out.push('Belum ada data akreditasi kampus.');
   if (p.accredStatus === 'kedaluwarsa_perlu_cek') out.push('Masa berlaku SK akreditasi kampus sudah lewat.');
   if (isPtkinInference(p)) out.push('Belum ada data keikutsertaan kampus ini di SNBP 2027.');
+  if (!p.progAccred) out.push('Belum ada data akreditasi prodi.');
   if (!p.reqs?.length) out.push('Belum ada data syarat khusus.');
   const over = (p.hist ?? []).filter((r) => r[5]?.includes('diterima_melebihi_daya_tampung')).map((r) => r[0]);
   if (over.length) out.push(`Tahun ${over.join(', ')}: yang diterima lebih banyak dari kursi.`);
