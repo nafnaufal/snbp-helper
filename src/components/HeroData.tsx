@@ -14,24 +14,16 @@ export function HeroFacts() {
     [meta ? formatIsoDate(meta.dataDate) : '–', 'data diperbarui'],
   ];
   return (
-    <dl className="grid grid-cols-2 lg:grid-cols-4">
+    <dl className="grid grid-cols-2 gap-x-5 sm:gap-x-6 lg:grid-cols-12 lg:gap-x-8">
       {facts.map(([value, label], i) => (
-        <div
-          key={label}
-          className={cx(
-            'flex flex-col-reverse py-4 sm:py-5',
-            i % 2 === 1 && 'border-l border-ink pl-4 sm:pl-6',
-            i >= 2 && 'border-t border-ink lg:border-t-0',
-            i === 2 && 'lg:border-l lg:pl-6',
-          )}
-        >
+        <div key={label} className={cx('flex flex-col-reverse pt-5 lg:col-span-3', i >= 2 && 'max-lg:mt-1')}>
           <dt className="label mt-1">{label}</dt>
           <dd className="text-xl font-semibold tracking-[-0.02em] tabular-nums sm:text-2xl" aria-busy={!meta}>
             {value}
           </dd>
         </div>
       ))}
-      <p className="label col-span-2 border-t border-ink py-3 sm:hidden">Bukan situs resmi SNPMB</p>
+      <p className="label col-span-2 mt-6 sm:hidden">Bukan situs resmi SNPMB</p>
     </dl>
   );
 }
@@ -82,20 +74,20 @@ export function SeatsSkyline() {
   const year = meta?.yearTotals.at(-1)?.year;
   return (
     <figure
-      className="pointer-events-none relative h-44 sm:h-60 lg:absolute lg:inset-x-0 lg:bottom-0 lg:h-[72%]"
+      className="pointer-events-none relative mt-10 h-36 sm:h-48 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0 lg:h-[58%]"
       aria-label={top ? `Kursi SNBP ${year} di ${rows.length} PTN. Terbanyak ${top[0]}, ${formatInt(top[1])} kursi.` : undefined}
     >
       <div className="absolute inset-0 flex items-end gap-px sm:gap-[2px]" aria-hidden="true">
         {rows.map(([name, seats], i) => (
           <div
             key={name + i}
-            className={cx('min-w-0 flex-1', i === rows.length - 1 ? 'bg-accent' : 'bg-ink')}
+            className={cx('flex-1', i === rows.length - 1 ? 'min-w-[3px] bg-accent' : 'min-w-0 bg-ink')}
             style={{ height: `${Math.max(1.5, (seats / max) * 100)}%` }}
           />
         ))}
       </div>
       {top && (
-        <figcaption className="container-x absolute inset-x-0 top-0 flex justify-end">
+        <figcaption className="absolute right-0 bottom-full mb-3 flex justify-end">
           <span className="text-right text-xs leading-snug sm:text-[13px]">
             <span className="font-semibold text-accent">
               {top[0]} {formatInt(top[1])}
