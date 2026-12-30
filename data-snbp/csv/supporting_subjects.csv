@@ -1,0 +1,457 @@
+program_group_id,subject_id,curriculum,note
+1,25,merdeka,
+1,25,k13_ipa,
+1,25,k13_ips,
+1,25,k13_bahasa,
+1,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+1,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+2,23,merdeka,
+2,24,k13_ipa,
+2,24,k13_ips,
+2,24,k13_bahasa,
+2,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+2,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+3,4,merdeka,Teks sel lampiran: Bahasa Indonesia Tingkat Lanjut dan/atau Bahasa Inggris
+3,5,merdeka,Teks sel lampiran: Bahasa Indonesia Tingkat Lanjut dan/atau Bahasa Inggris
+3,3,k13_ipa,Teks sel lampiran: Bahasa Indonesia dan/atau Bahasa Inggris
+3,5,k13_ipa,Teks sel lampiran: Bahasa Indonesia dan/atau Bahasa Inggris
+3,3,k13_ips,Teks sel lampiran: Bahasa Indonesia dan/atau Bahasa Inggris
+3,5,k13_ips,Teks sel lampiran: Bahasa Indonesia dan/atau Bahasa Inggris
+3,3,k13_bahasa,Teks sel lampiran: Bahasa Indonesia dan/atau Bahasa Inggris
+3,5,k13_bahasa,Teks sel lampiran: Bahasa Indonesia dan/atau Bahasa Inggris
+3,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+3,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+4,4,merdeka,Teks sel lampiran: Bahasa Indonesia Tingkat Lanjut dan/atau bahasa asing yang relevan
+4,27,merdeka,Teks sel lampiran: Bahasa Indonesia Tingkat Lanjut dan/atau bahasa asing yang relevan
+4,3,k13_ipa,Teks sel lampiran: Bahasa Indonesia dan/atau bahasa asing yang relevan
+4,27,k13_ipa,Teks sel lampiran: Bahasa Indonesia dan/atau bahasa asing yang relevan
+4,3,k13_ips,Teks sel lampiran: Bahasa Indonesia dan/atau bahasa asing yang relevan
+4,27,k13_ips,Teks sel lampiran: Bahasa Indonesia dan/atau bahasa asing yang relevan
+4,3,k13_bahasa,Teks sel lampiran: Bahasa Indonesia dan/atau bahasa asing yang relevan
+4,27,k13_bahasa,Teks sel lampiran: Bahasa Indonesia dan/atau bahasa asing yang relevan
+4,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+4,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+5,26,merdeka,
+5,24,k13_ipa,
+5,26,k13_ips,
+5,1,k13_bahasa,
+5,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+5,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+6,26,merdeka,
+6,24,k13_ipa,
+6,26,k13_ips,
+6,1,k13_bahasa,
+6,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+6,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+7,10,merdeka,Teks sel lampiran: Ekonomi dan/atau Matematika
+7,14,merdeka,Teks sel lampiran: Ekonomi dan/atau Matematika
+7,14,k13_ipa,
+7,10,k13_ips,Teks sel lampiran: Ekonomi dan/atau Matematika
+7,14,k13_ips,Teks sel lampiran: Ekonomi dan/atau Matematika
+7,14,k13_bahasa,
+7,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+7,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+8,21,merdeka,
+8,18,k13_ipa,
+8,18,k13_ips,
+8,18,k13_bahasa,
+8,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+8,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+9,26,merdeka,Teks sel lampiran: Sosiologi dan/atau Matematika
+9,14,merdeka,Teks sel lampiran: Sosiologi dan/atau Matematika
+9,14,k13_ipa,
+9,26,k13_ips,
+9,14,k13_bahasa,
+9,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+9,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+10,13,merdeka,
+10,13,k13_ipa,
+10,13,k13_ips,
+10,13,k13_bahasa,
+10,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+10,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+11,11,merdeka,Teks sel lampiran: Fisika dan/atau Matematika Tingkat Lanjut
+11,15,merdeka,Teks sel lampiran: Fisika dan/atau Matematika Tingkat Lanjut
+11,11,k13_ipa,Teks sel lampiran: Fisika dan/atau Matematika dari kelompok peminatan MIPA
+11,16,k13_ipa,Teks sel lampiran: Fisika dan/atau Matematika dari kelompok peminatan MIPA
+11,11,k13_ips,Teks sel lampiran: Fisika dan/atau Geografi
+11,12,k13_ips,Teks sel lampiran: Fisika dan/atau Geografi
+11,11,k13_bahasa,Teks sel lampiran: Fisika dan/atau Matematika
+11,14,k13_bahasa,Teks sel lampiran: Fisika dan/atau Matematika
+11,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+11,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+12,8,merdeka,
+12,8,k13_ipa,
+12,8,k13_ips,Teks sel lampiran: Biologi dan/atau Geografi
+12,12,k13_ips,Teks sel lampiran: Biologi dan/atau Geografi
+12,8,k13_bahasa,
+12,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+12,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+13,8,merdeka,
+13,8,k13_ipa,
+13,8,k13_ips,
+13,8,k13_bahasa,
+13,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+13,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+14,11,merdeka,
+14,11,k13_ipa,
+14,11,k13_ips,
+14,11,k13_bahasa,
+14,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+14,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+15,11,merdeka,
+15,11,k13_ipa,
+15,11,k13_ips,
+15,11,k13_bahasa,
+15,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+15,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+16,11,merdeka,Teks sel lampiran: Fisika dan/atau Matematika Tingkat Lanjut
+16,15,merdeka,Teks sel lampiran: Fisika dan/atau Matematika Tingkat Lanjut
+16,11,k13_ipa,Teks sel lampiran: Fisika dan/atau Matematika dari kelompok peminatan MIPA
+16,16,k13_ipa,Teks sel lampiran: Fisika dan/atau Matematika dari kelompok peminatan MIPA
+16,11,k13_ips,Teks sel lampiran: Fisika dan/atau Matematika
+16,14,k13_ips,Teks sel lampiran: Fisika dan/atau Matematika
+16,11,k13_bahasa,Teks sel lampiran: Fisika dan/atau Matematika
+16,14,k13_bahasa,Teks sel lampiran: Fisika dan/atau Matematika
+16,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+16,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+17,15,merdeka,
+17,16,k13_ipa,
+17,14,k13_ips,
+17,14,k13_bahasa,
+17,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+17,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+18,15,merdeka,
+18,16,k13_ipa,
+18,14,k13_ips,
+18,14,k13_bahasa,
+18,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+18,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+19,15,merdeka,
+19,16,k13_ipa,
+19,14,k13_ips,
+19,14,k13_bahasa,
+19,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+19,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+20,8,merdeka,
+20,8,k13_ipa,
+20,8,k13_ips,
+20,8,k13_bahasa,
+20,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+20,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+21,8,merdeka,
+21,8,k13_ipa,
+21,8,k13_ips,
+21,8,k13_bahasa,
+21,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+21,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+22,8,merdeka,
+22,8,k13_ipa,
+22,8,k13_ips,
+22,8,k13_bahasa,
+22,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+22,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+23,14,merdeka,Teks sel lampiran: Matematika dan/atau Fisika
+23,11,merdeka,Teks sel lampiran: Matematika dan/atau Fisika
+23,14,k13_ipa,Teks sel lampiran: Matematika dan/atau Fisika
+23,11,k13_ipa,Teks sel lampiran: Matematika dan/atau Fisika
+23,14,k13_ips,Teks sel lampiran: Matematika dan/atau Fisika
+23,11,k13_ips,Teks sel lampiran: Matematika dan/atau Fisika
+23,14,k13_bahasa,Teks sel lampiran: Matematika dan/atau Fisika
+23,11,k13_bahasa,Teks sel lampiran: Matematika dan/atau Fisika
+23,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+23,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+24,10,merdeka,Teks sel lampiran: Ekonomi dan/atau Matematika
+24,14,merdeka,Teks sel lampiran: Ekonomi dan/atau Matematika
+24,14,k13_ipa,
+24,10,k13_ips,Teks sel lampiran: Ekonomi dan/atau Matematika
+24,14,k13_ips,Teks sel lampiran: Ekonomi dan/atau Matematika
+24,14,k13_bahasa,
+24,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+24,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+25,25,merdeka,Teks sel lampiran: Seni Budaya dan/atau Matematika
+25,14,merdeka,Teks sel lampiran: Seni Budaya dan/atau Matematika
+25,25,k13_ipa,Teks sel lampiran: Seni Budaya dan/atau Matematika
+25,14,k13_ipa,Teks sel lampiran: Seni Budaya dan/atau Matematika
+25,25,k13_ips,Teks sel lampiran: Seni Budaya dan/atau Matematika
+25,14,k13_ips,Teks sel lampiran: Seni Budaya dan/atau Matematika
+25,25,k13_bahasa,Teks sel lampiran: Seni Budaya dan/atau Matematika
+25,14,k13_bahasa,Teks sel lampiran: Seni Budaya dan/atau Matematika
+25,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+25,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+26,10,merdeka,
+26,14,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+26,10,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+26,10,k13_ips,
+26,14,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+26,10,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+26,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+26,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+27,10,merdeka,
+27,14,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+27,10,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+27,10,k13_ips,
+27,14,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+27,10,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+27,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+27,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+28,10,merdeka,
+28,14,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+28,10,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+28,10,k13_ips,
+28,14,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+28,10,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+28,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+28,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+29,10,merdeka,
+29,14,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+29,10,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+29,10,k13_ips,
+29,14,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+29,10,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+29,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+29,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+30,10,merdeka,
+30,14,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+30,10,k13_ipa,Teks sel lampiran: Matematika dan/atau Ekonomi
+30,10,k13_ips,
+30,14,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+30,10,k13_bahasa,Teks sel lampiran: Matematika dan/atau Ekonomi
+30,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+30,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+31,26,merdeka,Teks sel lampiran: Sosiologi dan/atau Antropologi
+31,1,merdeka,Teks sel lampiran: Sosiologi dan/atau Antropologi
+31,3,k13_ipa,Teks sel lampiran: Bahasa Indonesia dan/atau Sosiologi
+31,26,k13_ipa,Teks sel lampiran: Bahasa Indonesia dan/atau Sosiologi
+31,26,k13_ips,
+31,1,k13_bahasa,Teks sel lampiran: Antropologi dan/atau Sosiologi
+31,26,k13_bahasa,Teks sel lampiran: Antropologi dan/atau Sosiologi
+31,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+31,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+32,19,merdeka,Bukan nama mapel spesifik; frasa persis lampiran untuk semua kurikulum
+32,19,k13_ipa,Bukan nama mapel spesifik; frasa persis lampiran untuk semua kurikulum
+32,19,k13_ips,Bukan nama mapel spesifik; frasa persis lampiran untuk semua kurikulum
+32,19,k13_bahasa,Bukan nama mapel spesifik; frasa persis lampiran untuk semua kurikulum
+32,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+32,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+33,11,merdeka,Teks sel lampiran: Fisika/Kimia dan/atau Matematika Tingkat Lanjut
+33,13,merdeka,Teks sel lampiran: Fisika/Kimia dan/atau Matematika Tingkat Lanjut
+33,15,merdeka,Teks sel lampiran: Fisika/Kimia dan/atau Matematika Tingkat Lanjut
+33,11,k13_ipa,Teks sel lampiran: Fisika/Kimia dan/atau Matematika dari kelompok peminatan MIPA
+33,13,k13_ipa,Teks sel lampiran: Fisika/Kimia dan/atau Matematika dari kelompok peminatan MIPA
+33,16,k13_ipa,Teks sel lampiran: Fisika/Kimia dan/atau Matematika dari kelompok peminatan MIPA
+33,11,k13_ips,Teks sel lampiran: Fisika/Kimia dan/atau Matematika
+33,13,k13_ips,Teks sel lampiran: Fisika/Kimia dan/atau Matematika
+33,14,k13_ips,Teks sel lampiran: Fisika/Kimia dan/atau Matematika
+33,11,k13_bahasa,Teks sel lampiran: Fisika/Kimia dan/atau Matematika
+33,13,k13_bahasa,Teks sel lampiran: Fisika/Kimia dan/atau Matematika
+33,14,k13_bahasa,Teks sel lampiran: Fisika/Kimia dan/atau Matematika
+33,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+33,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+34,8,merdeka,
+34,8,k13_ipa,
+34,8,k13_ips,
+34,8,k13_bahasa,
+34,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+34,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+35,8,merdeka,
+35,8,k13_ipa,
+35,8,k13_ips,
+35,8,k13_bahasa,
+35,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+35,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+36,8,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+36,13,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+36,8,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+36,13,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+36,8,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+36,13,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+36,8,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+36,13,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+36,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+36,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+37,8,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+37,13,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+37,8,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+37,13,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+37,8,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+37,13,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+37,8,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+37,13,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+37,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+37,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+38,8,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+38,13,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+38,8,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+38,13,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+38,8,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+38,13,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+38,8,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+38,13,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+38,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+38,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+39,8,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+39,13,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+39,8,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+39,13,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+39,8,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+39,13,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+39,8,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+39,13,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+39,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+39,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+40,8,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+40,13,merdeka,Teks sel lampiran: Biologi dan/atau Kimia
+40,8,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+40,13,k13_ipa,Teks sel lampiran: Biologi dan/atau Kimia
+40,8,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+40,13,k13_ips,Teks sel lampiran: Biologi dan/atau Kimia
+40,8,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+40,13,k13_bahasa,Teks sel lampiran: Biologi dan/atau Kimia
+40,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+40,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+41,8,merdeka,
+41,8,k13_ipa,
+41,26,k13_ips,Teks sel lampiran: Sosiologi dan/atau Biologi
+41,8,k13_ips,Teks sel lampiran: Sosiologi dan/atau Biologi
+41,8,k13_bahasa,
+41,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+41,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+42,8,merdeka,
+42,8,k13_ipa,
+42,8,k13_ips,
+42,8,k13_bahasa,
+42,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+42,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+43,8,merdeka,
+43,8,k13_ipa,
+43,8,k13_ips,
+43,8,k13_bahasa,
+43,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+43,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+44,8,merdeka,
+44,8,k13_ipa,
+44,8,k13_ips,
+44,8,k13_bahasa,
+44,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+44,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+45,15,merdeka,
+45,16,k13_ipa,
+45,14,k13_ips,
+45,14,k13_bahasa,
+45,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+45,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+46,26,merdeka,Teks sel lampiran: Sosiologi dan/atau Pendidikan Pancasila
+46,21,merdeka,Teks sel lampiran: Sosiologi dan/atau Pendidikan Pancasila
+46,18,k13_ipa,
+46,26,k13_ips,Teks sel lampiran: Sosiologi dan/atau PPKn
+46,18,k13_ips,Teks sel lampiran: Sosiologi dan/atau PPKn
+46,18,k13_bahasa,
+46,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+46,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+47,26,merdeka,
+47,18,k13_ipa,Teks sel lampiran: PPKn dan/atau Sosiologi
+47,26,k13_ipa,Teks sel lampiran: PPKn dan/atau Sosiologi
+47,26,k13_ips,
+47,18,k13_bahasa,Teks sel lampiran: PPKn dan/atau Antropologi
+47,1,k13_bahasa,Teks sel lampiran: PPKn dan/atau Antropologi
+47,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+47,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+48,26,merdeka,
+48,18,k13_ipa,Teks sel lampiran: PPKn dan/atau Sosiologi
+48,26,k13_ipa,Teks sel lampiran: PPKn dan/atau Sosiologi
+48,26,k13_ips,
+48,18,k13_bahasa,Teks sel lampiran: PPKn dan/atau Antropologi
+48,1,k13_bahasa,Teks sel lampiran: PPKn dan/atau Antropologi
+48,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+48,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+49,20,merdeka,"Teks sel lampiran: Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK) dan/atau Biologi"
+49,8,merdeka,"Teks sel lampiran: Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK) dan/atau Biologi"
+49,20,k13_ipa,"Teks sel lampiran: Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK) dan/atau Biologi"
+49,8,k13_ipa,"Teks sel lampiran: Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK) dan/atau Biologi"
+49,17,k13_ips,
+49,17,k13_bahasa,
+49,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+49,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+50,10,merdeka,Teks sel lampiran: Ekonomi dan/atau Bahasa Inggris Tingkat Lanjut/Bahasa Asing lainnya
+50,6,merdeka,Teks sel lampiran: Ekonomi dan/atau Bahasa Inggris Tingkat Lanjut/Bahasa Asing lainnya
+50,2,merdeka,Teks sel lampiran: Ekonomi dan/atau Bahasa Inggris Tingkat Lanjut/Bahasa Asing lainnya
+50,5,k13_ipa,Teks sel lampiran: Bahasa Inggris dan/atau Ekonomi
+50,10,k13_ipa,Teks sel lampiran: Bahasa Inggris dan/atau Ekonomi
+50,10,k13_ips,Teks sel lampiran: Ekonomi dan/atau Bahasa Inggris
+50,5,k13_ips,Teks sel lampiran: Ekonomi dan/atau Bahasa Inggris
+50,7,k13_bahasa,Teks sel lampiran: Bahasa dan Sastra Inggris dan/atau Bahasa Asing lainnya
+50,2,k13_bahasa,Teks sel lampiran: Bahasa dan Sastra Inggris dan/atau Bahasa Asing lainnya
+50,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+50,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+51,15,merdeka,
+51,16,k13_ipa,
+51,14,k13_ips,
+51,14,k13_bahasa,
+51,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+51,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+52,8,merdeka,Teks sel lampiran: Biologi dan/atau Matematika
+52,14,merdeka,Teks sel lampiran: Biologi dan/atau Matematika
+52,8,k13_ipa,Teks sel lampiran: Biologi dan/atau Matematika
+52,14,k13_ipa,Teks sel lampiran: Biologi dan/atau Matematika
+52,8,k13_ips,Teks sel lampiran: Biologi dan/atau Matematika
+52,14,k13_ips,Teks sel lampiran: Biologi dan/atau Matematika
+52,8,k13_bahasa,Teks sel lampiran: Biologi dan/atau Matematika
+52,14,k13_bahasa,Teks sel lampiran: Biologi dan/atau Matematika
+52,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+52,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+53,12,merdeka,Teks sel lampiran: Geografi dan/atau Matematika
+53,14,merdeka,Teks sel lampiran: Geografi dan/atau Matematika
+53,11,k13_ipa,Teks sel lampiran: Fisika dan/atau Matematika
+53,14,k13_ipa,Teks sel lampiran: Fisika dan/atau Matematika
+53,12,k13_ips,Teks sel lampiran: Geografi dan/atau Matematika
+53,14,k13_ips,Teks sel lampiran: Geografi dan/atau Matematika
+53,14,k13_bahasa,
+53,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+53,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+54,8,merdeka,Teks sel lampiran: Biologi dan/atau Matematika Tingkat Lanjut
+54,15,merdeka,Teks sel lampiran: Biologi dan/atau Matematika Tingkat Lanjut
+54,8,k13_ipa,Teks sel lampiran: Biologi dan/atau Matematika dari kelompok peminatan MIPA
+54,16,k13_ipa,Teks sel lampiran: Biologi dan/atau Matematika dari kelompok peminatan MIPA
+54,8,k13_ips,Teks sel lampiran: Biologi dan/atau Matematika
+54,14,k13_ips,Teks sel lampiran: Biologi dan/atau Matematika
+54,8,k13_bahasa,Teks sel lampiran: Biologi dan/atau Matematika
+54,14,k13_bahasa,Teks sel lampiran: Biologi dan/atau Matematika
+54,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+54,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+55,8,merdeka,
+55,8,k13_ipa,
+55,8,k13_ips,
+55,8,k13_bahasa,
+55,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+55,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+56,13,merdeka,Teks sel lampiran: Kimia dan/atau Biologi
+56,8,merdeka,Teks sel lampiran: Kimia dan/atau Biologi
+56,13,k13_ipa,Teks sel lampiran: Kimia dan/atau Biologi
+56,8,k13_ipa,Teks sel lampiran: Kimia dan/atau Biologi
+56,13,k13_ips,Teks sel lampiran: Kimia dan/atau Biologi
+56,8,k13_ips,Teks sel lampiran: Kimia dan/atau Biologi
+56,13,k13_bahasa,Teks sel lampiran: Kimia dan/atau Biologi
+56,8,k13_bahasa,Teks sel lampiran: Kimia dan/atau Biologi
+56,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+56,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+57,15,merdeka,
+57,16,k13_ipa,
+57,14,k13_ips,
+57,14,k13_bahasa,
+57,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+57,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+58,8,merdeka,
+58,8,k13_ipa,
+58,8,k13_ips,
+58,8,k13_bahasa,
+58,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+58,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+59,1,merdeka,Teks sel lampiran: Antropologi dan/atau Sosiologi
+59,26,merdeka,Teks sel lampiran: Antropologi dan/atau Sosiologi
+59,18,k13_ipa,Teks sel lampiran: PPKn dan/atau Sosiologi
+59,26,k13_ipa,Teks sel lampiran: PPKn dan/atau Sosiologi
+59,26,k13_ips,
+59,1,k13_bahasa,
+59,9,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok
+59,22,smk,Diktum KETIGA Kepmen 102/M/2025 (bukan kolom lampiran): nilai mapel ini bagi lulusan SMK/MAK merupakan komponen SNBP untuk mendukung program studi yang dipilih; diterapkan ke semua kelompok

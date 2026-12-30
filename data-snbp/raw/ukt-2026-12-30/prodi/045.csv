@@ -1,0 +1,65 @@
+study_program_id,name,degree,code
+2377,Teknik Mesin,D3,21401
+2378,Teknik Sipil,D3,22401
+2379,Manajemen Konstruksi,D4,22302
+2380,Akuntansi,S1,62201
+2381,Arsitektur,S1,23201
+2382,Bimbingan Konseling,S1,86201
+2383,Biologi,S1,46201
+2384,Bisnis Digital,S1,61209
+2385,Fisika,S1,45201
+2386,Gizi,S1,13211
+2387,Hukum Bisnis,S1,74202
+2388,Ilmu Ekonomi,S1,60201
+2389,Ilmu Keolahragaan,S1,89201
+2390,Ilmu Komputer,S1,55201
+2391,Kedokteran,S1,11203
+2392,Kewirausahaan,S1,94202
+2393,Kimia,S1,47201
+2394,Manajemen,S1,61201
+2395,Matematika,S1,44201
+2396,Pendidikan Administrasi Perkantoran,S1,61208
+2397,Pendidikan Akuntansi,S1,87209
+2398,Pendidikan Antropologi,S1,87204
+2399,Pendidikan Bahasa Dan Sastra Indonesia,S1,88201
+2400,Pendidikan Bahasa Inggris,S1,88203
+2401,Pendidikan Bahasa Jerman,S1,88207
+2402,Pendidikan Bahasa Perancis,S1,88206
+2403,Pendidikan Biologi,S1,84205
+2404,Pendidikan Bisnis,S1,63211
+2405,Pendidikan Ekonomi,S1,87203
+2406,Pendidikan Fisika,S1,84203
+2407,Pendidikan Geografi,S1,87202
+2408,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+2409,Pendidikan Guru Sekolah Dasar,S1,86206
+2410,Pendidikan Ilmu Pengetahuan Alam,S1,84206
+2411,"Pendidikan Jasmani, Kesehatan & Rekreasi",S1,85201
+2412,Pendidikan Kepelatihan Olahraga,S1,85202
+2413,Pendidikan Kesejahteraan Keluarga,S1,83206
+2414,Pendidikan Kimia,S1,84204
+2415,Pendidikan Luar Sekolah,S1,86205
+2416,Pendidikan Matematika,S1,84202
+2417,Pendidikan Musik,S1,87121
+2418,Pendidikan Pancasila Dan Kewarganegaraan,S1,87205
+2419,Pendidikan Sejarah,S1,87201
+2420,"Pendidikan Seni Drama, Tari Dan Musik",S1,88209
+2421,Pendidikan Seni Rupa,S1,88210
+2422,Pendidikan Tari,S1,88212
+2423,Pendidikan Tata Boga,S1,83211
+2424,Pendidikan Tata Busana,S1,83314
+2425,Pendidikan Tata Rias,S1,83213
+2426,Pendidikan Teknik Bangunan,S1,83205
+2427,Pendidikan Teknik Elektro,S1,83201
+2428,Pendidikan Teknik Mesin,S1,83203
+2429,Pendidikan Teknik Otomotif,S1,83204
+2430,Pendidikan Teknologi Informatika dan Komputer,S1,83207
+2431,Sains Informasi Geografi,S1,51202
+2432,Sastra Indonesia,S1,79201
+2433,Sastra Inggris,S1,79202
+2434,Seni Pertunjukan,S1,88214
+2435,Statistika,S1,49201
+2436,Teknik Elektro,S1,20201
+2437,Teknik Sipil,S1,22201
+2438,Pendidikan Profesi Dokter,profesi,11903
+2439,Pendidikan Profesi Guru,profesi,86904
+2440,Profesi Insinyur,profesi,23902

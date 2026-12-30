@@ -1,0 +1,57 @@
+study_program_id,name,degree,code
+200,Aktuaria,S1,94203
+201,Arsitektur,S1,23201
+202,Astronomi,S1,50201
+203,Biologi,S1,46201
+204,Desain Interior,S1,90221
+205,Desain Komunikasi Visual,S1,90241
+206,Desain Produk,S1,90231
+207,Farmasi Klinik Dan Komunitas,S1,48202
+208,Fisika,S1,45201
+209,Kewirausahaan,S1,94202
+210,Kimia,S1,47201
+211,Kriya,S1,90211
+212,Kriya (Kampus Cirebon),S1,90214
+213,Manajemen,S1,61201
+214,Manajemen Rekayasa,S1,26202
+215,Matematika,S1,44201
+216,Meteorologi,S1,33202
+217,Mikrobiologi,S1,46202
+218,Oseanografi,S1,54241
+219,Perencanaan Wilayah Dan Kota,S1,35201
+220,Perencanaan Wilayah dan Kota (Kampus Cirebon),S1,35203
+221,Rekayasa Hayati,S1,46203
+222,Rekayasa Infrastruktur Lingkungan,S1,22104
+223,Rekayasa Kehutanan,S1,54251
+224,Rekayasa Pertanian,S1,54211
+225,Sains Dan Teknologi Farmasi,S1,48201
+226,Seni Rupa,S1,90201
+227,Sistem dan Teknologi Informasi,S1,59201
+228,Teknik Bioenergi dan Kemurgi,S1,21012
+229,Teknik Biomedis,S1,11410
+231,Teknik Dirgantara,S1,40201
+232,Teknik Elektro,S1,20201
+233,Teknik Fisika,S1,30201
+234,Teknik Geodesi Dan Geomatika,S1,29201
+235,Teknik Geofisika,S1,33201
+236,Teknik Geologi,S1,34201
+237,Teknik Industri,S1,26201
+238,Teknik Industri (Kampus Cirebon),S1,26215
+239,Teknik Informatika,S1,55201
+240,Teknik Kelautan,S1,38201
+241,Teknik Kimia,S1,24201
+242,Teknik Lingkungan,S1,25201
+243,Teknik Material,S1,28201
+244,Teknik Mesin,S1,21201
+245,Teknik Metalurgi,S1,27201
+246,Teknik Pangan,S1,41221
+247,Teknik Perminyakan,S1,32201
+248,Teknik Pertambangan,S1,31201
+249,Teknik Sipil,S1,22201
+250,Teknik Telekomunikasi,S1,20202
+251,Teknik Tenaga Listrik,S1,20203
+230,Teknik dan Pengelolaan Sumber Daya Air,S1,54244
+252,Teknologi Pasca Panen,S1,41231
+253,Profesi Apoteker,profesi,48901
+254,Profesi Arsitek,profesi,23901
+255,Profesi Insinyur,profesi,23902

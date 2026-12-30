@@ -1,0 +1,36 @@
+{
+  "status": 0,
+  "msg": "ok",
+  "data": [
+    {
+      "Kode_Kab": "010100",
+      "Nama_Kab": "Kab. Kepulauan Seribu",
+      "Master_Kab": "010000"
+    },
+    {
+      "Kode_Kab": "016000",
+      "Nama_Kab": "Kota Jakarta Pusat",
+      "Master_Kab": "010000"
+    },
+    {
+      "Kode_Kab": "016100",
+      "Nama_Kab": "Kota Jakarta Utara",
+      "Master_Kab": "010000"
+    },
+    {
+      "Kode_Kab": "016200",
+      "Nama_Kab": "Kota Jakarta Barat",
+      "Master_Kab": "010000"
+    },
+    {
+      "Kode_Kab": "016300",
+      "Nama_Kab": "Kota Jakarta Selatan",
+      "Master_Kab": "010000"
+    },
+    {
+      "Kode_Kab": "016400",
+      "Nama_Kab": "Kota Jakarta Timur",
+      "Master_Kab": "010000"
+    }
+  ]
+}

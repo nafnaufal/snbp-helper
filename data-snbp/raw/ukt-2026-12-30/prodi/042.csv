@@ -1,0 +1,93 @@
+study_program_id,name,degree,code
+2139,Tata Busana,D3,94405
+2140,Akuntansi,D4,62301
+2141,Animasi,D4,90345
+2142,Bahasa Inggris,D4,79302
+2143,Mesin Otomotif,D4,21304
+2144,Promosi Kesehatan,D4,13331
+2145,Tata Boga,D4,62305
+2146,Teknik Elektro,D4,20307
+2147,Teknik Elektronika,D4,30302
+2148,Teknik Mesin,D4,21302
+2149,Teknik Sipil Bangunan Gedung,D4,22305
+2150,Administrasi Bisnis,S1,63211
+2151,Administrasi Kesehatan,S1,13261
+2152,Administrasi Pendidikan,S1,86204
+2153,Akuntansi,S1,62201
+2154,Arsitektur,S1,23201
+2155,Bahasa dan Sastra Indonesia,S1,79201
+2156,Bimbingan Dan Konseling,S1,86201
+2157,Biologi,S1,46201
+2158,Bioteknologi,S1,54207
+2159,Bisnis Digital,S1,61209
+2160,Desain Komunikasi Visual,S1,90241
+2161,Ekonomi Pembangunan,S1,60201
+2162,Fisika,S1,45201
+2163,Fisioterapi,S1,11202
+2164,Geografi,S1,51201
+2165,Gizi,S1,13211
+2166,Hukum Bisnis,S1,74202
+2167,Ilmu Administrasi Negara,S1,63201
+2168,Ilmu Keolahragaan,S1,89201
+2169,Kedokteran,S1,11203
+2170,Kewirausahaan,S1,94202
+2171,Kimia,S1,47201
+2172,Manajemen,S1,61201
+2173,Matematika,S1,44201
+2174,Pendidikan Administrasi Perkantoran,S1,87210
+2175,Pendidikan Akuntansi,S1,87209
+2176,Pendidikan Antropologi,S1,87274
+2177,Pendidikan Bahasa Arab,S1,88204
+2178,Pendidikan Bahasa Bugis,S1,88231
+2180,Pendidikan Bahasa Dan Sastra Indonesia,S1,88201
+2181,Pendidikan Bahasa Inggris,S1,88203
+2182,Pendidikan Bahasa Jerman,S1,88207
+2183,Pendidikan Bahasa Makassar,S1,88230
+2184,Pendidikan Bahasa Mandarin,S1,88208
+2179,Pendidikan Bahasa dan Sastra Daerah,S1,88202
+2185,Pendidikan Biologi,S1,84205
+2186,Pendidikan Ekonomi,S1,87203
+2187,Pendidikan Fisika,S1,84203
+2188,Pendidikan Geografi,S1,87202
+2189,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+2190,Pendidikan Guru Sekolah Dasar,S1,86206
+2191,Pendidikan IPA,S1,84201
+2192,Pendidikan IPS,S1,87220
+2193,"Pendidikan Jasmani, Kesehatan & Rekreasi",S1,85201
+2194,Pendidikan Kepelatihan Olahraga,S1,85202
+2195,Pendidikan Kesejahteraan Keluarga,S1,83206
+2196,Pendidikan Kimia,S1,84204
+2197,Pendidikan Luar Biasa,S1,86202
+2198,Pendidikan Luar Sekolah,S1,86205
+2199,Pendidikan Matematika,S1,84202
+2200,Pendidikan Pancasila Dan Kewarganegaraan,S1,87205
+2201,Pendidikan Sejarah,S1,87201
+2202,Pendidikan Seni Drama Tari dan Musik,S1,88209
+2203,Pendidikan Seni Rupa,S1,88210
+2204,Pendidikan Sosiologi,S1,87204
+2205,Pendidikan Teknik Bangunan,S1,83205
+2206,Pendidikan Teknik Elektro,S1,83201
+2207,Pendidikan Teknik Elektronika,S1,83202
+2208,Pendidikan Teknik Informatika & Komputer,S1,83207
+2209,Pendidikan Teknik Mesin,S1,83203
+2210,Pendidikan Teknik Otomotif,S1,83204
+2211,Pendidikan Teknologi Pertanian,S1,41231
+2212,Pendidikan Vokasional Mekatronika,S1,82101
+2213,Psikologi,S1,73201
+2214,Rekayasa Elektro,S1,20207
+2215,Rekayasa Industri,S1,26211
+2216,Sains Aktuaria,S1,94207
+2217,Sains Informasi Geografi,S1,51202
+2218,Sains Lingkungan,S1,95202
+2219,Sains Perikanan,S1,54277
+2220,Sastra Arab,S1,79223
+2221,Sastra Inggris,S1,79202
+2222,Seni Tari,S1,91231
+2223,Sosiologi,S1,69201
+2224,Statistika,S1,49201
+2225,Teknik Komputer,S1,56202
+2226,Teknologi Industri Pertanian,S1,41211
+2227,Teknologi Pendidikan,S1,86203
+2228,Pendidikan Profesi Dokter,profesi,11903
+2229,Pendidikan Profesi Guru,profesi,86904
+2230,Program Profesi Insinyur,profesi,23907

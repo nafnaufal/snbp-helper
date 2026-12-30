@@ -1,0 +1,80 @@
+study_program_id,name,degree,code
+1605,Akuntansi,D3,62401
+1606,Perpajakan,D3,63421
+1607,Administrasi Bisnis,S1,63211
+1608,Administrasi Publik,S1,63201
+1609,Agribisnis,S1,54201
+1610,Agribisnis (Kampus Kabupaten Kotabaru),S1,54235
+1611,Agroekoteknologi,S1,54211
+1612,Agronomi,S1,54204
+1613,Akuakultur,S1,54250
+1614,Akuakultur (Kampus Kabupaten Kotabaru),S1,54229
+1615,Akuntansi,S1,62201
+1616,Antropologi,S1,82201
+1617,Arsitektur,S1,23201
+1618,Bimbingan dan Konseling,S1,86201
+1619,Biologi,S1,46201
+1620,Ekonomi Pembangunan,S1,60201
+1621,Farmasi,S1,48201
+1622,Fisika,S1,45201
+1623,Geografi,S1,51201
+1624,Hukum,S1,74201
+1625,Ilmu Kelautan,S1,54241
+1626,Ilmu Komputer,S1,57201
+1627,Ilmu Komunikasi,S1,70201
+1628,Ilmu Lingkungan,S1,95201
+1629,Ilmu Pemerintahan,S1,65201
+1630,Ilmu Tanah,S1,54294
+1631,Kedokteran,S1,11201
+1632,Kehutanan,S1,54251
+1633,Keperawatan,S1,14201
+1634,Kesehatan Masyarakat,S1,13201
+1635,Kimia,S1,47201
+1636,Manajemen,S1,61201
+1637,Manajemen Sumber Daya Perairan,S1,54242
+1638,Matematika,S1,44201
+1639,Pendidikan Bahasa Dan Sastra Indonesia,S1,88201
+1640,Pendidikan Bahasa Inggris,S1,88203
+1641,Pendidikan Biologi,S1,84205
+1642,Pendidikan Dokter Gigi,S1,12201
+1643,Pendidikan Ekonomi,S1,87203
+1644,Pendidikan Fisika,S1,84203
+1645,Pendidikan Geografi,S1,87202
+1646,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+1647,Pendidikan Guru Sekolah Dasar,S1,86206
+1648,Pendidikan IPA,S1,84206
+1649,Pendidikan IPS,S1,84207
+1650,Pendidikan Jasmani,S1,85201
+1651,Pendidikan Khusus,S1,86202
+1652,Pendidikan Khusus (Kampus Kabupaten Kotabaru),S1,86257
+1653,Pendidikan Kimia,S1,84204
+1654,Pendidikan Komputer,S1,83207
+1655,Pendidikan Matematika,S1,84202
+1656,Pendidikan Pancasila Dan Kewarganegaraan,S1,87205
+1657,Pendidikan Sejarah,S1,87201
+1658,Pendidikan Seni Pertunjukan,S1,88209
+1659,Pendidikan Sosiologi,S1,87204
+1660,Perikanan Tangkap,S1,54246
+1661,Peternakan,S1,54231
+1662,Proteksi Tanaman,S1,54295
+1663,Psikologi,S1,73201
+1664,Rekayasa Elektro,S1,20207
+1665,Rekayasa Geologi,S1,34302
+1666,Sosial Ekonomi Perikanan,S1,54645
+1667,Sosiologi,S1,69201
+1668,Statistika,S1,49201
+1669,Teknik Kimia,S1,24201
+1670,Teknik Lingkungan,S1,25201
+1671,Teknik Mesin,S1,21201
+1672,Teknik Pertambangan,S1,31201
+1673,Teknik Sipil,S1,22201
+1674,Teknologi Hasil Perikanan,S1,54244
+1675,Teknologi Industri Pertanian,S1,41211
+1676,Teknologi Informasi,S1,55201
+1677,Teknologi Pendidikan,S1,86203
+1678,Pendidikan Profesi Apoteker,profesi,48901
+1679,Pendidikan Profesi Dokter,profesi,11901
+1680,Pendidikan Profesi Dokter Gigi,profesi,12901
+1681,Pendidikan Profesi Guru,profesi,86902
+1682,Pendidikan Profesi Insinyur,profesi,23902
+1683,Pendidikan Profesi Ners,profesi,14901

@@ -1,0 +1,34 @@
+{
+  "fk": [],
+  "integrity": "ok",
+  "accred_inst_status": [
+    [
+      "kedaluwarsa_perlu_cek",
+      3
+    ],
+    [
+      "peringkat_saja",
+      1
+    ],
+    [
+      "terverifikasi_sk",
+      155
+    ]
+  ],
+  "accred_prog": 6462,
+  "special_req": 481,
+  "persebaran": 671,
+  "origin": 10,
+  "quota_rows": 67840,
+  "quota_schools": 42634,
+  "schools": 43346,
+  "ukt_rows": 35756,
+  "ukt_progs": 4496,
+  "accred_inst": 159,
+  "special_req_added": 376,
+  "persebaran_added": 239,
+  "persebaran_skipped_no_school": 4,
+  "origin_added": 10,
+  "kuota_rows_added": 2567,
+  "kuota_new_schools": 109
+}

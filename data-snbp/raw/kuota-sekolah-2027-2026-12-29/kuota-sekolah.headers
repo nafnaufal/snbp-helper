@@ -1,0 +1,16 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 200 OK
+server: nginx/1.30.9
+date: Tue, 29 Dec 2026 08:26:38 GMT
+content-type: text/html;charset=UTF-8
+pragma: no-cache
+set-cookie: grav-site-e2c1d20=eese0l36v452kvept7fdi7ckns; expires=Tue, 29 Dec 2026 08:35:05 GMT; Max-Age=1800; path=../../tmp/sessions/; domain=www.snpmb.id; secure; HttpOnly; SameSite=Lax
+expires: Tue, 05 Jan 2027 08:05:05 GMT
+etag: "df5cdee653bb85ca5933ae45179ea6de"
+cache-control: private, no-store, no-cache, must-revalidate, max-age=604800
+x-cache: HIT
+via: 1.1 google
+Alt-Svc: h3=":443"; ma=2592000
+Transfer-Encoding: chunked
+

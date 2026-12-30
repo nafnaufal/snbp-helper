@@ -1,0 +1,160 @@
+university_id,short_name,status,source_url_dicek,note
+1,ISBI Aceh,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+2,ISBI Bandung,dicek_ada_syarat,https://pmb.isbi.ac.id:443/detail-pengumuman/204/syarat-pendaftaran-mahasiswa-baru-jalur-snbp-isbi-bandung-tahun-akademik-20252026,13 baris baru di CSV ini
+3,ISBI Tanah Papua,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+4,ISI Bali,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+5,ISI Padang Panjang,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+6,ISI Surakarta,dicek_ada_syarat,https://spmb.isi-ska.ac.id/mandiri,1 baris baru di CSV ini
+7,ISI Yogyakarta,dicek_ada_syarat,https://pmb.isi.ac.id/wp-content/uploads/2025/03/PANDUAN-REGISTRASI-UKT-SNBP-20251-1.pdf,6 baris baru di CSV ini
+8,IPB,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+9,IT BJ Habibie,belum_dicek,,Belum dicari pada putaran 2026-12-30
+10,ITB,dicek_ada_syarat,https://2027.admission.itb.ac.id/sarjana/snbp,1 baris baru di CSV ini
+11,ITK,belum_dicek,,Belum dicari pada putaran 2026-12-30
+12,ITS,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+13,ITERA,belum_dicek,,Belum dicari pada putaran 2026-12-30
+14,UPN Veteran Jakarta,dicek_ada_syarat,https://www.upnvj.ac.id/id/berita/2026/04/940-calon-mahasiswa-baru-upnvj-ikuti-tes-kesehatan-snbp-2026-di-upnvj-limo-depok.html,1 baris baru di CSV ini
+15,UPN Veteran Jawa Timur,dicek_ada_syarat,https://registrasi.upnjatim.ac.id/web2026/umum/NON%20FK-PENGUMUMAN_JADWAL_DAN_SYARAT_REGISTRASI_JALUR_SNBP_2026.pdf,1 baris baru di CSV ini
+16,UPN Veteran Yogyakarta,dicek_ada_syarat,https://pmb.upnyk.ac.id/snbp,1 baris baru di CSV ini
+17,UNAIR,dicek_ada_syarat,https://ppmb.unair.ac.id/uploads/2026/03/2315-update.pdf,0 baris baru di CSV ini; 29 baris sudah ada di DB
+18,UNAND,dicek_ada_syarat,https://akademik.unand.ac.id/images/2026%20-%20SK%20Penetapan%20Peserta%20Lulus%20SNBT%20-%20Lampiran%20Pengumuman-untuk%20tayang.pdf,31 baris baru di CSV ini
+19,UBB,dicek_ada_syarat,https://pmb.ubb.ac.id/pages/infosnbp,3 baris baru di CSV ini
+20,UNIB,dicek_ada_syarat,https://d3akuntansi.feb.unib.ac.id/2026/07/10/universitas-bengkulu-umumkan-tata-cara-registrasi-calon-mahasiswa-baru-tahun-2026/,1 baris baru di CSV ini
+21,UBT,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+22,UB,dicek_ada_syarat,https://akademik.ub.ac.id/program-studi-di-universitas-brawijaya/,48 baris baru di CSV ini; 17 baris sudah ada di DB
+23,UNCEN,belum_dicek,,Belum dicari pada putaran 2026-12-30
+24,UNDIP,dicek_ada_syarat,https://undip.ac.id/wp-content/uploads/2025/05/jenis-pemkes-maba.pdf,28 baris baru di CSV ini; 1 baris sudah ada di DB
+25,UGM,dicek_ada_syarat,https://ugm.ac.id/id/berita/yuk-kenali-prodi-iup-ugm-dari-klaster-kesehatan/,0 baris baru di CSV ini; 1 baris sudah ada di DB
+26,UHO,dicek_tidak_ada_pengumuman,https://spmb.uho.ac.id/seleksi-nasional-berdasarkan-prestasi-snbp/,"Halaman SNBP resmi dicek: hanya ketentuan umum dan portofolio seni/olahraga, tidak ada syarat khusus per prodi"
+27,UNHAS,dicek_ada_syarat,https://dent.unhas.ac.id/api/uploads/files/prosedur-pendaftaran-s1-tahun-2026-20260612022946.pdf,4 baris baru di CSV ini; 1 baris sudah ada di DB
+28,UI,belum_dicek,,"Baru ada petunjuk agregator/media, belum terverifikasi di sumber resmi PTN"
+29,UNJA,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+30,UNEJ,dicek_ada_syarat,https://unej.ac.id/wp-content/uploads/2026/07/Pengumuman-Verifikasi-Registrasi-SEMMABA-Rapor-2026.pdf,29 baris baru di CSV ini
+31,UNSOED,dicek_ada_syarat,https://admisi.unsoed.ac.id/storage/2025/06/Pengumuman-Registrasi-Jalur-ADIK-2025-2.pdf,5 baris baru di CSV ini
+32,UNKHAIR,belum_dicek,,Belum dicari pada putaran 2026-12-30
+33,ULM,dicek_ada_syarat,https://proteksi.ulm.ac.id/penerimaan-mahasiswa-baru/,"Halaman resmi menyebut sehat dan tidak buta warna bagi prodi tertentu, tanpa daftar prodi; belum ditulis sebagai baris"
+34,UNILA,belum_dicek,,Belum dicari pada putaran 2026-12-30
+35,UNIMAL,belum_dicek,,Belum dicari pada putaran 2026-12-30
+36,UMRAH,belum_dicek,,Belum dicari pada putaran 2026-12-30
+37,UNRAM,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+38,UNMUL,dicek_ada_syarat,https://smmptn.unmul.ac.id/sop/POB%20SMMPTN%20MANDIRI%202026.pdf,"POB SMMPTN Mandiri 2026 menyebut tidak buta warna hanya prodi tertentu, tanpa daftar; belum ditulis sebagai baris"
+39,UNMUS,belum_dicek,,Belum dicari pada putaran 2026-12-30
+40,UNG,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+41,UNJ,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+42,UNM,dicek_ada_syarat,https://promkes-fik.unm.ac.id/wp-content/uploads/2026/06/C-Jalur-Mandiri-2026.pdf,10 baris baru di CSV ini
+43,UM,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+44,UNIMA,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+45,UNIMED,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+46,UNP,dicek_ada_syarat,https://spmb.unp.ac.id/file/9fed05afe7d198bf862dd40c04268734,33 baris baru di CSV ini
+47,UNNES,dicek_ada_syarat,https://unnes.ac.id/syarat-masuk-pg-paud-bagi-calon-guru/,1 baris baru di CSV ini
+48,UNESA,dicek_ada_syarat,https://statik.unesa.ac.id/profileunesa_konten_statik/uploads/fk/file/3fd9147f-4057-4d1e-9f6b-4218da836d1c.pdf,1 baris baru di CSV ini
+49,UNY,dicek_ada_syarat,https://pmb.uny.ac.id/sites/pmb.uny.ac.id/files/2025-03/Leaflet%20SM%20S1%20UNY%202025%20%282%29.pdf,3 baris baru di CSV ini
+50,UNDANA,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+51,UNPAD,dicek_ada_syarat,https://smup.unpad.ac.id/snbp/,0 baris baru di CSV ini; 1 baris sudah ada di DB
+52,UPR,dicek_ada_syarat,https://pmb.upr.ac.id/berita/jadwal-dan-tata-cara-pendaftaran-ulang-calon-mahasiswa-baru-program-diploma-dan-program-sarjana-universitas-palangka-raya-jalur-seleksi-nasional-berdasarkan-prestasi-snbp-tahun-2026,23 baris baru di CSV ini
+53,UNIPA,dicek_ada_syarat,https://simunipa.unipa.ac.id/eadmisi/index.php?mod=login_default&sub=streamData&act=view&typ=html&dataId=67,1 baris baru di CSV ini
+54,UNPATTI,belum_dicek,,Belum dicari pada putaran 2026-12-30
+55,UNDIKSHA,dicek_ada_syarat,https://penerimaan.undiksha.ac.id/panduan/Panduan-Pendaftaran-Kembali-SNBP-2026rv1.pdf,16 baris baru di CSV ini
+56,UPI,dicek_ada_syarat,https://kd-tasikmalaya.upi.edu/wp-content/uploads/2025/05/Panduan-PMB-jalur-Sleksi-Mandiri-Reguler-Tahun-2025.pdf,4 baris baru di CSV ini
+57,UNRI,belum_dicek,,Belum dicari pada putaran 2026-12-30
+58,UNSRAT,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+59,UNSAM,belum_dicek,,Belum dicari pada putaran 2026-12-30
+60,UNS,dicek_ada_syarat,https://spmb.uns.ac.id/jalur-masuk/jenjang?jenjang=d,0 baris baru di CSV ini; 43 baris sudah ada di DB
+61,USN Kolaka,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+62,UNSIL,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+63,UNSIKA,dicek_ada_syarat,https://pmb.unsika.ac.id/p/seleksi-mandiri-jalur-prestasi-tahun.html,18 baris baru di CSV ini
+64,UNSRI,belum_dicek,,Belum dicari pada putaran 2026-12-30
+65,UNSULBAR,dicek_ada_syarat,https://mandiri.unsulbar.ac.id/,2 baris baru di CSV ini
+66,UNTIRTA,dicek_ada_syarat,https://pmb.untirta.ac.id/persyaratan-smbnu-2025/,26 baris baru di CSV ini
+67,USU,belum_dicek,,Belum dicari pada putaran 2026-12-30
+68,USK,dicek_ada_syarat,https://pmb.usk.ac.id/uploads/1/0f542adc6e-pertor-no-4-tahun-2026-tentang-persyaratan-fisik-pemilihan-program-studi.pdf,"Peraturan Rektor No. 4/2026 lampiran 80 prodi syarat fisik; teks PDF teracak antar kolom, klasifikasi per prodi belum terverifikasi sehingga belum ditulis sebagai baris"
+69,UNTAD,dicek_ada_syarat,https://admission.untad.ac.id/documents/pengumuman-profesi-apoteker-2026_(genap).pdf,1 baris baru di CSV ini
+70,UNTAN,dicek_ada_syarat,https://informatika.untan.ac.id/penerimaan/,2 baris baru di CSV ini
+71,UT,belum_dicek,,Belum dicari pada putaran 2026-12-30
+72,UTU,belum_dicek,,Belum dicari pada putaran 2026-12-30
+73,UNTIDAR,belum_dicek,,Belum dicari pada putaran 2026-12-30
+74,UNIMOR,belum_dicek,,Belum dicari pada putaran 2026-12-30
+75,UTM,belum_dicek,,Pencarian di domain resmi tidak menemukan pengumuman syarat khusus 2025/2026; halaman PMB/SNBP belum dibuka satu per satu
+76,UNUD,dicek_ada_syarat,https://www.unud.ac.id/registrasi-calon-mahasiswa-baru-universitas-udayana-hasil-seleksi-nasional-berdasarkan-prestasi-snbp-tahun-akademik-2026-2027/,14 baris baru di CSV ini
+77,PENS,belum_dicek,,Belum dicari pada putaran 2026-12-30
+78,POLMAN Bandung,belum_dicek,,Belum dicari pada putaran 2026-12-30
+79,POLMAN Babel,dicek_ada_syarat,https://pmb.polman-babel.ac.id/,1 baris baru di CSV ini
+80,POLIMARIN,belum_dicek,,"Baru ada petunjuk agregator/media, belum terverifikasi di sumber resmi PTN"
+81,POLNAM,belum_dicek,,Belum dicari pada putaran 2026-12-30
+82,PNB,belum_dicek,,Belum dicari pada putaran 2026-12-30
+83,POLTEKBA,belum_dicek,,Belum dicari pada putaran 2026-12-30
+84,POLBAN,dicek_tidak_ada_pengumuman,https://www.polban.ac.id/pendaftaran-smb-polban-jalur-snbp-tahun-akademik-2026-2027-resmi-dibuka-gerbang-menuju-pendidikan-vokasi-unggulan/,"Halaman SNBP resmi dicek: hanya menyebut beberapa prodi mungkin mensyaratkan tidak buta warna, detail di smb.polban.ac.id belum dibuka"
+85,POLIBAN,belum_dicek,,Belum dicari pada putaran 2026-12-30
+86,POLIWANGI,belum_dicek,,Belum dicari pada putaran 2026-12-30
+87,POLIBATAM,belum_dicek,,Belum dicari pada putaran 2026-12-30
+88,POLBENG,belum_dicek,,Belum dicari pada putaran 2026-12-30
+89,PNC,belum_dicek,,Belum dicari pada putaran 2026-12-30
+90,POLINEF,belum_dicek,,Belum dicari pada putaran 2026-12-30
+91,POLINDRA,belum_dicek,,Belum dicari pada putaran 2026-12-30
+92,PNJ,dicek_ada_syarat,https://penerimaan.pnj.ac.id/readmore/240/snbp/program-studi-yang-mensyaratkan-tidak-butawarna,12 baris baru di CSV ini
+93,POLIJE,dicek_ada_syarat,https://polije.ac.id/pmb/,1 baris baru di CSV ini
+94,POLITAP,belum_dicek,,Belum dicari pada putaran 2026-12-30
+95,PNK,belum_dicek,,"Baru ada petunjuk agregator/media, belum terverifikasi di sumber resmi PTN"
+96,POLINELA,belum_dicek,,Belum dicari pada putaran 2026-12-30
+97,PNL,belum_dicek,,"Baru ada petunjuk agregator/media, belum terverifikasi di sumber resmi PTN"
+98,PNM,belum_dicek,,Belum dicari pada putaran 2026-12-30
+99,POLTERA,belum_dicek,,Belum dicari pada putaran 2026-12-30
+100,POLINEMA,dicek_ada_syarat,https://spmb.polinema.ac.id/portal/informasi_2026/snbp,3 baris baru di CSV ini
+101,POLIMDO,belum_dicek,,Belum dicari pada putaran 2026-12-30
+102,POLMED,belum_dicek,,"Baru ada petunjuk agregator/media, belum terverifikasi di sumber resmi PTN"
+103,POLIMEDIA,belum_dicek,,Belum dicari pada putaran 2026-12-30
+104,PNN,belum_dicek,,Belum dicari pada putaran 2026-12-30
+105,POLNUSTAR,belum_dicek,,Belum dicari pada putaran 2026-12-30
+106,PNP,belum_dicek,,Belum dicari pada putaran 2026-12-30
+107,POLNEP,belum_dicek,,Belum dicari pada putaran 2026-12-30
+108,POLNES,belum_dicek,,Belum dicari pada putaran 2026-12-30
+109,POLTESA,belum_dicek,,Belum dicari pada putaran 2026-12-30
+110,POLINES,belum_dicek,,Belum dicari pada putaran 2026-12-30
+111,POLSRI,dicek_ada_syarat,https://spmb.polsri.ac.id/jalur/65,21 baris baru di CSV ini
+112,POLSUB,dicek_ada_syarat,http://pmb.polsub.ac.id/2026/05/25/pengumuman-hasil-seleksi-calon-mahasiswa-baru-jalur-seleksi-nasional-berbasis-test-snbt-politeknik-negeri-subang-tahun-akademik-2026-2027/,2 baris baru di CSV ini
+113,POLITALA,belum_dicek,,Belum dicari pada putaran 2026-12-30
+114,PNUP,dicek_ada_syarat,https://pmb.poliupg.ac.id/pengumuman/20/pengumuman-hasil-seleksi-jalur-snbp-pnup-2026,1 baris baru di CSV ini
+115,POLIKANT,belum_dicek,,Belum dicari pada putaran 2026-12-30
+116,PPNS,belum_dicek,,Belum dicari pada putaran 2026-12-30
+117,POLITANI Kupang,belum_dicek,,Belum dicari pada putaran 2026-12-30
+118,POLITANI Pangkep,belum_dicek,,Belum dicari pada putaran 2026-12-30
+119,POLITANI Payakumbuh,belum_dicek,,Belum dicari pada putaran 2026-12-30
+120,POLITANI Samarinda,belum_dicek,,Belum dicari pada putaran 2026-12-30
+121,UIN Alauddin,belum_dicek,,Belum dicari pada putaran 2026-12-30
+122,UIN Antasari,belum_dicek,,Belum dicari pada putaran 2026-12-30
+123,UIN Ar-Raniry,belum_dicek,,Belum dicari pada putaran 2026-12-30
+124,UIN Datokarama,belum_dicek,,Belum dicari pada putaran 2026-12-30
+125,UIN Imam Bonjol,belum_dicek,,Belum dicari pada putaran 2026-12-30
+126,UIN Jakarta,dicek_tidak_ada_pengumuman,https://penerimaan.uinjkt.ac.id/id/snbp,"Halaman SNBP 2026 resmi dicek: ketentuan umum dan portofolio seni/olahraga, tidak ada syarat khusus per prodi"
+127,UIN Gus Dur,belum_dicek,,Belum dicari pada putaran 2026-12-30
+128,UIN Mahmud Yunus,belum_dicek,,Belum dicari pada putaran 2026-12-30
+129,UIN Malang,dicek_ada_syarat,https://pmb.uin-malang.ac.id/wp-content/uploads/2026/04/0787-Pengumuman-Tes-Kesehatan-FKIK-Jalur-SNBP-tahun-2026.pdf,5 baris baru di CSV ini
+130,UIN Mataram,belum_dicek,,Belum dicari pada putaran 2026-12-30
+131,UIN Saifuddin Zuhri,belum_dicek,,Belum dicari pada putaran 2026-12-30
+132,UIN Raden Fatah,belum_dicek,,Belum dicari pada putaran 2026-12-30
+133,UIN Raden Intan,belum_dicek,,Belum dicari pada putaran 2026-12-30
+134,UIN Raden Mas Said,belum_dicek,,Belum dicari pada putaran 2026-12-30
+135,UIN Salatiga,belum_dicek,,Belum dicari pada putaran 2026-12-30
+136,UIN Bukittinggi,belum_dicek,,Belum dicari pada putaran 2026-12-30
+137,UINSI Samarinda,belum_dicek,,Belum dicari pada putaran 2026-12-30
+138,UIN SMH Banten,belum_dicek,,Belum dicari pada putaran 2026-12-30
+139,UIN Suska Riau,belum_dicek,,Belum dicari pada putaran 2026-12-30
+140,UIN STS Jambi,belum_dicek,,Belum dicari pada putaran 2026-12-30
+141,UINSU,belum_dicek,,Belum dicari pada putaran 2026-12-30
+142,UINSA Surabaya,belum_dicek,,Belum dicari pada putaran 2026-12-30
+143,UIN Bandung,belum_dicek,,Belum dicari pada putaran 2026-12-30
+144,UIN Sunan Kalijaga,dicek_ada_syarat,https://admisi.uin-suka.ac.id/id/page/persyaratan-pendaftaran,2 baris baru di CSV ini
+145,UIN Syahada,belum_dicek,,Belum dicari pada putaran 2026-12-30
+146,UIN Walisongo,belum_dicek,,Belum dicari pada putaran 2026-12-30
+147,UIN Sultanah Nahrasiyah,belum_dicek,,Belum dicari pada putaran 2026-12-30
+148,UIN Fatmawati Sukarno,belum_dicek,,Belum dicari pada putaran 2026-12-30
+149,UIN Jurai Siwo,belum_dicek,,Belum dicari pada putaran 2026-12-30
+150,UIN Siber Syekh Nurjati,belum_dicek,,Belum dicari pada putaran 2026-12-30
+151,UIN Sunan Kudus,belum_dicek,,Belum dicari pada putaran 2026-12-30
+152,UIN KHAS Jember,belum_dicek,,Belum dicari pada putaran 2026-12-30
+153,UIN Madura,belum_dicek,,Belum dicari pada putaran 2026-12-30
+154,UIN Syekh Wasil,belum_dicek,,Belum dicari pada putaran 2026-12-30
+155,UIN Sayyid Ali Rahmatullah,belum_dicek,,Belum dicari pada putaran 2026-12-30
+156,UIN Kiai Ageng Muhammad Besari,belum_dicek,,Belum dicari pada putaran 2026-12-30
+157,UIN Palangka Raya,belum_dicek,,Belum dicari pada putaran 2026-12-30
+158,UIN Abdul Muthalib Sangadji,belum_dicek,,Belum dicari pada putaran 2026-12-30
+159,UIN Palopo,belum_dicek,,Belum dicari pada putaran 2026-12-30

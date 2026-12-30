@@ -1,0 +1,60 @@
+id,kepmen_no,cluster,name
+1,1,HUMANIORA,Seni
+2,2,HUMANIORA,Sejarah
+3,3,HUMANIORA,Linguistik
+4,4,HUMANIORA,Susastra atau Sastra
+5,5,HUMANIORA,Filsafat
+6,6,ILMU SOSIAL,Sosial
+7,7,ILMU SOSIAL,Ekonomi
+8,8,ILMU SOSIAL,Pertahanan
+9,9,ILMU SOSIAL,Psikologi
+10,10,ILMU ALAM,Kimia
+11,11,ILMU ALAM,Ilmu atau Sains Kebumian
+12,12,ILMU ALAM,Ilmu atau Sains Kelautan
+13,13,ILMU ALAM,Biologi
+14,14,ILMU ALAM,Biofisika
+15,15,ILMU ALAM,Fisika
+16,16,ILMU ALAM,Astronomi
+17,17,ILMU FORMAL,Komputer
+18,18,ILMU FORMAL,Logika
+19,19,ILMU FORMAL,Matematika
+20,20,ILMU TERAPAN,Ilmu dan Sains Pertanian
+21,21,ILMU TERAPAN,Peternakan
+22,22,ILMU TERAPAN,Ilmu atau Sains Perikanan
+23,23,ILMU TERAPAN,Arsitektur
+24,24,ILMU TERAPAN,Perencanaan Wilayah
+25,25,ILMU TERAPAN,Desain
+26,26,ILMU TERAPAN,Ilmu atau Sains Akuntansi
+27,27,ILMU TERAPAN,Ilmu atau Sains Manajemen
+28,28,ILMU TERAPAN,Logistik
+29,29,ILMU TERAPAN,Administrasi Bisnis
+30,30,ILMU TERAPAN,Bisnis
+31,31,ILMU TERAPAN,Ilmu atau Sains Komunikasi
+32,32,ILMU TERAPAN,Pendidikan
+33,33,ILMU TERAPAN,Teknik atau rekayasa
+34,34,ILMU TERAPAN,Ilmu atau Sains Lingkungan
+35,35,ILMU TERAPAN,Kehutanan
+36,36,ILMU TERAPAN,Ilmu atau Sains Kedokteran
+37,37,ILMU TERAPAN,Ilmu atau Sains Kedokteran Gigi
+38,38,ILMU TERAPAN,Ilmu atau Sains Veteriner
+39,39,ILMU TERAPAN,Ilmu Farmasi
+40,40,ILMU TERAPAN,Ilmu atau Sains Gizi
+41,41,ILMU TERAPAN,Kesehatan Masyarakat
+42,42,ILMU TERAPAN,Kebidanan
+43,43,ILMU TERAPAN,Keperawatan
+44,44,ILMU TERAPAN,Kesehatan
+45,45,ILMU TERAPAN,Ilmu atau Sains Informasi
+46,46,ILMU TERAPAN,Hukum
+47,47,ILMU TERAPAN,Ilmu atau Sains Militer
+48,48,ILMU TERAPAN,Urusan Publik
+49,49,ILMU TERAPAN,Ilmu atau Sains Keolahragaan
+50,50,ILMU TERAPAN,Pariwisata
+51,51,ILMU TERAPAN,Transportasi
+52,52,ILMU TERAPAN,"Bioteknologi, Biokewirausahaan, Bioinformatika"
+53,53,ILMU TERAPAN,"Geografi, Geografi Lingkungan, Sains Informasi Geografi"
+54,54,ILMU TERAPAN,Informatika Medis atau Informatika Kesehatan
+55,55,ILMU TERAPAN,"Konservasi Biologi, Konservasi Hewan Liar, Konservasi Hewan Liar dan Hutan, Konservasi Hutan, Konservasi Sumber Daya Alam"
+56,56,ILMU TERAPAN,"Teknologi Pangan, Teknologi Hasil Pertanian/Peternakan/Perikanan"
+57,57,ILMU TERAPAN,Sains Data
+58,58,ILMU TERAPAN,Sains Perkopian
+59,59,ILMU TERAPAN,Studi Humanitas

@@ -1,0 +1,71 @@
+study_program_id,name,degree,code
+1990,Farmasi,D3,48401
+1991,Pariwisata,D3,93403
+1992,Agribisnis Perikanan,D4,54335
+1993,Arsitektur Bangunan Gedung,D4,54314
+1994,Teknologi Rekayasa Energi Terbarukan,D4,21308
+1995,Teknologi Rekayasa Perangkat Lunak,D4,58302
+1996,Administrasi Publik,S1,63201
+1997,Agribisnis,S1,54201
+1998,Agroteknologi,S1,54211
+1999,Akuntansi,S1,62201
+2000,Bimbingan Dan Konseling,S1,86201
+2001,Biologi,S1,46201
+2002,Budidaya Perairan,S1,54243
+2003,Ekonomi Pembangunan,S1,60201
+2004,Farmasi,S1,48201
+2005,Fisika,S1,45201
+2006,Ilmu Hukum,S1,74201
+2007,Ilmu Kelautan,S1,54241
+2008,Ilmu Keperawatan,S1,14201
+2009,Ilmu Komunikasi,S1,70201
+2010,Ilmu Lingkungan,S1,95201
+2011,Kedokteran,S1,11201
+2012,Kesehatan Masyarakat,S1,13201
+2013,Kimia,S1,47201
+2014,Manajemen,S1,61201
+2015,Manajemen Pendidikan,S1,86204
+2016,Manajemen Sumber Daya Perairan,S1,54242
+2017,Matematika,S1,44201
+2018,Pendidikan Bahasa Dan Sastra Indonesia,S1,88201
+2019,Pendidikan Bahasa Inggris,S1,88203
+2020,Pendidikan Biologi,S1,84205
+2021,Pendidikan Ekonomi,S1,87203
+2022,Pendidikan Fisika,S1,84203
+2023,Pendidikan Geografi,S1,87202
+2024,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+2025,Pendidikan Guru Sekolah Dasar,S1,86206
+2026,Pendidikan IPA,S1,84206
+2027,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,85201
+2028,Pendidikan Kepelatihan Olahraga,S1,85202
+2029,Pendidikan Khusus,S1,86222
+2030,Pendidikan Kimia,S1,84204
+2031,Pendidikan Masyarakat,S1,86205
+2032,Pendidikan Matematika,S1,84202
+2033,Pendidikan Pancasila Dan Kewarganegaraan,S1,87205
+2034,Pendidikan Sejarah,S1,87201
+2035,"Pendidikan Seni Drama, Tari Dan Musik",S1,88209
+2036,Pendidikan Seni Rupa,S1,88210
+2037,Pendidikan Teknik Mesin,S1,83203
+2038,Pendidikan Teknologi Informasi,S1,83207
+2039,Pendidikan Vokasional Konstruksi Bangunan,S1,83205
+2040,Perencanaan Wilayah dan Kota,S1,35201
+2041,Peternakan,S1,54231
+2042,Psikologi,S1,73201
+2043,Sistem Informasi,S1,57201
+2044,Sosiologi,S1,69201
+2045,Statistika,S1,49201
+2046,Teknik Arsitektur,S1,23201
+2047,Teknik Elektro,S1,20201
+2048,Teknik Geologi,S1,34201
+2049,Teknik Industri,S1,26201
+2050,Teknik Komputer,S1,56201
+2051,Teknik Sipil,S1,22201
+2052,Teknologi Hasil Perikanan,S1,54244
+2053,Teknologi Pangan,S1,41221
+2054,Teknologi Penangkapan Ikan,S1,54343
+2055,Pendidikan Profesi Apoteker,profesi,48901
+2056,Pendidikan Profesi Dokter,profesi,11901
+2057,Pendidikan Profesi Guru,profesi,86904
+2058,Pendidikan Profesi Ners,profesi,14901
+2059,Program Profesi Insinyur,profesi,23907

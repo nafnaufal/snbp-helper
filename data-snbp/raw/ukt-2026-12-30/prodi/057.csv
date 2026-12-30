@@ -1,0 +1,71 @@
+study_program_id,name,degree,code
+3331,Akuntansi,D3,62401
+3332,Manajemen Informatika,D3,57401
+3333,Perpajakan,D3,62402
+3334,Teknik Elektro,D3,20403
+3335,Teknik Kimia,D3,24401
+3336,Teknik Mesin,D3,21401
+3337,Teknik Sipil,D3,22401
+3338,Teknologi Pulp dan Kertas,D3,41403
+3339,Usaha Perjalanan Wisata,D4,93301
+3340,Agribisnis,S1,54201
+3341,Agrobisnis Perikanan,S1,54245
+3342,Agroteknologi,S1,54211
+3343,Akuntansi,S1,62201
+3344,Arsitektur,S1,23201
+3345,Bimbingan Konseling,S1,86201
+3346,Biologi,S1,46201
+3347,Budidaya Perairan,S1,54243
+3348,Ekonomi Pembangunan,S1,60201
+3349,Fisika,S1,45201
+3350,Ilmu Administrasi Bisnis,S1,63211
+3351,Ilmu Administrasi Publik,S1,63201
+3352,Ilmu Hubungan Internasional,S1,64201
+3353,Ilmu Hukum,S1,74201
+3354,Ilmu Kelautan,S1,54241
+3355,Ilmu Keperawatan,S1,14201
+3356,Ilmu Komunikasi,S1,70201
+3357,Ilmu Pemerintahan,S1,65201
+3358,Ilmu Tanah,S1,54200
+3359,Kedokteran,S1,11201
+3360,Kedokteran Hewan,S1,54261
+3361,Kehutanan,S1,54251
+3362,Kimia,S1,47201
+3363,Manajemen,S1,61201
+3364,Manajemen Sumber Daya Perairan,S1,54242
+3365,Matematika,S1,44201
+3366,Pemanfaatan Sumber Daya Perikanan,S1,54246
+3367,Pendidikan Bahasa Dan Sastra Indonesia,S1,88201
+3368,Pendidikan Bahasa Inggris,S1,88203
+3369,Pendidikan Bahasa Jepang,S1,88205
+3370,Pendidikan Biologi,S1,84205
+3371,Pendidikan Ekonomi,S1,87203
+3372,Pendidikan Fisika,S1,84203
+3373,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+3374,Pendidikan Guru Sekolah Dasar,S1,86206
+3375,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,85201
+3376,Pendidikan Kepelatihan Olahraga,S1,85202
+3377,Pendidikan Kimia,S1,84204
+3378,Pendidikan Masyarakat,S1,86227
+3379,Pendidikan Matematika,S1,84202
+3380,Pendidikan Pancasila Dan Kewarganegaraan,S1,87205
+3381,Pendidikan Sejarah,S1,87201
+3382,Penyuluhan Pertanian,S1,54221
+3383,Proteksi Tanaman,S1,54296
+3384,Sistem Informasi,S1,56201
+3385,Sosiologi,S1,69201
+3386,Statistika,S1,49201
+3387,Teknik Elektro,S1,20201
+3388,Teknik Informatika,S1,55202
+3389,Teknik Kimia,S1,24201
+3390,Teknik Lingkungan,S1,25201
+3391,Teknik Mesin,S1,21201
+3392,Teknik Sipil,S1,22201
+3393,Teknologi Hasil Perikanan,S1,54244
+3394,Teknologi Hasil Pertanian,S1,41231
+3395,Teknologi Industri Pertanian,S1,41211
+3396,Pendidikan Profesi Guru,profesi,86904
+3397,Profesi Akuntan,profesi,62901
+3398,Profesi Dokter,profesi,11901
+3399,Profesi Ners,profesi,14901
+3400,Program Profesi Insinyur,profesi,23902

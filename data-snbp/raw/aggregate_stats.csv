@@ -1,0 +1,46 @@
+year,pathway,dimension,dimension_key,applicants,accepted,eligible,source_url
+2026,SNBP,total,semua,806242,178981,987248,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,jenis_sekolah,SMA,509858,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,jenis_sekolah,SMK,190498,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,jenis_sekolah,MA,104786,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,jenis_sekolah,SPK,716,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,jenis_sekolah,Lainnya,384,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,jenis_ptn,PTN Akademik,774263,155543,,https://files.snpmb.id/web2026/01_Sipers_Pengumuman%20Seleksi%20Jalur%20SNBP%202026.pdf
+2026,SNBP,jenis_ptn,PTN Vokasi,77256,23438,,https://files.snpmb.id/web2026/01_Sipers_Pengumuman%20Seleksi%20Jalur%20SNBP%202026.pdf
+2026,SNBP,pilihan,akademik_pilihan_1,760486,142212,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,pilihan,akademik_pilihan_2,595336,13331,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,pilihan,vokasi_pilihan_1,45756,19381,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,pilihan,vokasi_pilihan_2,58398,4057,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,kip,kip_kuliah,287831,64471,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,kip,kip_kuliah_akademik,273980,53897,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,kip,kip_kuliah_vokasi,33071,10574,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2026,SNBP,kip,kip_kuliah_eligible,,64471,33045,https://files.snpmb.id/web2026/Pengumuman%20KIPK%20SNBP%202026.pdf
+2025,SNBP,total,semua,776515,173028,951675,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2025,SNBP,jenis_sekolah,SMA,494593,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2025,SNBP,jenis_sekolah,SMK,179513,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2025,SNBP,jenis_sekolah,MA,101434,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2025,SNBP,jenis_sekolah,SPK,658,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2025,SNBP,jenis_sekolah,Lainnya,317,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2025,SNBP,jenis_ptn,PTN Akademik,745579,150547,,https://files.snpmb.id/web2025/04_Sipers_Pengumuman%20Seleksi%20Jalur%20SNBP%202025.pdf
+2025,SNBP,jenis_ptn,PTN Vokasi,73792,22481,,https://files.snpmb.id/web2025/04_Sipers_Pengumuman%20Seleksi%20Jalur%20SNBP%202025.pdf
+2025,SNBP,pilihan,akademik_pilihan_1,,136990,,https://files.snpmb.id/web2025/04_Sipers_Pengumuman%20Seleksi%20Jalur%20SNBP%202025.pdf
+2025,SNBP,pilihan,akademik_pilihan_2,,13557,,https://files.snpmb.id/web2025/04_Sipers_Pengumuman%20Seleksi%20Jalur%20SNBP%202025.pdf
+2025,SNBP,pilihan,vokasi_pilihan_1,,18751,,https://files.snpmb.id/web2025/04_Sipers_Pengumuman%20Seleksi%20Jalur%20SNBP%202025.pdf
+2025,SNBP,pilihan,vokasi_pilihan_2,,3730,,https://files.snpmb.id/web2025/04_Sipers_Pengumuman%20Seleksi%20Jalur%20SNBP%202025.pdf
+2025,SNBP,jenjang,D3,24520,,,https://files.snpmb.id/web2025/03_Sipers_Penutupan%20Pendaftaran%20SNBP%202025.pdf
+2025,SNBP,jenjang,D4,61665,,,https://files.snpmb.id/web2025/03_Sipers_Penutupan%20Pendaftaran%20SNBP%202025.pdf
+2025,SNBP,jenjang,S1,690330,,,https://files.snpmb.id/web2025/03_Sipers_Penutupan%20Pendaftaran%20SNBP%202025.pdf
+2025,SNBP,kip,kip_kuliah,255474,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2025,SNBP,kip,kip_kuliah_akademik,,50553,,https://files.snpmb.id/web2025/04_Sipers_Pengumuman%20Seleksi%20Jalur%20SNBP%202025.pdf
+2025,SNBP,kip,kip_kuliah_vokasi,28798,9467,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,total,semua,702312,156434,900018,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,jenis_sekolah,SMA,449340,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,jenis_sekolah,SMK,162156,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,jenis_sekolah,MA,89979,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,jenis_sekolah,SPK,635,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,jenis_sekolah,Lainnya,202,,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,jenis_ptn,PTN Akademik,677490,136464,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,jenis_ptn,PTN Vokasi,61289,19970,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,kip,kip_kuliah,205218,47092,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,kip,kip_kuliah_akademik,202740,39489,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf
+2024,SNBP,kip,kip_kuliah_vokasi,21038,7603,,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf

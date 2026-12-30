@@ -1,0 +1,57 @@
+study_program_id,name,degree,code
+638,Akuntansi,D3,62401
+639,Farmasi,D3,48401
+640,Kebidanan,D3,15401
+641,Keperawatan,D3,14401
+642,Laboratorium Sains,D3,45402
+643,Administrasi Publik,S1,63201
+644,Agribisnis,S1,54201
+645,Agroekoteknologi,S1,54211
+646,Akuntansi,S1,62201
+647,Arsitektur,S1,23201
+648,Bimbingan dan Konseling,S1,86201
+649,Biologi,S1,46201
+650,Ekonomi Pembangunan,S1,60201
+651,Farmasi,S1,48201
+652,Fisika,S1,45201
+653,Geofisika,S1,33201
+654,Hukum,S1,74201
+655,Ilmu Kelautan,S1,54241
+656,Ilmu Komunikasi,S1,70201
+657,Ilmu Lingkungan,S1,95201
+658,Ilmu Tanah,S1,54294
+659,Informatika,S1,55201
+660,Jurnalistik,S1,70202
+661,Kebidanan,S1,15201
+662,Kedokteran,S1,11201
+663,Kehutanan,S1,54251
+664,Kesejahteraan Sosial,S1,72201
+665,Kimia,S1,47201
+666,Manajemen,S1,61201
+667,Matematika,S1,44201
+668,Nutrisi dan Teknologi Pakan Ternak,S1,54240
+669,Pendidikan Bahasa Indonesia,S1,88201
+670,Pendidikan Bahasa Inggris,S1,88203
+671,Pendidikan Biologi,S1,84205
+672,Pendidikan Fisika,S1,84203
+673,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+674,Pendidikan Guru Sekolah Dasar,S1,86206
+675,Pendidikan IPA,S1,84206
+676,Pendidikan Jasmani,S1,85201
+677,Pendidikan Kimia,S1,84204
+678,Pendidikan Matematika,S1,84202
+679,Pendidikan Nonformal,S1,86205
+680,Perpustakaan dan Sains Informasi,S1,71202
+681,Peternakan,S1,54231
+682,Proteksi Tanaman,S1,54295
+683,Sains Perikanan,S1,54223
+684,Sistem Informasi,S1,57201
+685,Sosiologi,S1,69201
+686,Statistika,S1,49201
+687,Teknik Elektro,S1,20201
+688,Teknik Mesin,S1,21201
+689,Teknik Sipil,S1,22201
+690,Teknologi Industri Pertanian,S1,41211
+691,Pendidikan Profesi Bidan,profesi,15903
+692,Pendidikan Profesi Dokter,profesi,11901
+693,Pendidikan Profesi Guru,profesi,86904

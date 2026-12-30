@@ -1,0 +1,1131 @@
+study_program_id,university_short,program_name_raw,degree,grade,decree_no,year,valid_until,source_url,fetched_at,note
+136,IPB,Bioinformatika,S1,Baik,015/SK/LAM-INFOKOM/Ak.Min/S/II/2025,2025,2027-02-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+147,IPB,Ilmu Komputer,S1,Unggul,066/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+130,IPB,Teknologi Rekayasa Komputer,D4,Unggul,205/SK/LAM-INFOKOM/Ak/STr/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+131,IPB,Teknologi Rekayasa Perangkat Lunak,D4,Unggul,215/SK/LAM-INFOKOM/Ak/STr/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+39,ISI Bali,Pendidikan Seni Pertunjukan,S1,Unggul,420/SK/LAMDIK/Ak-PNB/S/III/2026,2026,2027-08-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+45,ISI Padang Panjang,Animasi,D4,Baik,495/SK/LAM-INFOKOM/Ak.S/STr/IX/2026,2026,2027-12-31,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+58,ISI Padang Panjang,Pendidikan Kriya,S1,Baik Sekali,1620/SK/LAMDIK/Ak/S/VIII/2026,2026,2031-07-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+59,ISI Padang Panjang,Pendidikan Vokasional Tata Rias,S1,Baik,1945/SK/LAMDIK/Ak/S/IX/2026,2026,2031-08-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+67,ISI Surakarta,Animasi,D4,Baik,132/SK/LAM-INFOKOM/Ak.Min/STr/X/2025,2025,2027-10-03,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+90,ISI Yogyakarta,Animasi,D4,Baik Sekali,148/SK/LAM-INFOKOM/Ak/STr/VIII/2024,2024,2029-08-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+106,ISI Yogyakarta,Pendidikan Musik,S1,Baik Sekali,1012/SK/LAMDIK/Ak/S/X/2023,2023,2028-08-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+107,ISI Yogyakarta,Pendidikan Seni Pertunjukan,S1,Unggul,302/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+185,IT BJ Habibie,Ilmu Komputer,S1,Baik,051/SK/LAM-INFOKOM/Ak.P/S/XII/2024,2024,2029-12-05,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+227,ITB,Sistem Dan Teknologi Informasi,S1,Unggul,142/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+239,ITB,Teknik Informatika,S1,Unggul,141/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+365,ITERA,Teknik Informatika,S1,Baik Sekali,199/SK/LAM-INFOKOM/Ak/S/XII/2024,2024,2029-12-11,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+261,ITK,Informatika,S1,Baik Sekali,048/SK/LAM-INFOKOM/Ak/S/III/2024,2024,2029-03-26,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+265,ITK,Sistem Informasi,S1,Baik Sekali,019/SK/LAM-INFOKOM/Ak/S/III/2023,2023,2028-03-29,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+301,ITS,Rekayasa Kecerdasan Artifisial,S1,Baik Sekali,102/SK/LAM-INFOKOM/Ak.P/S/XII/2024,2024,2029-12-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+308,ITS,Sistem Informasi,S1,Unggul,003/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-05,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+317,ITS,Teknik Informatika,S1,Unggul,274/SK/LAM-INFOKOM/Ak/S/XI/2025,2025,2030-11-26,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+320,ITS,Teknik Komputer,S1,Unggul,180/SK/LAM-INFOKOM/Ak/S/XII/2024,2024,2029-12-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+332,ITS,Teknologi Informasi,S1,Unggul,182/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4397,PENS,Pjj Teknik Informatika,D3,Unggul,033/SK/LAM-INFOKOM/Ak/D3/III/2024,2024,2029-03-22,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4408,PENS,Sains Data Terapan,D4,Baik Sekali,038/SK/LAM-INFOKOM/Ak.P/STr/XII/2023,2023,2028-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4400,PENS,Teknik Informatika,D3,Unggul,103/SK/LAM-INFOKOM/Ak/D3/XII/2022,2022,2027-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4412,PENS,Teknik Informatika,D4,Unggul,073/SK/LAM-INFOKOM/Ak/STr/VIII/2024,2024,2029-08-05,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4402,PENS,Teknik Informatika (kampus Kab Sumenep),D3,Terakreditasi,115/SK/LAM-INFOKOM/Ak/D3/X/2026,2026,2031-10-12,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4413,PENS,Teknik Komputer,D4,Unggul,024/SK/LAM-INFOKOM/Ak.B/STr/IV/2023,2023,2028-04-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4416,PENS,Teknologi Game,D4,Baik Sekali,092/SK/LAM-INFOKOM/Ak/STr/XII/2022,2022,2027-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4404,PENS,Teknologi Multimedia Broadcasting (kampus Kab Lamongan),D3,Terakreditasi,114/SK/LAM-INFOKOM/Ak/D3/X/2026,2026,2031-10-12,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4405,PENS,Teknologi Multimedia Broadcasting (kampus Kab. Sumenep),D3,Terakreditasi,148/SK/LAM-INFOKOM/Ak/D3/X/2026,2026,2031-10-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4406,PENS,Teknologi Multimedia Dan Broadcasting,D3,Baik Sekali,017/SK/LAM-INFOKOM/Ak/D3/III/2023,2023,2028-03-29,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4417,PENS,Teknologi Rekayasa Internet,D4,Baik Sekali,007/SK/LAM-INFOKOM/Ak.P/STr/XII/2022,2022,2027-12-05,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4418,PENS,Teknologi Rekayasa Multimedia,D4,Baik,023/SK/LAM-INFOKOM/Ak.P/STr/VIII/2023,2023,2028-08-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4684,PNJ,Teknik Informatika,D4,Unggul,250/SK/LAM-INFOKOM/Ak/STr/XII/2026,2026,2031-12-11,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4686,PNJ,Teknik Multimedia Dan Jaringan,D4,Unggul,207/SK/LAM-INFOKOM/Ak/STr/XII/2026,2026,2031-12-04,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4830,PNM,Teknologi Informasi,D3,Unggul,043/SK/LAM-INFOKOM/Ak/D3/IV/2026,2026,2029-04-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5199,PNUP,Teknologi Rekayasa Multimedia (kampus Kabupaten Kolaka),D4,Terakreditasi Pertama,163/SK/LAM-INFOKOM/Ak.Min/STr/XII/2026,2026,2028-12-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4617,POLBENG,Teknik Informatika,D3,Terakreditasi,119/SK/LAM-INFOKOM/Ak/D3/X/2026,2026,2031-10-12,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4610,POLIBATAM,Teknologi Rekayasa Perangkat Lunak,D4,Baik,571/SK/LAM-INFOKOM/Ak.S/STr /XI/2026,2026,2027-04-30,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4905,POLIMDO,Teknik Informatika,D4,Unggul,023/SK/LAM-INFOKOM/Ak/STr/IV/2026,2026,2029-04-13,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4793,POLINELA,Teknologi Rekayasa Internet,D4,Terakreditasi,074/SK/LAM-INFOKOM/Ak.P/STr/XI/2025,2025,2030-11-26,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5277,POLITANI Payakumbuh,Teknologi Rekayasa Komputer,D4,Baik Sekali,022/SK/LAM-INFOKOM/Ak.P/STr/VIII/2023,2023,2028-08-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4465,POLNAM,Teknik Informatika,D4,Unggul,065/SK/LAM-INFOKOM/Ak/STr/VII/2026,2026,2029-07-22,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4466,POLNAM,"Teknik Informatika, K. Masohi",D4,Baik,027/SK/LAM-INFOKOM/Ak.B/STr/III/2024,2024,2029-03-29,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,"LAMINFOKOM; status Masih Berlaku di direktori; alias nama DB: Teknik Informatika (Kampus Kab. Masohi); sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+5016,POLNEP,Teknologi Informasi (kampus Kab. Sukamara),D3,Terakreditasi,052/SK/LAM-INFOKOM/Ak.P/D3/X/2026,2026,2031-10-21,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5050,POLNES,Teknik Komputer,D3,Unggul,002/SK/LAM-INFOKOM/Ak.B/D3/IV/2026,2026,2029-04-13,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5114,POLSRI,Teknik Komputer,D3,Unggul,096/SK/LAM-INFOKOM/Ak/D3/VII/2026,2026,2029-07-29,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5138,POLSRI,Teknologi Informatika Multimedia Digital,D4,Unggul,093/SK/LAM-INFOKOM/Ak/STr/VII/2026,2026,2029-07-29,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+730,UB,Administrasi Pendidikan,S1,Unggul,325/SK/LAMDIK/Ak/S/III/2023,2023,2028-03-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+742,UB,Bioinformatika,S1,Baik,106/SK/LAM-INFOKOM/Ak.Min/S/VIII/2025,2025,2027-08-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+775,UB,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,1144/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+774,UB,Pendidikan Bahasa Inggris,S1,Unggul,1344/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+776,UB,Pendidikan Bahasa Jepang,S1,Unggul,1641/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+779,UB,Pendidikan Teknologi Informasi,S1,Unggul,795/SK/LAMDIK/Ak-I/S/VIII/2023,2023,2028-08-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+790,UB,Sistem Informasi,S1,Unggul,106/SK/LAM-INFOKOM/Ak/S/VIII/2024,2024,2029-08-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+798,UB,Teknik Informatika,S1,Unggul,042/SK/LAM-INFOKOM/Ak/S/IV/2023,2023,2028-04-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+726,UB,Teknologi Informasi,D3,Baik Sekali,030/SK/LAM-INFOKOM/Ak/D3/IV/2023,2023,2028-04-03,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+808,UB,Teknologi Informasi,S1,Unggul,041/SK/LAM-INFOKOM/Ak/S/IV/2023,2023,2028-04-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+625,UBB,Pendidikan Bahasa Indonesia,S1,Terakreditasi Pertama,41/SK/LAMDIK/Ak-PSB/S/I/2026,2026,2028-08-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+626,UBB,Pendidikan Bahasa Inggris,S1,Terakreditasi Pertama,2635/SK/LAMDIK/Ak-PSB/S/XII/2025,2025,2028-08-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+627,UBB,Pendidikan Pancasila Dan Kewarganegaraan,S1,Terakreditasi Pertama,2357/SK/LAMDIK/Ak-PSB/S/XII/2025,2025,,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; valid_until kosong di direktori (""-"")"
+636,UBB,Teknologi Informasi,S1,Baik,018/SK/LAM-INFOKOM/Ak.P/S/VIII/2024,2024,2029-08-02,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+700,UBT,Bimbingan Dan Konseling,S1,Baik Sekali,1452/SK/LAMDIK/Ak/S/X/2024,2024,2029-09-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+709,UBT,Pendidikan Bahasa Indonesia,S1,Baik Sekali,1183/SK/LAMDIK/Ak/S/VI/2026,2026,2031-05-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+710,UBT,Pendidikan Bahasa Inggris,S1,Baik Sekali,28/SK/LAMDIK/Ak/S/I/2023,2023,2027-10-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+711,UBT,Pendidikan Biologi,S1,Unggul,1858/SK/LAMDIK/Ak/S/IX/2026,2026,2029-09-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+712,UBT,Pendidikan Guru Sekolah Dasar,S1,Baik Sekali,394/SK/LAMDIK/Ak/S/X/2022,2022,2027-09-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+713,UBT,Pendidikan Matematika,S1,Baik Sekali,97/SK/LAMDIK/Ak/S/I/2023,2023,2027-10-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+722,UBT,Pendidikan Profesi Guru,profesi,Baik Sekali,2449/SK/LAMDIK/Ak/P/XII/2025,2025,2030-12-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+716,UBT,Teknik Komputer,S1,Baik,005/SK/LAM-INFOKOM/Ak.B/S/III/2024,2024,2029-03-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1003,UGM,Elektronika Dan Instrumentasi,S1,Unggul,104/SK/LAM-INFOKOM/Ak/S/VIII/2024,2024,2029-08-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1017,UGM,Ilmu Komputer,S1,Unggul,104/SK/LAM-INFOKOM/Ak/S/VIII/2023,2023,2028-08-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1059,UGM,Teknologi Informasi,S1,Unggul,003/SK/LAM-INFOKOM/Ak.Int/S/XII/2024,2024,2028-03-31,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+984,UGM,Teknologi Rekayasa Internet,D4,Unggul,161/SK/LAM-INFOKOM/Ak/STr/VIII/2025,2025,2030-08-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+987,UGM,Teknologi Rekayasa Perangkat Lunak,D4,Unggul,010/SK/LAM-INFOKOM/Ak/STr/IV/2026,2026,2031-04-13,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1088,UHO,Bimbingan Dan Konseling,S1,Unggul,585/SK/LAMDIK/Ak/S/IV/2026,2026,2030-09-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1102,UHO,Ilmu Komputer,S1,Baik Sekali,032/SK/LAM-INFOKOM/Ak/S/III/2024,2024,2029-03-22,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Halu Oleo
+1120,UHO,Pendidikan Akuntansi,S1,Terakreditasi Unggul,2530/SK/LAMDIK/Ak-ISK/S/XI/2026,2026,2029-04-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1121,UHO,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,1904/SK/LAMDIK/Ak/S/XII/2024,2024,2029-08-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1122,UHO,Pendidikan Bahasa Inggris,S1,Unggul,1246/SK/LAMDIK/Ak-BDG/S/VII/2025,2025,2029-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1123,UHO,Pendidikan Biologi,S1,Unggul,230/SK/LAMDIK/Ak/S/II/2026,2026,2030-09-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1124,UHO,Pendidikan Ekonomi,S1,Unggul,1000/SK/LAMDIK/Ak/S/VI/2026,2026,2031-03-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1125,UHO,Pendidikan Fisika,S1,Terakreditasi Unggul,2523/SK/LAMDIK/Ak-ISK/S/XI/2026,2026,2029-08-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1126,UHO,Pendidikan Geografi,S1,Unggul,1106/SK/LAMDIK/Ak/S/VII/2025,2025,2030-05-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1127,UHO,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,370/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1128,UHO,Pendidikan Guru Sekolah Dasar,S1,Terakreditasi Unggul,2816/SK/LAMDIK/Ak-ISK/S/XII/2026,2026,2028-07-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1129,UHO,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,Baik Sekali,1785/SK/LAMDIK/Ak/S/IX/2026,2026,2031-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1130,UHO,Pendidikan Kimia,S1,Unggul,672/SK/LAMDIK/Ak/S/V/2026,2026,2031-02-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1131,UHO,Pendidikan Matematika,S1,Unggul,375/SK/LAMDIK/Ak/S/III/2026,2026,2030-11-08,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1132,UHO,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,2044/SK/LAMDIK/Ak/S/X/2025,2025,2030-08-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1161,UHO,Pendidikan Profesi Guru,profesi,Unggul,1311/SK/LAMDIK/Ak/P/VII/2026,2026,2031-03-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1133,UHO,Pendidikan Sejarah,S1,Unggul,734/SK/LAMDIK/Ak/S/V/2026,2026,2031-03-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1135,UHO,Pendidikan Vokasional Teknik Elektronika,S1,Baik,2180/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Halu Oleo
+1151,UHO,Teknik Informatika,S1,Baik Sekali,090/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Halu Oleo
+1303,UI,Ilmu Komputer,S1,Unggul,217/SK/LAM-INFOKOM/Ak/S/XII/2026,2026,2031-12-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1308,UI,Kecerdasan Artifisial,S1,Baik,155/SK/LAM-INFOKOM/Ak.Min/S/XI/2025,2025,2027-11-28,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1329,UI,Sistem Informasi,S1,Unggul,088/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-08,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+6569,UIN Abdul Muthalib Sangadji,Informatika,S1,Baik,017/SK/LAM-INFOKOM/Ak.PNB/S/IX/2026,2026,2027-05-02,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+6574,UIN Abdul Muthalib Sangadji,Manajemen Pendidikan Islam,S1,Unggul,309/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6576,UIN Abdul Muthalib Sangadji,Pendidikan Agama Islam,S1,Unggul,2159/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6577,UIN Abdul Muthalib Sangadji,Pendidikan Bahasa Arab,S1,Baik,2157/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6578,UIN Abdul Muthalib Sangadji,Pendidikan Biologi,S1,Unggul,2158/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6579,UIN Abdul Muthalib Sangadji,Pendidikan Guru Madrasah Ibtidaiyah,S1,Baik Sekali,2162/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6580,UIN Abdul Muthalib Sangadji,Pendidikan Matematika,S1,Unggul,2160/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6589,UIN Abdul Muthalib Sangadji,Pendidikan Profesi Guru,profesi,Baik Sekali,2161/SK/LAMDIK/Ak-PNB/P/XI/2025,2025,2030-07-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6583,UIN Abdul Muthalib Sangadji,Sistem Informasi,S1,Baik,016/SK/LAM-INFOKOM/Ak.PNB/S/IX/2026,2026,2027-05-02,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+6586,UIN Abdul Muthalib Sangadji,Tadris Bahasa Indonesia,S1,Baik,2154/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2028-01-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6587,UIN Abdul Muthalib Sangadji,Tadris Bahasa Inggris,S1,Baik,2156/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2028-01-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6588,UIN Abdul Muthalib Sangadji,Tadris Ilmu Pengetahuan Alam,S1,Baik Sekali,284/SK/LAMDIK/Ak/S/II/2026,2026,2031-01-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPA
+5326,UIN Alauddin,Manajemen Pendidikan Islam,S1,Unggul,192/SK/LAMDIK/Ak/S/III/2024,2024,2029-04-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5328,UIN Alauddin,Pendidikan Agama Islam,S1,Unggul,716/SK/LAMDIK/Ak/S/VI/2023,2023,2028-07-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5329,UIN Alauddin,Pendidikan Bahasa Arab,S1,Unggul,1190/SK/LAMDIK/Ak/S/XII/2023,2023,2029-03-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5330,UIN Alauddin,Pendidikan Bahasa Inggris,S1,Unggul,1947/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5331,UIN Alauddin,Pendidikan Biologi,S1,Unggul,100/SK/LAMDIK/Ak/S/II/2025,2025,2030-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5333,UIN Alauddin,Pendidikan Fisika,S1,Unggul,1139/SK/LAMDIK/Ak/S/XI/2023,2023,2028-12-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5334,UIN Alauddin,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,413/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5335,UIN Alauddin,Pendidikan Islam Anak Usia Dini,S1,Unggul,641/SK/LAMDIK/Ak/S/VI/2024,2024,2029-06-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5336,UIN Alauddin,Pendidikan Matematika,S1,Unggul,1939/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5350,UIN Alauddin,Pendidikan Profesi Guru,profesi,Unggul,1936/SK/LAMDIK/Ak/P/XII/2024,2024,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5341,UIN Alauddin,Sistem Informasi,S1,Baik Sekali,169/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5345,UIN Alauddin,Teknik Informatika,S1,Baik Sekali,113/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-08,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5355,UIN Antasari,Bimbingan Dan Konseling Pendidikan Islam,S1,Unggul,262/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5369,UIN Antasari,Manajemen Pendidikan Islam,S1,Unggul,771/SK/LAMDIK/Ak/S/VI/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5370,UIN Antasari,Pendidikan Agama Islam,S1,Unggul,106/SK/LAMDIK/Ak/S/II/2025,2025,2030-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5371,UIN Antasari,Pendidikan Bahasa Arab,S1,Unggul,117/SK/LAMDIK/Ak/S/II/2025,2025,2030-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5372,UIN Antasari,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,67/SK/LAMDIK/Ak/S/II/2025,2025,2030-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5373,UIN Antasari,Pendidikan Islam Anak Usia Dini,S1,Unggul,81/SK/LAMDIK/Ak/S/II/2025,2025,2030-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5374,UIN Antasari,Pendidikan Matematika,S1,Unggul,1850/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5384,UIN Antasari,Pendidikan Profesi Guru,profesi,Unggul,184/SK/LAMDIK/Ak/P/II/2025,2025,2029-12-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5379,UIN Antasari,Tadris Bahasa Inggris,S1,Unggul,442/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5380,UIN Antasari,Tadris Biologi,S1,Baik Sekali,1925/SK/LAMDIK/Ak/S/XII/2024,2024,2029-10-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5381,UIN Antasari,Tadris Fisika,S1,Baik Sekali,1422/SK/LAMDIK/Ak/S/IX/2024,2024,2029-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5382,UIN Antasari,Tadris Kimia,S1,Baik Sekali,784/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5390,UIN Ar-Raniry,Bimbingan Konseling,S1,Unggul,1885/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5410,UIN Ar-Raniry,Manajemen Pendidikan Islam,S1,Unggul,1938/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5412,UIN Ar-Raniry,Pendidikan Agama Islam,S1,Unggul,644/SK/LAMDIK/Ak/S/VI/2023,2023,2028-10-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5413,UIN Ar-Raniry,Pendidikan Bahasa Arab,S1,Unggul,1728/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5411,UIN Ar-Raniry,Pendidikan Bahasa Inggris,S1,Unggul,566/SK/LAMDIK/Ak/S/VI/2023,2023,2028-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5414,UIN Ar-Raniry,Pendidikan Biologi,S1,Unggul,699/SK/LAMDIK/Ak/S/VI/2023,2023,2028-10-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5415,UIN Ar-Raniry,Pendidikan Fisika,S1,Baik Sekali,568/SK/LAMDIK/Ak/S/VI/2023,2023,2028-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5416,UIN Ar-Raniry,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,2118/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5417,UIN Ar-Raniry,Pendidikan Islam Anak Usia Dini,S1,Unggul,1941/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5418,UIN Ar-Raniry,Pendidikan Kimia,S1,Unggul,611/SK/LAMDIK/Ak/S/VI/2023,2023,2028-08-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5419,UIN Ar-Raniry,Pendidikan Matematika,S1,Unggul,778/SK/LAMDIK/Ak/S/VII/2023,2023,2028-09-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5432,UIN Ar-Raniry,Pendidikan Profesi Guru,profesi,Unggul,1999/SK/LAMDIK/Ak/P/XII/2024,2024,2029-10-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5420,UIN Ar-Raniry,Pendidikan Teknik Elektro,S1,Unggul,2004/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5421,UIN Ar-Raniry,Pendidikan Teknologi Informasi,S1,Unggul,1955/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5431,UIN Ar-Raniry,Teknologi Informasi,S1,Baik Sekali,081/SK/LAM-INFOKOM/Ak/S/IV/2025,2025,2030-04-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+6134,UIN Bandung,Manajemen Pendidikan Islam,S1,Unggul,1003/SK/LAMDIK/Ak/S/X/2023,2023,2028-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6136,UIN Bandung,Pendidikan Agama Islam,S1,Unggul,790/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-09-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6137,UIN Bandung,Pendidikan Bahasa Arab,S1,Unggul,339/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6138,UIN Bandung,Pendidikan Bahasa Inggris,S1,Unggul,558/SK/LAMDIK/Ak/S/V/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6139,UIN Bandung,Pendidikan Biologi,S1,Terakreditasi Unggul,2138/SK/LAMDIK/Ak-ISK/S/X/2026,2026,2029-09-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6140,UIN Bandung,Pendidikan Fisika,S1,Unggul,1244/SK/LAMDIK/Ak-BDG/S/VII/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6141,UIN Bandung,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,1221/SK/LAMDIK/Ak/S/VI/2026,2026,2031-04-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6142,UIN Bandung,Pendidikan Islam Anak Usia Dini,S1,Unggul,78/SK/LAMDIK/Ak/S/I/2023,2023,2028-03-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6143,UIN Bandung,Pendidikan Kimia,S1,Unggul,422/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6144,UIN Bandung,Pendidikan Matematika,S1,Unggul,563/SK/LAMDIK/Ak/S/VI/2023,2023,2028-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6157,UIN Bandung,Pendidikan Profesi Guru,profesi,Unggul,1853/SK/LAMDIK/Ak/P/XII/2024,2024,2029-07-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6152,UIN Bandung,Tadris Bahasa Indonesia,S1,Baik Sekali,2025/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+6155,UIN Bandung,Teknik Informatika,S1,Unggul,121/SK/LAM-INFOKOM/Ak/S/VIII/2023,2023,2028-08-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Islam Negeri Sunan Gunung Djati
+5848,UIN Bukittinggi,Bimbingan Dan Konseling,S1,Baik Sekali,746/SK/LAMDIK/Ak/S/VII/2023,2023,2028-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5857,UIN Bukittinggi,Informatika,S1,Baik Sekali,062/SK/LAM-INFOKOM/Ak.P/S/VIII/2025,2025,2030-08-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5863,UIN Bukittinggi,Pendidikan Agama Islam,S1,Unggul,311/SK/LAMDIK/Ak/S/II/2026,2026,2030-12-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5864,UIN Bukittinggi,Pendidikan Bahasa Arab,S1,Unggul,279/SK/LAMDIK/Ak/S/III/2024,2024,2029-07-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5865,UIN Bukittinggi,Pendidikan Bahasa Inggris,S1,Baik Sekali,675/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-11-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5866,UIN Bukittinggi,Pendidikan Matematika,S1,Unggul,2654/SK/LAMDIK/Ak/S/XII/2026,2026,2029-11-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5872,UIN Bukittinggi,Pendidikan Profesi Guru,profesi,Baik Sekali,1851/SK/LAMDIK/Ak/P/XII/2024,2024,2029-08-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5867,UIN Bukittinggi,Pendidikan Teknik Informatika Dan Komputer,S1,Unggul,1135/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5443,UIN Datokarama,Informatika,S1,Baik,025/SK/LAM-INFOKOM/Ak.P/S/IV/2025,2025,2030-04-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5445,UIN Datokarama,Manajemen Pendidikan Islam (Kependidikan Islam),S1,Unggul,62/SK/LAMDIK/Ak/S/IV/2025,2025,2030-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5447,UIN Datokarama,Pendidikan Agama Islam,S1,Baik Sekali,847/SK/LAMDIK/Ak/S/IX/2023,2023,2028-10-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5448,UIN Datokarama,Pendidikan Bahasa Arab,S1,Unggul,74/SK/LAMDIK/Ak/S/II/2025,2025,2029-12-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5449,UIN Datokarama,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,853/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan Guru Madrasah Ibtidaiyah (PGMI)
+5460,UIN Datokarama,Pendidikan Profesi Guru,profesi,Baik Sekali,251/SK/LAMDIK/Ak/P/III/2025,2025,2029-11-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5455,UIN Datokarama,Sistem Informasi,S1,Baik,026/SK/LAM-INFOKOM/Ak.P/S/IV/2025,2025,2030-04-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5458,UIN Datokarama,Tadris  Ilmu Pengetahuan Sosial,S1,Unggul,249/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPS
+6309,UIN Fatmawati Sukarno,Pendidikan Agama Islam,S1,Unggul,1394/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-03-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6310,UIN Fatmawati Sukarno,Pendidikan Bahasa Arab,S1,Unggul,1216/SK/LAMDIK/Ak/S/VII/2025,2025,2030-05-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6311,UIN Fatmawati Sukarno,Pendidikan Guru Madrasah Ibtidaiyah,S1,Baik Sekali,1779/SK/LAMDIK/Ak/S/X/2025,2025,2030-05-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6312,UIN Fatmawati Sukarno,Pendidikan Islam Anak Usia Dini,S1,Baik Sekali,1428/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6315,UIN Fatmawati Sukarno,Tadris Bahasa Indonesia,S1,Baik Sekali,1520/SK/LAMDIK/Ak/S/X/2024,2024,2029-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6317,UIN Fatmawati Sukarno,Tadris Ilmu Pengetahuan Alam,S1,Baik Sekali,1494/SK/LAMDIK/Ak/S/X/2024,2024,2029-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPA
+6318,UIN Fatmawati Sukarno,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,1437/SK/LAMDIK/Ak/S/IX/2024,2024,2029-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPS
+6319,UIN Fatmawati Sukarno,Tadris Matematika,S1,Baik Sekali,1442/SK/LAMDIK/Ak/S/IX/2024,2024,2029-07-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5571,UIN Gus Dur,Pendidikan Agama Islam,S1,Unggul,808/SK/LAMDIK/Ak/S/XII/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5572,UIN Gus Dur,Pendidikan Bahasa Arab,S1,Unggul,879/SK/LAMDIK/Ak/S/XII/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5573,UIN Gus Dur,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,118/SK/LAMDIK/Ak/S/I/2023,2023,2028-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5574,UIN Gus Dur,Pendidikan Islam Anak Usia Dini,S1,Unggul,105/SK/LAMDIK/Ak/S/I/2023,2023,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5582,UIN Gus Dur,Pendidikan Profesi Guru,profesi,Unggul,872/SK/LAMDIK/Ak/P/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5577,UIN Gus Dur,Tadris Bahasa Indonesia,S1,Baik Sekali,542/SK/LAMDIK/Ak/S/V/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5578,UIN Gus Dur,Tadris Bahasa Inggris,S1,Unggul,360/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5579,UIN Gus Dur,Tadris Matematika,S1,Baik Sekali,265/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5466,UIN Imam Bonjol,Bimbingan dan Konseling Pendidikan Islam,S1,Baik Sekali,587/SK/LAMDIK/Ak/S/VI/2024,2024,2029-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5479,UIN Imam Bonjol,Manajemen Pendidikan Islam,S1,Baik Sekali,1320/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5481,UIN Imam Bonjol,Pendidikan Agama Islam,S1,Unggul,234/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5482,UIN Imam Bonjol,Pendidikan Bahasa Arab,S1,Unggul,777/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5483,UIN Imam Bonjol,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,116/SK/LAMDIK/Ak/S/II/2025,2025,2030-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5496,UIN Imam Bonjol,Pendidikan Profesi Guru,profesi,Unggul,1887/SK/LAMDIK/Ak/P/XII/2024,2024,2029-10-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5491,UIN Imam Bonjol,Tadris Bahasa Inggris,S1,Unggul,772/SK/LAMDIK/Ak/S/XI/2022,2022,2027-08-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5493,UIN Imam Bonjol,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,583/SK/LAMDIK/Ak-PB/S/I/2023,2023,2027-05-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPS
+5541,UIN Jakarta,Sistem Informasi,S1,Unggul,005/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-05,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Islam Negeri Syarif Hidayatullah
+5548,UIN Jakarta,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,1388/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Tadris Ilmu Pengetahuan Sosial (IPS); nama PTN di direktori: Universitas Islam Negeri Syarif Hidayatullah; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+5551,UIN Jakarta,Teknik Informatika,S1,Unggul,144/SK/LAM-INFOKOM/Ak/S/XII/2022,2023,2028-01-21,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Islam Negeri Syarif Hidayatullah
+6332,UIN Jurai Siwo,Pendidikan Agama Islam,S1,Unggul,2032/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6333,UIN Jurai Siwo,Pendidikan Bahasa Arab,S1,Unggul,1824/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6334,UIN Jurai Siwo,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,1541/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6335,UIN Jurai Siwo,Pendidikan Islam Anak Usia Dini,S1,Baik Sekali,1537/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6342,UIN Jurai Siwo,Pendidikan Profesi Guru,profesi,Baik,1536/SK/LAMDIK/Ak-PNB/P/IX/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6338,UIN Jurai Siwo,Tadris Bahasa Inggris,S1,Unggul,2002/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6339,UIN Jurai Siwo,Tadris Biologi,S1,Baik Sekali,1538/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6340,UIN Jurai Siwo,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,1625/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2029-12-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPS
+6341,UIN Jurai Siwo,Tadris Matematika,S1,Unggul,1540/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6419,UIN KHAS Jember,Manajemen Pendidikan Islam,S1,Unggul,598/SK/LAMDIK/Ak/S/VI/2024,2024,2029-04-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6421,UIN KHAS Jember,Pendidikan Agama Islam,S1,Unggul,1194/SK/LAMDIK/Ak/S/XII/2023,2023,2028-12-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6422,UIN KHAS Jember,Pendidikan Bahasa Arab,S1,Unggul,1230/SK/LAMDIK/Ak/S/XII/2023,2023,2029-02-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6423,UIN KHAS Jember,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,141/SK/LAMDIK/Ak/S/II/2024,2024,2029-02-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6424,UIN KHAS Jember,Pendidikan Islam Anak Usia Dini,S1,Unggul,225/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6434,UIN KHAS Jember,Pendidikan Profesi Guru,profesi,Baik Sekali,937/SK/LAMDIK/Ak/P/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6429,UIN KHAS Jember,Tadris Bahasa Inggris,S1,Unggul,166/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6430,UIN KHAS Jember,Tadris Biologi,S1,Baik Sekali,245/SK/LAMDIK/Ak/S/III/2024,2024,2029-02-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6431,UIN KHAS Jember,Tadris Ilmu Pengetahuan Alam,S1,Unggul,1221/SK/LAMDIK/Ak/S/XII/2023,2023,2028-12-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPA
+6432,UIN KHAS Jember,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,509/SK/LAMDIK/Ak/S/V/2024,2024,2029-03-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPS
+6433,UIN KHAS Jember,Tadris Matematika,S1,Unggul,461/SK/LAMDIK/Ak/S/IV/2024,2024,2029-03-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6528,UIN Kiai Ageng Muhammad Besari,Manajemen Pendidikan Islam,S1,Unggul,1509/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2027-12-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6530,UIN Kiai Ageng Muhammad Besari,Pendidikan Agama Islam,S1,Unggul,1506/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6531,UIN Kiai Ageng Muhammad Besari,Pendidikan Bahasa Arab,S1,Unggul,1507/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2030-05-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6532,UIN Kiai Ageng Muhammad Besari,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,1508/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2030-07-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6533,UIN Kiai Ageng Muhammad Besari,Pendidikan Islam Anak Usia Dini,S1,Unggul,1513/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2029-05-08,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6541,UIN Kiai Ageng Muhammad Besari,Pendidikan Profesi Guru,profesi,Baik Sekali,1516/SK/LAMDIK/Ak-PNB/P/IX/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6536,UIN Kiai Ageng Muhammad Besari,Tadris Bahasa Indonesia,S1,Baik,1514/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2029-02-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6537,UIN Kiai Ageng Muhammad Besari,Tadris Bahasa Inggris,S1,Unggul,1510/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6538,UIN Kiai Ageng Muhammad Besari,Tadris Ilmu Pengetahuan Alam,S1,Unggul,1511/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2029-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6539,UIN Kiai Ageng Muhammad Besari,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,1512/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6540,UIN Kiai Ageng Muhammad Besari,Tadris Matematika,S1,Baik,1515/SK/LAMDIK/Ak-PNB/S/IX/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6436,UIN Madura,Bimbingan Dan Konseling Pendidikan Islam,S1,Unggul,2175/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-05-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6445,UIN Madura,Manajemen Pendidikan Islam,S1,Unggul,2166/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6446,UIN Madura,Pendidikan Agama Islam,S1,Unggul,2168/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2028-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6447,UIN Madura,Pendidikan Bahasa Arab,S1,Unggul,2173/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-03-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6448,UIN Madura,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,2176/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6449,UIN Madura,Pendidikan Islam Anak Usia Dini,S1,Unggul,2174/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-04-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6456,UIN Madura,Pendidikan Profesi Guru,profesi,Unggul,2170/SK/LAMDIK/Ak-PNB/P/XI/2025,2025,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6451,UIN Madura,Tadris Bahasa Indonesia,S1,Unggul,2169/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2028-12-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6452,UIN Madura,Tadris Bahasa Inggris,S1,Unggul,2178/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6453,UIN Madura,Tadris Ilmu Pengetahuan Alam,S1,Baik Sekali,2172/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPA
+6454,UIN Madura,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,2177/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPS
+6455,UIN Madura,Tadris Matematika,S1,Baik Sekali,2171/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5585,UIN Mahmud Yunus,Bimbingan Dan Konseling,S1,Unggul,2269/SK/LAMDIK/Ak/S/XII/2025,2025,2030-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Bimbingan Konseling
+5596,UIN Mahmud Yunus,Manajemen Pendidikan Islam,S1,Unggul,204/SK/LAMDIK/Ak/S/III/2024,2024,2029-02-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5601,UIN Mahmud Yunus,Pendidikan Agama Islam,S1,Unggul,1543/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5602,UIN Mahmud Yunus,Pendidikan Bahasa Arab,S1,Unggul,1503/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5603,UIN Mahmud Yunus,Pendidikan Guru Madrasah Ibtidaiyah,S1,Terakreditasi Unggul,2478/SK/LAMDIK/Ak-ISK/S/XI/2026,2026,2029-11-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5604,UIN Mahmud Yunus,Pendidikan Islam Anak Usia Dini,S1,Unggul,1143/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5614,UIN Mahmud Yunus,Pendidikan Profesi Guru,profesi,Terakreditasi Unggul,2817/SK/LAMDIK/Ak-ISK/P/XII/2026,2026,2029-12-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5609,UIN Mahmud Yunus,Tadris Bahasa Inggris,S1,Unggul,1615/SK/LAMDIK/Ak/S/VIII/2026,2026,2031-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5610,UIN Mahmud Yunus,Tadris Biologi,S1,Unggul,403/SK/LAMDIK/Ak/S/IV/2024,2024,2029-04-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5611,UIN Mahmud Yunus,Tadris Fisika,S1,Unggul,1648/SK/LAMDIK/Ak/S/VIII/2026,2026,2031-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5612,UIN Mahmud Yunus,Tadris Kimia,S1,Terakreditasi Unggul,2520/SK/LAMDIK/Ak-ISK/S/XI/2026,2026,2029-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5613,UIN Mahmud Yunus,Tadris Matematika,S1,Terakreditasi Unggul,2517/SK/LAMDIK/Ak-ISK/S/XI/2026,2026,2029-11-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5627,UIN Malang,Manajemen Pendidikan Islam,S1,Unggul,912/SK/LAMDIK/Ak/S/VIII/2024,2024,2029-08-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5629,UIN Malang,Pendidikan Agama Islam,S1,Unggul,288/SK/LAMDIK/Ak/S/III/2023,2023,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5630,UIN Malang,Pendidikan Bahasa Arab,S1,Unggul,1490/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5632,UIN Malang,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,174/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5633,UIN Malang,Pendidikan Ilmu Pengetahuan Sosial,S1,Unggul,1026/SK/LAMDIK/Ak/S/X/2023,2023,2028-11-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5634,UIN Malang,Pendidikan Islam Anak Usia Dini,S1,Unggul,578/SK/LAMDIK/Ak/S/V/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5648,UIN Malang,Pendidikan Profesi Guru,profesi,Unggul,1455/SK/LAMDIK/Ak/P/IX/2024,2024,2029-06-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5639,UIN Malang,Tadris Bahasa Inggris,S1,Unggul,1566/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5640,UIN Malang,Tadris Matematika,S1,Unggul,535/SK/LAMDIK/Ak/S/V/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5643,UIN Malang,Teknik Informatika,S1,Unggul,040/SK/LAM-INFOKOM/Ak/S/III/2024,2024,2029-03-22,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Islam Negeri Maulana Malik Ibrahim
+5663,UIN Mataram,Pendidikan Agama Islam,S1,Unggul,1962/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5664,UIN Mataram,Pendidikan Bahasa Arab,S1,Unggul,257/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5665,UIN Mataram,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,156/SK/LAMDIK/Ak/S/VII/2022,2022,2027-07-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5666,UIN Mataram,Pendidikan Islam Anak Usia Dini,S1,Unggul,1172/SK/LAMDIK/Ak/S/XII/2023,2023,2028-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5677,UIN Mataram,Pendidikan Profesi Guru,profesi,Baik Sekali,605/SK/LAMDIK/Ak/P/VI/2024,2024,2029-03-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5670,UIN Mataram,Tadris Bahasa Inggris,S1,Unggul,231/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5671,UIN Mataram,Tadris Fisika,S1,Baik Sekali,48/SK/LAMDIK/Ak/S/I/2024,2024,2029-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5672,UIN Mataram,Tadris Ilmu Pengetahuan Alam Biologi,S1,Unggul,282/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPA  Biologi
+5673,UIN Mataram,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,65/SK/LAMDIK/Ak/S/II/2025,2025,2030-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPS
+5674,UIN Mataram,Tadris Kimia,S1,Baik Sekali,62/SK/LAMDIK/Ak/S/I/2024,2024,2029-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5675,UIN Mataram,Tadris Matematika,S1,Unggul,250/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6550,UIN Palangka Raya,Manajemen Pendidikan Islam,S1,Unggul,2219/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6553,UIN Palangka Raya,Pendidikan Bahasa Arab,S1,Unggul,2215/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6554,UIN Palangka Raya,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,2216/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-07-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6555,UIN Palangka Raya,Pendidikan Islam Anak Usia Dini,S1,Unggul,2221/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6561,UIN Palangka Raya,Pendidikan Profesi Guru,profesi,Baik Sekali,186/SK/LAMDIK/Ak-PB/P/II/2026,2026,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6558,UIN Palangka Raya,Tadris Bahasa Inggris,S1,Baik Sekali,2211/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2027-07-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6559,UIN Palangka Raya,Tadris Biologi,S1,Unggul,2212/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2027-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6560,UIN Palangka Raya,Tadris Fisika,S1,Baik Sekali,2213/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2027-05-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6599,UIN Palopo,Manajemen Pendidikan Islam,S1,Unggul,24/SK/LAMDIK/Ak-PNB/S/I/2026,2026,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6600,UIN Palopo,Pendidikan Agama Islam,S1,Unggul,22/SK/LAMDIK/Ak-PNB/S/I/2026,2026,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6601,UIN Palopo,Pendidikan Bahasa Arab,S1,Unggul,2088/SK/LAMDIK/Ak/S/IX/2026,2026,2029-09-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6602,UIN Palopo,Pendidikan Bahasa Inggris,S1,Unggul,23/SK/LAMDIK/Ak-PNB/S/I/2026,2026,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6603,UIN Palopo,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,25/SK/LAMDIK/Ak-PNB/S/I/2026,2026,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6604,UIN Palopo,Pendidikan Islam Anak Usia Dini,S1,Unggul,26/SK/LAMDIK/Ak-PNB/S/I/2026,2026,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6605,UIN Palopo,Pendidikan Matematika,S1,Unggul,1269/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6608,UIN Palopo,Pendidikan Profesi Guru,profesi,Unggul,2262/SK/LAMDIK/Ak/P/X/2026,2026,2029-10-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5723,UIN Raden Fatah,Manajemen Pendidikan Islam (Kependidikan Islam),S1,Unggul,97/SK/LAMDIK/Ak/S/I/2026,2026,2031-01-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5725,UIN Raden Fatah,Pendidikan Agama Islam,S1,Unggul,1752/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5726,UIN Raden Fatah,Pendidikan Bahasa Arab,S1,Unggul,92/SK/LAMDIK/Ak/S/I/2026,2026,2031-01-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5727,UIN Raden Fatah,Pendidikan Bahasa Inggris,S1,Unggul,168/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5728,UIN Raden Fatah,Pendidikan Biologi,S1,Unggul,622/SK/LAMDIK/Ak/S/VI/2023,2023,2028-07-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5729,UIN Raden Fatah,Pendidikan Fisika,S1,Baik Sekali,945/SK/LAMDIK/Ak/S/IX/2023,2023,2028-09-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5730,UIN Raden Fatah,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,411/SK/LAMDIK/Ak/S/III/2026,2026,2031-02-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5731,UIN Raden Fatah,Pendidikan Islam Anak Usia Dini,S1,Unggul,587/SK/LAMDIK/Ak/S/XI/2022,2022,2027-11-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5732,UIN Raden Fatah,Pendidikan Kimia,S1,Unggul,1030/SK/LAMDIK/Ak/S/X/2023,2023,2028-10-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5733,UIN Raden Fatah,Pendidikan Matematika,S1,Unggul,293/SK/LAMDIK/Ak-BDG/S/III/2024,2024,2028-09-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5743,UIN Raden Fatah,Pendidikan Profesi Guru,profesi,Baik Sekali,400/SK/LAMDIK/Ak/P/IV/2024,2024,2028-11-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5740,UIN Raden Fatah,Sistem Informasi,S1,Baik Sekali,008/SK/LAM-INFOKOM/Ak.B/S/III/2024,2024,2029-03-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5747,UIN Raden Intan,Bimbingan Dan Konseling Pendidikan Islam,S1,Baik Sekali,20/SK/LAMDIK/Ak/S/I/2023,2023,2028-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5760,UIN Raden Intan,Manajemen Pendidikan Islam,S1,Unggul,840/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5762,UIN Raden Intan,Pendidikan Agama Islam,S1,Unggul,388/SK/LAMDIK/Ak/S/III/2023,2023,2028-04-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5763,UIN Raden Intan,Pendidikan Bahasa Arab,S1,Unggul,517/SK/LAMDIK/Ak/S/VI/2023,2023,2028-05-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5764,UIN Raden Intan,Pendidikan Bahasa Inggris,S1,Unggul,871/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5765,UIN Raden Intan,Pendidikan Biologi,S1,Unggul,757/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5766,UIN Raden Intan,Pendidikan Fisika,S1,Unggul,1002/SK/LAMDIK/Ak-PB/S/VII/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5767,UIN Raden Intan,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,867/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5769,UIN Raden Intan,Pendidikan Matematika,S1,Unggul,908/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5779,UIN Raden Intan,Pendidikan Profesi Guru,profesi,Baik Sekali,1185/SK/LAMDIK/Ak/P/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5775,UIN Raden Intan,Sistem Informasi,S1,Baik,111/SK/LAM-INFOKOM/Ak.B/S/XII/2024,2024,2029-12-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5783,UIN Raden Mas Said,Bimbingan dan Konseling Islam,S1,B,438/SK/LAMDIK/Ak-P/S/X/2022,2022,,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; valid_until kosong di direktori (""-"")"
+5794,UIN Raden Mas Said,Informatika,S1,Terakreditasi Pertama,013/SK/LAM-INFOKOM/Ak.Min/S/I/2026,2026,2028-01-30,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5798,UIN Raden Mas Said,Manajemen Pendidikan Islam,S1,Baik Sekali,107/SK/LAMDIK/Ak/S/II/2025,2025,2030-02-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5801,UIN Raden Mas Said,Pendidikan Agama Islam,S1,Unggul,924/SK/LAMDIK/Ak/S/XII/2022,2022,2027-07-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5802,UIN Raden Mas Said,Pendidikan Bahasa Arab,S1,Unggul,892/SK/LAMDIK/Ak/S/XII/2022,2022,2027-10-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5803,UIN Raden Mas Said,Pendidikan Bahasa Inggris,S1,Unggul,68/SK/LAMDIK/Ak/S/I/2023,2023,2027-12-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5804,UIN Raden Mas Said,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,949/SK/LAMDIK/Ak/S/IX/2023,2023,2028-11-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5805,UIN Raden Mas Said,Pendidikan Islam Anak Usia Dini,S1,Unggul,1401/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5816,UIN Raden Mas Said,Pendidikan Profesi Guru,profesi,Unggul,2032/SK/LAMDIK/Ak/P/XII/2024,2024,2029-09-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5811,UIN Raden Mas Said,Tadris Bahasa Indonesia,S1,Unggul,119/SK/LAMDIK/Ak/S/II/2024,2024,2029-02-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5812,UIN Raden Mas Said,Tadris Biologi,S1,Baik,1861/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5813,UIN Raden Mas Said,Tadris Matematika,S1,Baik Sekali,815/SK/LAMDIK/Ak/S/VI/2025,2025,2029-12-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5897,UIN SMH Banten,Bimbingan Dan Konseling Pendidikan Islam,S1,Baik Sekali,371/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5912,UIN SMH Banten,Manajemen Pendidikan Islam,S1,Unggul,894/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5914,UIN SMH Banten,Pendidikan Agama Islam,S1,Unggul,319/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5915,UIN SMH Banten,Pendidikan Bahasa Arab,S1,Unggul,286/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5916,UIN SMH Banten,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,597/SK/LAMDIK/Ak/S/V/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5917,UIN SMH Banten,Pendidikan Islam Anak Usia Dini,S1,Unggul,1247/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5922,UIN SMH Banten,Pendidikan Profesi Guru,profesi,Unggul,490/SK/LAMDIK/Ak-PB/P/III/2025,2025,2029-12-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5921,UIN SMH Banten,Tadris Bahasa Inggris,S1,Unggul,217/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5991,UIN STS Jambi,Manajemen Pendidikan Islam,S1,Unggul,941/SK/LAMDIK/Ak/S/VI/2026,2026,2031-06-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5994,UIN STS Jambi,Pendidikan Agama Islam,S1,Unggul,1293/SK/LAMDIK/Ak/S/VII/2026,2026,2031-06-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5995,UIN STS Jambi,Pendidikan Bahasa Arab,S1,Unggul,1158/SK/LAMDIK/Ak/S/VI/2026,2026,2031-06-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5996,UIN STS Jambi,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,125/SK/LAMDIK/Ak/S/I/2023,2023,2028-01-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sultan Thaha Saifuddin Jambi
+5997,UIN STS Jambi,Pendidikan Islam Anak Usia Dini,S1,Baik Sekali,734/SK/LAMDIK/Ak/S/VI/2024,2024,2029-04-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sultan Thaha Saifuddin Jambi
+6011,UIN STS Jambi,Pendidikan Profesi Guru,profesi,Baik Sekali,1953/SK/LAMDIK/Ak/P/XII/2024,2024,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6006,UIN STS Jambi,Tadris Bahasa Inggris,S1,Unggul,726/SK/LAMDIK/Ak/S/VI/2024,2024,2029-04-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sultan Thaha Saifuddin Jambi
+6007,UIN STS Jambi,Tadris Biologi,S1,Baik Sekali,681/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sultan Thaha Saifuddin Jambi
+6008,UIN STS Jambi,Tadris Fisika,S1,Unggul,1383/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6009,UIN STS Jambi,Tadris Matematika,S1,Unggul,586/SK/LAMDIK/Ak/S/VI/2024,2024,2029-03-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sultan Thaha Saifuddin Jambi
+5686,UIN Saifuddin Zuhri,Informatika,S1,Baik,021/SK/LAM-INFOKOM/Ak.P/S/III/2025,2025,2030-03-24,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5689,UIN Saifuddin Zuhri,Manajemen Pendidikan Islam,S1,Unggul,45/SK/LAMDIK/Ak/S/I/2023,2023,2027-06-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5691,UIN Saifuddin Zuhri,Pendidikan Agama Islam,S1,Unggul,878/SK/LAMDIK/Ak/S/XII/2022,2022,2027-11-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5692,UIN Saifuddin Zuhri,Pendidikan Bahasa Arab,S1,Unggul,1848/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5693,UIN Saifuddin Zuhri,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,975/SK/LAMDIK/Ak/S/VI/2026,2026,2031-06-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5694,UIN Saifuddin Zuhri,Pendidikan Islam Anak Usia Dini,S1,Unggul,57/SK/LAMDIK/Ak/S/I/2024,2024,2028-12-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5704,UIN Saifuddin Zuhri,Pendidikan Profesi Guru,profesi,Terakreditasi Unggul,2211/SK/LAMDIK/Ak-ISK/P/X/2026,2026,2029-01-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5701,UIN Saifuddin Zuhri,Tadris Bahasa Inggris,S1,Unggul,871/SK/LAMDIK/Ak/S/VIII/2024,2024,2029-07-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5702,UIN Saifuddin Zuhri,Tadris Matematika,S1,Baik Sekali,542/SK/LAMDIK/Ak/S/VI/2023,2023,2028-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5820,UIN Salatiga,Bimbingan Dan Konseling Pendidikan Islam,S1,Baik Sekali,939/SK/LAMDIK/Ak/S/IX/2023,2023,2028-09-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5831,UIN Salatiga,Pendidikan Agama Islam,S1,Unggul,1146/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5832,UIN Salatiga,Pendidikan Bahasa Arab,S1,Unggul,395/SK/LAMDIK/Ak/S/III/2026,2026,2031-01-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5833,UIN Salatiga,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,394/SK/LAMDIK/Ak/S/III/2026,2026,2031-03-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5834,UIN Salatiga,Pendidikan Islam Anak Usia Dini,S1,Unggul,388/SK/LAMDIK/Ak/S/X/2022,2022,2027-11-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5845,UIN Salatiga,Pendidikan Profesi Guru,profesi,Unggul,618/SK/LAMDIK/Ak/P/VI/2024,2024,2029-08-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5841,UIN Salatiga,Tadris Bahasa Inggris,S1,Unggul,366/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5843,UIN Salatiga,Tadris Matematika,S1,Baik Sekali,789/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6499,UIN Sayyid Ali Rahmatullah,Manajemen Pendidikan Islam,S1,Unggul,859/SK/LAMDIK/Ak/S/VII/2024,2024,2029-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6502,UIN Sayyid Ali Rahmatullah,Pendidikan Agama Islam,S1,Unggul,453/SK/LAMDIK/Ak/S/IV/2024,2024,2029-03-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6503,UIN Sayyid Ali Rahmatullah,Pendidikan Bahasa Arab,S1,Unggul,439/SK/LAMDIK/Ak/S/IV/2024,2024,2029-03-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6504,UIN Sayyid Ali Rahmatullah,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,557/SK/LAMDIK/Ak/S/V/2024,2024,2029-05-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6505,UIN Sayyid Ali Rahmatullah,Pendidikan Islam Anak Usia Dini,S1,Unggul,804/SK/LAMDIK/Ak/S/XII/2022,2022,2027-12-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6518,UIN Sayyid Ali Rahmatullah,Pendidikan Profesi Guru,profesi,Terakreditasi Unggul,2595/SK/LAMDIK/Ak-ISK/P/XII/2026,2026,2029-11-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6510,UIN Sayyid Ali Rahmatullah,Tadris Bahasa Indonesia,S1,Unggul,547/SK/LAMDIK/Ak/S/V/2024,2024,2029-04-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6511,UIN Sayyid Ali Rahmatullah,Tadris Bahasa Inggris,S1,Unggul,1839/SK/LAMDIK/Ak/S/XII/2024,2024,2029-08-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6512,UIN Sayyid Ali Rahmatullah,Tadris Biologi,S1,Terakreditasi Unggul,2596/SK/LAMDIK/Ak-ISK/S/XII/2026,2026,2028-09-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6513,UIN Sayyid Ali Rahmatullah,Tadris Fisika,S1,Unggul,1247/SK/LAMDIK/Ak-BDG/S/VII/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6514,UIN Sayyid Ali Rahmatullah,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,728/SK/LAMDIK/Ak/S/VI/2024,2024,2029-05-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6515,UIN Sayyid Ali Rahmatullah,Tadris Kimia,S1,Unggul,291/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6516,UIN Sayyid Ali Rahmatullah,Tadris Matematika,S1,Unggul,879/SK/LAMDIK/Ak/S/IX/2023,2023,2028-10-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6356,UIN Siber Syekh Nurjati,Manajemen Pendidikan Islam,S1,Baik Sekali,1503/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6365,UIN Siber Syekh Nurjati,PJJ Pendidikan Bahasa Arab,S1,Baik,492/SK/LAMDIK/Ak-PSB/S/IV/2025,2025,,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan Jarak Jauh Pendidikan Bahasa Arab; valid_until kosong di direktori (""-"")"
+6366,UIN Siber Syekh Nurjati,PJJ Pendidikan Guru Madrasah Ibtidaiyah,S1,Baik,491/SK/LAMDIK/Ak-PSB/S/IV/2025,2025,,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan Jarak Jauh Pendidikan Guru Madrasah Ibtidaiyah; valid_until kosong di direktori (""-"")"
+6359,UIN Siber Syekh Nurjati,Pendidikan Agama Islam,S1,Unggul,1547/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6360,UIN Siber Syekh Nurjati,Pendidikan Bahasa Arab,S1,Unggul,1810/SK/LAMDIK/Ak-PNB/S/XI/2024,2024,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6361,UIN Siber Syekh Nurjati,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,1515/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6362,UIN Siber Syekh Nurjati,Pendidikan Islam Anak Usia Dini,S1,Baik Sekali,1811/SK/LAMDIK/Ak-PNB/S/XI/2024,2024,2028-07-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6364,UIN Siber Syekh Nurjati,Pendidikan Jarak Jauh Pendidikan Agama Islam,S1,Baik Sekali,314/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6379,UIN Siber Syekh Nurjati,Pendidikan Profesi Guru Keagamaan,profesi,Unggul,1911/SK/LAMDIK/Ak/P/X/2025,2025,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6372,UIN Siber Syekh Nurjati,Tadris Bahasa Indonesia,S1,Unggul,1809/SK/LAMDIK/Ak-PNB/S/XI/2024,2024,2028-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6373,UIN Siber Syekh Nurjati,Tadris Bahasa Inggris,S1,Baik Sekali,1687/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6374,UIN Siber Syekh Nurjati,Tadris Biologi,S1,Unggul,1506/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6375,UIN Siber Syekh Nurjati,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,553/SK/LAMDIK/Ak/S/V/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris Ilmu Pengetahuan Sosial (IPS)
+6376,UIN Siber Syekh Nurjati,Tadris Kimia,S1,Baik Sekali,731/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6377,UIN Siber Syekh Nurjati,Tadris Matematika,S1,Baik Sekali,1546/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6277,UIN Sultanah Nahrasiyah,Bimbingan dan Konseling Pendidikan Islam,S1,Baik,731/SK/LAMDIK/Ak/S/V/2026,2026,2031-05-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6286,UIN Sultanah Nahrasiyah,Manajemen Pendidikan Islam,S1,Baik Sekali,2135/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2027-05-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6287,UIN Sultanah Nahrasiyah,Pendidikan Agama Islam,S1,Unggul,2141/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6288,UIN Sultanah Nahrasiyah,Pendidikan Bahasa Arab,S1,Unggul,1305/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6289,UIN Sultanah Nahrasiyah,Pendidikan Guru Madrasah Ibtidaiyah,S1,Baik Sekali,312/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan Guru Madrasah Ibtidaiyah (PGMI)
+6295,UIN Sultanah Nahrasiyah,Pendidikan Profesi Guru,profesi,Baik Sekali,2140/SK/LAMDIK/Ak-PNB/P/XI/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6292,UIN Sultanah Nahrasiyah,Tadris Bahasa Indonesia,S1,Baik Sekali,2139/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6293,UIN Sultanah Nahrasiyah,Tadris Bahasa Inggris,S1,Unggul,2142/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6294,UIN Sultanah Nahrasiyah,Tadris Matematika,S1,Baik Sekali,1453/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6175,UIN Sunan Kalijaga,Informatika,S1,Unggul,001/SK/LAM-INFOKOM/Ak.PNB/S/I/2026,2026,2027-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6180,UIN Sunan Kalijaga,Manajemen Pendidikan Islam,S1,Unggul,383/SK/LAMDIK/Ak/S/III/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6182,UIN Sunan Kalijaga,Pendidikan Agama Islam,S1,Unggul,1076/SK/LAMDIK/Ak-I/S/IX/2023,2023,2028-03-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6183,UIN Sunan Kalijaga,Pendidikan Bahasa Arab,S1,Unggul,1077/SK/LAMDIK/Ak-I/S/IX/2023,2023,2028-03-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6184,UIN Sunan Kalijaga,Pendidikan Biologi,S1,Unggul,626/SK/LAMDIK/Ak/S/VI/2023,2023,2028-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6185,UIN Sunan Kalijaga,Pendidikan Fisika,S1,Unggul,643/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-11-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6186,UIN Sunan Kalijaga,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,1074/SK/LAMDIK/Ak-I/S/IX/2023,2023,2028-03-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6187,UIN Sunan Kalijaga,Pendidikan Islam Anak Usia Dini,S1,Unggul,1075/SK/LAMDIK/Ak-I/S/IX/2023,2023,2028-03-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan Islam Anak Usia Dini (PIAUD); nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6188,UIN Sunan Kalijaga,Pendidikan Kimia,S1,Unggul,479/SK/LAMDIK/Ak/S/IV/2023,2023,2028-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6202,UIN Sunan Kalijaga,Pendidikan Profesi Guru,profesi,Unggul,818/SK/LAMDIK/Ak/P/VIII/2024,2024,2029-03-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Kalijaga
+6382,UIN Sunan Kudus,Bimbingan Konseling Pendidikan Islam,S1,Baik Sekali,2255/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-08,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Bimbingan dan Konseling Pendidikan Islam
+6394,UIN Sunan Kudus,Pendidikan Agama Islam,S1,Unggul,2251/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-04-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6395,UIN Sunan Kudus,Pendidikan Bahasa Arab,S1,Unggul,2250/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-03-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6396,UIN Sunan Kudus,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,2248/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2027-08-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6397,UIN Sunan Kudus,Pendidikan Islam Anak Usia Dini,S1,Unggul,2249/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2027-11-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6400,UIN Sunan Kudus,Tadris Bahasa Inggris,S1,Unggul,2256/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6401,UIN Sunan Kudus,Tadris Biologi,S1,Unggul,2260/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6402,UIN Sunan Kudus,Tadris Ilmu Pengetahuan Alam,S1,Unggul,2258/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPA
+6403,UIN Sunan Kudus,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,2259/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPS
+6404,UIN Sunan Kudus,Tadris Matematika,S1,Unggul,2254/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5931,UIN Suska Riau,Bimbingan dan Konseling Pendidikan Islam,S1,Terakreditasi Unggul,2824/SK/LAMDIK/Ak-ISK/S/XII/2026,2026,2029-12-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5944,UIN Suska Riau,Manajemen Pendidikan Islam,S1,Unggul,2270/SK/LAMDIK/Ak/S/X/2026,2026,2031-10-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5946,UIN Suska Riau,Pendidikan Agama Islam,S1,Unggul,1993/SK/LAMDIK/Ak/S/IX/2026,2026,2031-09-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5947,UIN Suska Riau,Pendidikan Bahasa Arab,S1,Unggul,3044/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5948,UIN Suska Riau,Pendidikan Bahasa Indonesia,S1,Unggul,816/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5949,UIN Suska Riau,Pendidikan Bahasa Inggris,S1,Unggul,909/SK/LAMDIK/Ak/S/VIII/2024,2024,2029-07-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5950,UIN Suska Riau,Pendidikan Ekonomi,S1,Unggul,1705/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5951,UIN Suska Riau,Pendidikan Geografi,S1,Terakreditasi Unggul,2825/SK/LAMDIK/Ak-ISK/S/XII/2026,2026,2029-12-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5952,UIN Suska Riau,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,851/SK/LAMDIK/Ak/S/V/2026,2026,2031-03-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5953,UIN Suska Riau,Pendidikan Islam Anak Usia Dini,S1,Unggul,847/SK/LAMDIK/Ak/S/V/2026,2026,2031-04-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5954,UIN Suska Riau,Pendidikan Kimia,S1,Unggul,1590/SK/LAMDIK/Ak/S/X/2024,2024,2029-08-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5955,UIN Suska Riau,Pendidikan Matematika,S1,Unggul,803/SK/LAMDIK/Ak/S/VII/2024,2024,2029-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5968,UIN Suska Riau,Pendidikan Profesi Guru,profesi,Terakreditasi Unggul,2973/SK/LAMDIK/Ak-ISK/P/XII/2026,2026,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5961,UIN Suska Riau,Sistem Informasi,S1,Baik Sekali,018/SK/LAM-INFOKOM/Ak/S/III/2024,2024,2029-03-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5963,UIN Suska Riau,Tadris Ilmu Pengetahuan Alam,S1,Terakreditasi Unggul,2165/SK/LAMDIK/Ak-ISK/S/X/2026,2026,2029-05-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5964,UIN Suska Riau,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,912/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5967,UIN Suska Riau,Teknik Informatika,S1,Unggul,086/SK/LAM-INFOKOM/Ak/S/IV/2025,2025,2030-04-25,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+6217,UIN Syahada,Pendidikan Agama Islam,S1,Unggul,1327/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6218,UIN Syahada,Pendidikan Bahasa Arab,S1,Unggul,565/SK/LAMDIK/Ak/S/V/2024,2024,2029-05-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6219,UIN Syahada,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,424/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6220,UIN Syahada,Pendidikan Islam Anak Usia Dini,S1,Baik Sekali,1754/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6221,UIN Syahada,Pendidikan Matematika,S1,Unggul,793/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6230,UIN Syahada,Pendidikan Profesi Guru,profesi,Baik Sekali,182/SK/LAMDIK/Ak/P/II/2025,2025,2030-02-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6225,UIN Syahada,Tadris Bahasa Inggris,S1,Unggul,760/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6469,UIN Syekh Wasil,Manajemen Pendidikan Islam,S1,Unggul,2238/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6470,UIN Syekh Wasil,Pendidikan Agama Islam,S1,Unggul,2237/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-08-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6471,UIN Syekh Wasil,Pendidikan Bahasa Arab,S1,Unggul,2097/SK/LAMDIK/Ak/S/IX/2026,2026,2031-09-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6472,UIN Syekh Wasil,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,2242/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6482,UIN Syekh Wasil,Pendidikan Profesi Guru,profesi,Unggul,2239/SK/LAMDIK/Ak-PNB/P/XI/2025,2025,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6478,UIN Syekh Wasil,Tadris Bahasa Inggris,S1,Unggul,2240/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6480,UIN Syekh Wasil,Tadris Matematika,S1,Unggul,2241/SK/LAMDIK/Ak-PNB/S/XI/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6254,UIN Walisongo,Manajemen Pendidikan Islam,S1,Unggul,2407/SK/LAMDIK/Ak/S/XI/2026,2026,2031-10-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6256,UIN Walisongo,Pendidikan Agama Islam,S1,Unggul,469/SK/LAMDIK/Ak/S/IV/2023,2023,2028-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6257,UIN Walisongo,Pendidikan Bahasa Arab,S1,Unggul,1129/SK/LAMDIK/Ak/S/XI/2023,2023,2028-10-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6258,UIN Walisongo,Pendidikan Bahasa Inggris,S1,Unggul,799/SK/LAMDIK/Ak/S/XII/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6259,UIN Walisongo,Pendidikan Biologi,S1,Unggul,583/SK/LAMDIK/Ak/S/V/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6260,UIN Walisongo,Pendidikan Fisika,S1,Unggul,912/SK/LAMDIK/Ak/S/IX/2023,2023,2028-09-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6261,UIN Walisongo,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,394/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6262,UIN Walisongo,Pendidikan Islam Anak Usia Dini,S1,Unggul,1223/SK/LAMDIK/Ak/S/XII/2023,2023,2028-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6263,UIN Walisongo,Pendidikan Kimia,S1,Unggul,1231/SK/LAMDIK/Ak/S/XII/2023,2023,2028-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6264,UIN Walisongo,Pendidikan Matematika,S1,Unggul,308/SK/LAMDIK/Ak/S/III/2024,2024,2029-04-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6274,UIN Walisongo,Pendidikan Profesi Guru,profesi,Baik Sekali,1835/SK/LAMDIK/Ak/P/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6272,UIN Walisongo,Teknologi Informasi,S1,Baik Sekali,207/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+6083,UINSA Surabaya,Manajemen Pendidikan Islam,S1,Unggul,2768/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Manajemen Pendidikan Islam/Kependidikan Islam; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+6087,UINSA Surabaya,Pendidikan Agama Islam,S1,Unggul,2515/SK/LAMDIK/Ak/S/XII/2026,2026,2031-11-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+6088,UINSA Surabaya,Pendidikan Bahasa Arab,S1,Unggul,1859/SK/LAMDIK/Ak/S/IX/2026,2026,2031-09-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+6089,UINSA Surabaya,Pendidikan Bahasa Inggris,S1,Unggul,2598/SK/LAMDIK/Ak/S/XII/2025,2025,2030-12-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+6090,UINSA Surabaya,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,1440/SK/LAMDIK/Ak/S/IX/2024,2024,2029-07-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+6091,UINSA Surabaya,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,2447/SK/LAMDIK/Ak/S/XII/2025,2025,2030-12-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+6092,UINSA Surabaya,Pendidikan Islam Anak Usia Dini,S1,Unggul,246/SK/LAMDIK/Ak/S/III/2024,2024,2028-12-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+6093,UINSA Surabaya,Pendidikan Matematika,S1,Unggul,199/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+6107,UINSA Surabaya,Pendidikan Profesi Guru,profesi,Baik Sekali,1346/SK/LAMDIK/Ak/P/VIII/2025,2025,2030-08-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+6100,UINSA Surabaya,Sistem Informasi,S1,Baik Sekali,129/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-11,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Islam Negeri Sunan Ampel
+5883,UINSI Samarinda,Manajemen Pendidikan Islam (Kependidikan Islam),S1,Unggul,1888/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5884,UINSI Samarinda,Pendidikan Agama Islam,S1,Unggul,1518/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5885,UINSI Samarinda,Pendidikan Bahasa Arab,S1,Unggul,60/SK/LAMDIK/Ak/S/I/2023,2023,2027-05-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5886,UINSI Samarinda,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,557/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5887,UINSI Samarinda,Pendidikan Islam Anak Usia Dini,S1,Unggul,488/SK/LAMDIK/Ak-BDG/S/V/2023,2023,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5893,UINSI Samarinda,Pendidikan Profesi Guru,profesi,Baik Sekali,2021/SK/LAMDIK/Ak/P/X/2025,2025,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5889,UINSI Samarinda,Sistem Informasi,S1,Baik,012/SK/LAM-INFOKOM/Ak.P/S/III/2025,2025,2030-03-21,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+5891,UINSI Samarinda,Tadris Biologi,S1,Baik,1836/SK/LAMDIK/Ak/S/XII/2024,2024,2029-08-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+5892,UINSI Samarinda,Tadris Matematika,S1,Baik,1865/SK/LAMDIK/Ak/S/XII/2024,2024,2029-08-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+6015,UINSU,Bimbingan Dan Konseling Pendidikan Islam,S1,Unggul,1450/SK/LAMDIK/Ak/S/VII/2026,2026,2031-05-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6030,UINSU,Ilmu Komputer,S1,Baik Sekali,169/SK/LAM-INFOKOM/Ak/S/XII/2023,2023,2028-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6036,UINSU,Manajemen Pendidikan Islam,S1,Unggul,1456/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6039,UINSU,Pendidikan Agama Islam,S1,Unggul,1423/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6040,UINSU,Pendidikan Bahasa Arab,S1,Unggul,369/SK/LAMDIK/Ak/S/III/2024,2024,2029-05-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6041,UINSU,Pendidikan Guru Madrasah Ibtidaiyah,S1,Unggul,201/SK/LAMDIK/Ak/S/III/2025,2025,2030-01-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6042,UINSU,Pendidikan Islam Anak Usia Dini,S1,Unggul,1870/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6043,UINSU,Pendidikan Matematika,S1,Unggul,1348/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6056,UINSU,Pendidikan Profesi Guru,profesi,Unggul,187/SK/LAMDIK/Ak/P/II/2025,2025,2029-11-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6049,UINSU,Sistem Informasi,S1,Baik Sekali,143/SK/LAM-INFOKOM/Ak/S/XII/2023,2023,2028-12-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6052,UINSU,Tadris Bahasa Indonesia,S1,Unggul,782/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6053,UINSU,Tadris Bahasa Inggris,S1,Unggul,1155/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6054,UINSU,Tadris Biologi,S1,Unggul,653/SK/LAMDIK/Ak/S/VI/2024,2024,2029-06-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+6055,UINSU,Tadris Ilmu Pengetahuan Sosial,S1,Unggul,913/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Tadris IPS; nama PTN di direktori: Universitas Islam Negeri Sumatera Utara Medan
+1618,ULM,Bimbingan Dan Konseling,S1,Unggul,497/SK/LAMDIK/Ak/S/X/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1626,ULM,Ilmu Komputer,S1,Unggul,033/SK/LAM-INFOKOM/Ak/S/IV/2026,2026,2029-04-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1639,ULM,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,481/SK/LAMDIK/Ak/S/X/2022,2022,2027-08-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1640,ULM,Pendidikan Bahasa Inggris,S1,Unggul,972/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1641,ULM,Pendidikan Biologi,S1,Unggul,618/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-10-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1643,ULM,Pendidikan Ekonomi,S1,Unggul,519/SK/LAMDIK/Ak/S/X/2022,2022,2027-11-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1644,ULM,Pendidikan Fisika,S1,Unggul,125/SK/LAMDIK/Ak/S/II/2024,2024,2029-02-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1645,ULM,Pendidikan Geografi,S1,Unggul,3064/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1646,ULM,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,318/SK/LAMDIK/Ak/S/III/2024,2024,2029-04-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1647,ULM,Pendidikan Guru Sekolah Dasar,S1,Unggul,586/SK/LAMDIK/Ak/S/XI/2022,2022,2027-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1648,ULM,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,283/SK/LAMDIK/Ak/S/III/2024,2024,2029-04-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan IPA
+1649,ULM,Pendidikan Ilmu Pengetahuan Sosial,S1,Unggul,216/SK/LAMDIK/Ak/S/III/2024,2024,2029-04-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan IPS
+1650,ULM,Pendidikan Jasmani,S1,Unggul,608/SK/LAMDIK/Ak/S/XI/2022,2022,2027-09-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1651,ULM,Pendidikan Khusus,S1,Unggul,500/SK/LAMDIK/Ak/S/X/2022,2022,2027-05-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1652,ULM,Pendidikan Khusus (Kampus Kotabaru),S1,Baik,1052/SK/LAMDIK/Ak-PSB/S/VII/2025,2025,,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan Khusus (Kampus Kabupaten Kotabaru); valid_until kosong di direktori (""-"")"
+1653,ULM,Pendidikan Kimia,S1,Unggul,256/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1654,ULM,Pendidikan Komputer,S1,Unggul,234/SK/LAMDIK/Ak/S/III/2024,2024,2029-04-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1655,ULM,Pendidikan Matematika,S1,Unggul,199/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1656,ULM,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,604/SK/LAMDIK/Ak/S/XI/2022,2022,2027-08-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1681,ULM,Pendidikan Profesi Guru,profesi,Unggul,986/SK/LAMDIK/Ak/P/VI/2026,2026,2031-06-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1657,ULM,Pendidikan Sejarah,S1,Unggul,511/SK/LAMDIK/Ak/S/X/2022,2022,2027-10-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1658,ULM,Pendidikan Seni Pertunjukan,S1,Unggul,809/SK/LAMDIK/Ak/S/XII/2022,2022,2028-04-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1659,ULM,Pendidikan Sosiologi,S1,Unggul,541/SK/LAMDIK/Ak/S/XI/2022,2022,2027-07-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1676,ULM,Teknologi Informasi,S1,Baik Sekali,056/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1677,ULM,Teknologi Pendidikan,S1,Unggul,210/SK/LAMDIK/Ak/S/III/2024,2024,2029-04-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2286,UM,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,822/SK/LAMDIK/Ak-I/S/VIII/2023,2023,2028-08-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan IPA; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+2287,UM,Pendidikan Ilmu Pengetahuan Sosial,S1,Unggul,278/SK/LAMDIK/Ak/S/III/2024,2024,2029-05-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan IPS; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+1819,UMRAH,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,1368/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1820,UMRAH,Pendidikan Bahasa Inggris,S1,Unggul,1640/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1821,UMRAH,Pendidikan Biologi,S1,Baik Sekali,1461/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1822,UMRAH,Pendidikan Kimia,S1,Unggul,242/SK/LAMDIK/Ak-BDG/S/II/2026,2026,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1823,UMRAH,Pendidikan Matematika,S1,Unggul,1345/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1834,UMRAH,Pendidikan Profesi Guru,profesi,Baik Sekali,1093/SK/LAMDIK/Ak/P/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1829,UMRAH,Teknik Informatika,S1,Baik Sekali,011/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-05,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Maritim Raja Ali Haji (UMRAH)
+520,UNAIR,Sistem Informasi,S1,Unggul,124/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+527,UNAIR,Teknik Robotika Dan Kecerdasan Buatan,S1,Baik Sekali,154/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+529,UNAIR,Teknologi Sains Data,S1,Baik Sekali,155/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+565,UNAND,Informatika,S1,Baik,028/SK/LAM-INFOKOM/Ak.P/S/VIII/2024,2024,2029-08-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+586,UNAND,Sistem Informasi,S1,Baik Sekali,015/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-05,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+591,UNAND,Teknik Komputer,S1,Baik Sekali,137/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-23,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+828,UNCEN,Bimbingan Dan Konseling,S1,Baik Sekali,308/SK/LAMDIK/Ak/S/II/2026,2026,2030-11-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+849,UNCEN,Manajemen Pendidikan,S1,Baik Sekali,642/SK/LAMDIK/Ak/S/VI/2024,2024,2029-03-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+852,UNCEN,Pendidikan Bahasa Dan Sastra Indonesia,S1,Baik Sekali,644/SK/LAMDIK/Ak/S/VI/2024,2024,2029-03-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+853,UNCEN,Pendidikan Bahasa Inggris,S1,Unggul,336/SK/LAMDIK/Ak/S/III/2024,2024,2028-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+854,UNCEN,Pendidikan Biologi,S1,Baik Sekali,1219/SK/LAMDIK/Ak/S/VI/2026,2026,2031-06-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+856,UNCEN,Pendidikan Fisika,S1,Baik Sekali,1771/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+858,UNCEN,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Baik Sekali,407/SK/LAMDIK/Ak/S/III/2025,2025,2029-12-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+859,UNCEN,Pendidikan Guru Sekolah Dasar,S1,Unggul,700/SK/LAMDIK/Ak/S/VI/2025,2025,2029-12-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+860,UNCEN,"Pendidikan Jasmani, Kesehatan & Rekreasi",S1,Baik Sekali,1392/SK/LAMDIK/Ak/S/IX/2024,2024,2029-06-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+861,UNCEN,Pendidikan Kepelatihan Olahraga,S1,Baik,652/SK/LAMDIK/Ak/S/VI/2024,2024,2029-02-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+862,UNCEN,Pendidikan Kimia,S1,Baik Sekali,1204/SK/LAMDIK/Ak/S/XII/2023,2023,2028-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+863,UNCEN,Pendidikan Matematika,S1,Baik Sekali,1217/SK/LAMDIK/Ak/S/XII/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+864,UNCEN,Pendidikan Pancasila Dan Kewarganegaraan,S1,Baik Sekali,313/SK/LAMDIK/Ak/S/III/2023,2023,2028-03-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+878,UNCEN,Pendidikan Profesi Guru,profesi,Baik,1844/SK/LAMDIK/Ak/P/XII/2024,2024,2029-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+865,UNCEN,Pendidikan Sejarah,S1,Baik Sekali,1909/SK/LAMDIK/Ak/S/X/2025,2025,2030-08-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+869,UNCEN,Sistem Informasi,S1,Baik Sekali,175/SK/LAM-INFOKOM/Ak/S/XII/2024,2024,2029-12-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2848,UNDANA,Bimbingan Konseling,S1,Unggul,347/SK/LAMDIK/Ak/S/III/2024,2024,2029-04-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2856,UNDANA,Ilmu Komputer,S1,Terakreditasi,151/SK/LAM-INFOKOM/Ak/S/X/2026,2026,2031-10-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2866,UNDANA,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,2760/SK/LAMDIK/Ak/S/XII/2026,2026,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2867,UNDANA,Pendidikan Bahasa Inggris,S1,Unggul,2094/SK/LAMDIK/Ak/S/IX/2026,2026,2029-07-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2868,UNDANA,Pendidikan Biologi,S1,Unggul,2884/SK/LAMDIK/Ak/S/XII/2026,2026,2029-12-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2870,UNDANA,Pendidikan Ekonomi,S1,Unggul,1172/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2871,UNDANA,Pendidikan Fisika,S1,Baik Sekali,470/SK/LAMDIK/Ak/S/IV/2023,2023,2028-04-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2872,UNDANA,Pendidikan Geografi,S1,Unggul,1083/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2875,UNDANA,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,Baik Sekali,1384/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2876,UNDANA,Pendidikan Kimia,S1,Unggul,538/SK/LAMDIK/Ak/S/V/2024,2024,2029-06-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2877,UNDANA,Pendidikan Luar Sekolah,S1,Unggul,2724/SK/LAMDIK/Ak/S/XII/2026,2026,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2878,UNDANA,Pendidikan Matematika,S1,Unggul,1688/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2879,UNDANA,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,2746/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2891,UNDANA,Pendidikan Profesi Guru,profesi,Baik Sekali,1449/SK/LAMDIK/Ak/P/VII/2026,2026,2031-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2880,UNDANA,Pendidikan Sejarah,S1,Unggul,1706/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2881,UNDANA,Pendidikan Teknik Bangunan,S1,Unggul,1710/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2882,UNDANA,Pendidikan Teknik Elektro,S1,Unggul,1663/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3175,UNDIKSHA,Bimbingan Dan Konseling,S1,Unggul,1463/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3181,UNDIKSHA,Ilmu Komputer,S1,Baik Sekali,007/SK/LAM-INFOKOM/Ak.Int/S/XII/2024,2024,2028-12-31,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3188,UNDIKSHA,Pendidikan Bahasa Bali,S1,Unggul,3048/SK/LAMDIK/Ak/S/XII/2026,2026,2029-12-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3189,UNDIKSHA,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,1422/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3190,UNDIKSHA,Pendidikan Bahasa Inggris,S1,Unggul,1142/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3191,UNDIKSHA,Pendidikan Bahasa Jepang,S1,Unggul,969/SK/LAMDIK/Ak/S/VII/2025,2025,2030-06-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3192,UNDIKSHA,Pendidikan Biologi,S1,Unggul,1708/SK/LAMDIK/Ak/S/IX/2025,2025,2030-07-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3193,UNDIKSHA,Pendidikan Ekonomi,S1,Unggul,304/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3194,UNDIKSHA,Pendidikan Fisika,S1,Unggul,1357/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3195,UNDIKSHA,Pendidikan Geografi,S1,Baik Sekali,592/SK/LAMDIK/Ak/S/VII/2023,2023,2028-08-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3196,UNDIKSHA,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,806/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3197,UNDIKSHA,Pendidikan Guru Sekolah Dasar,S1,Unggul,58/SK/LAMDIK/Ak/S/I/2024,2024,2029-04-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3198,UNDIKSHA,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,2376/SK/LAMDIK/Ak/S/XI/2026,2026,2031-11-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan IPA
+3199,UNDIKSHA,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,Unggul,726/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3200,UNDIKSHA,Pendidikan Kepelatihan Olahraga,S1,Unggul,1585/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3201,UNDIKSHA,Pendidikan Kesejahteraan Keluarga,S1,Unggul,1706/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3202,UNDIKSHA,Pendidikan Kimia,S1,Unggul,1324/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3203,UNDIKSHA,Pendidikan Matematika,S1,Unggul,298/SK/LAMDIK/Ak/S/III/2023,2023,2028-03-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3204,UNDIKSHA,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,517/SK/LAMDIK/Ak/S/V/2024,2024,2029-05-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3216,UNDIKSHA,Pendidikan Profesi Guru,profesi,Unggul,408/SK/LAMDIK/Ak/P/III/2026,2026,2031-03-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3205,UNDIKSHA,Pendidikan Sejarah,S1,Unggul,1108/SK/LAMDIK/Ak/S/XI/2023,2023,2028-10-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3206,UNDIKSHA,Pendidikan Seni Rupa,S1,Baik Sekali,859/SK/LAMDIK/Ak/S/VII/2025,2025,2030-05-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3207,UNDIKSHA,Pendidikan Sosiologi,S1,Unggul,589/SK/LAMDIK/Ak/S/VI/2024,2024,2029-08-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3208,UNDIKSHA,Pendidikan Teknik Elektro,S1,Unggul,1140/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3209,UNDIKSHA,Pendidikan Teknik Informatika,S1,Unggul,1396/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3210,UNDIKSHA,Pendidikan Teknik Mesin,S1,Unggul,399/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3211,UNDIKSHA,Pendidikan Vokasional Seni Kuliner,S1,Baik Sekali,1688/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3212,UNDIKSHA,Sistem Informasi,S1,Baik Sekali,008/SK/LAM-INFOKOM/Ak.Int/S/XII/2024,2024,2028-12-31,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3213,UNDIKSHA,Teknologi Pendidikan,S1,Unggul,291/SK/LAMDIK/Ak/S/III/2024,2024,2029-05-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3171,UNDIKSHA,Teknologi Rekayasa Perangkat Lunak,D4,Unggul,212/SK/LAM-INFOKOM/Ak/STr/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+927,UNDIP,Informatika,S1,Unggul,108/SK/LAM-INFOKOM/Ak/S/VIII/2023,2023,2028-08-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+952,UNDIP,Teknik Komputer,S1,Baik Sekali,116/SK/LAM-INFOKOM/Ak/S/VIII/2023,2023,2028-08-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1454,UNEJ,Informatika,S1,Baik Sekali,222/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1460,UNEJ,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,481/SK/LAMDIK/Ak/S/IV/2023,2023,2028-05-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1461,UNEJ,Pendidikan Bahasa Inggris,S1,Unggul,909/SK/LAMDIK/Ak/S/VII/2025,2025,2029-12-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1462,UNEJ,Pendidikan Biologi,S1,Unggul,825/SK/LAMDIK/Ak-I/S/VIII/2023,2023,2028-08-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1465,UNEJ,Pendidikan Ekonomi,S1,Unggul,253/SK/LAMDIK/Ak/S/II/2023,2023,2027-05-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1466,UNEJ,Pendidikan Fisika,S1,Unggul,1216/SK/LAMDIK/Ak/S/XII/2023,2023,2028-12-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1467,UNEJ,Pendidikan Geografi,S1,Unggul,1909/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1468,UNEJ,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,913/SK/LAMDIK/Ak/S/IX/2023,2023,2028-08-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1469,UNEJ,Pendidikan Guru Sekolah Dasar,S1,Unggul,253/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1459,UNEJ,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,609/SK/LAMDIK/Ak/S/VI/2024,2024,2029-08-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan  IPA
+1470,UNEJ,Pendidikan Luar Sekolah,S1,Unggul,328/SK/LAMDIK/Ak/S/III/2023,2023,2027-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1471,UNEJ,Pendidikan Matematika,S1,Unggul,2091/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1497,UNEJ,Pendidikan Profesi Guru,profesi,Unggul,2040/SK/LAMDIK/Ak/P/X/2025,2025,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1472,UNEJ,Pendidikan Sejarah,S1,Unggul,298/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1479,UNEJ,Sistem Informasi,S1,Unggul,264/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1492,UNEJ,Teknologi Informasi,S1,Unggul,035/SK/LAM-INFOKOM/Ak/S/III/2024,2024,2029-03-22,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2689,UNESA,Pendidikan Akuntansi,S1,Unggul,358/SK/LAMDIK/Ak/S/X/2022,2022,2027-08-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2707,UNESA,Pendidikan Ilmu Pengetahuan Sosial,S1,Unggul,1555/SK/LAMDIK/Ak/S/X/2024,2024,2029-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan IPS; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+2717,UNESA,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,463/SK/LAMDIK/Ak/S/X/2022,2022,2027-10-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2000,UNG,Bimbingan Dan Konseling,S1,Unggul,523/SK/LAMDIK/Ak/S/V/2024,2024,2029-03-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2015,UNG,Manajemen Pendidikan,S1,Unggul,1176/SK/LAMDIK/Ak/S/VI/2026,2026,2031-03-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2018,UNG,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,2072/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2019,UNG,Pendidikan Bahasa Inggris,S1,Unggul,1449/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2020,UNG,Pendidikan Biologi,S1,Unggul,717/SK/LAMDIK/Ak/S/V/2026,2026,2031-03-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2021,UNG,Pendidikan Ekonomi,S1,Unggul,1391/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2022,UNG,Pendidikan Fisika,S1,Unggul,1292/SK/LAMDIK/Ak/S/VII/2026,2026,2031-02-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2023,UNG,Pendidikan Geografi,S1,Unggul,2374/SK/LAMDIK/Ak/S/XI/2026,2026,2031-11-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2024,UNG,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,207/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2025,UNG,Pendidikan Guru Sekolah Dasar,S1,Unggul,1639/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2026,UNG,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,8/SK/LAMDIK/Ak/S/I/2023,2023,2028-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan IPA
+2027,UNG,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,Unggul,1426/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2028,UNG,Pendidikan Kepelatihan Olahraga,S1,Unggul,1217/SK/LAMDIK/Ak/S/VI/2026,2026,2031-06-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2029,UNG,Pendidikan Khusus,S1,Terakreditasi Pertama,262/SK/LAMDIK/Ak-PSB/S/II/2026,2026,2027-08-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2030,UNG,Pendidikan Kimia,S1,Unggul,2568/SK/LAMDIK/Ak/S/XII/2025,2025,2030-12-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2031,UNG,Pendidikan Masyarakat,S1,Unggul,1763/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2032,UNG,Pendidikan Matematika,S1,Unggul,321/SK/LAMDIK/Ak/S/II/2026,2026,2031-01-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2033,UNG,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,1211/SK/LAMDIK/Ak/S/VII/2025,2025,2030-05-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2057,UNG,Pendidikan Profesi Guru,profesi,Unggul,2268/SK/LAMDIK/Ak/P/X/2026,2026,2029-09-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2034,UNG,Pendidikan Sejarah,S1,Unggul,1658/SK/LAMDIK/Ak/S/IX/2025,2025,2030-07-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2035,UNG,"Pendidikan Seni Drama, Tari Dan Musik",S1,Baik Sekali,889/SK/LAMDIK/Ak/S/VII/2024,2024,2028-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2036,UNG,Pendidikan Seni Rupa,S1,Unggul,328/SK/LAMDIK/Ak/S/III/2024,2024,2028-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2037,UNG,Pendidikan Teknik Mesin,S1,Unggul,817/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-05-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2038,UNG,Pendidikan Teknologi Informasi,S1,Unggul,791/SK/LAMDIK/Ak/S/VII/2023,2023,2028-04-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2039,UNG,Pendidikan Vokasional Konstruksi Bangunan,S1,Baik Sekali,711/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-05-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1241,UNHAS,Teknik Informatika,S1,Unggul,001/SK/LAM-INFOKOM/Ak.Int/S/XII/2023,2023,2027-09-30,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+648,UNIB,Bimbingan Dan Konseling,S1,Unggul,88/SK/LAMDIK/Ak/S/I/2026,2026,2030-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+659,UNIB,Informatika,S1,Baik Sekali,134/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+669,UNIB,Pendidikan Bahasa Indonesia,S1,Unggul,1027/SK/LAMDIK/Ak/S/X/2023,2023,2028-06-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+670,UNIB,Pendidikan Bahasa Inggris,S1,Unggul,1424/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+671,UNIB,Pendidikan Biologi,S1,Unggul,1047/SK/LAMDIK/Ak/S/X/2023,2023,2028-07-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+672,UNIB,Pendidikan Fisika,S1,Unggul,1070/SK/LAMDIK/Ak/S/X/2023,2023,2028-06-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+673,UNIB,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Baik Sekali,579/SK/LAMDIK/Ak/S/IV/2026,2026,2030-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+674,UNIB,Pendidikan Guru Sekolah Dasar,S1,Unggul,27/SK/LAMDIK/Ak/S/I/2024,2024,2028-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+675,UNIB,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,1257/SK/LAMDIK/Ak/S/VII/2026,2026,2031-06-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan IPA
+676,UNIB,Pendidikan Jasmani,S1,Unggul,223/SK/LAMDIK/Ak/S/II/2026,2026,2030-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+677,UNIB,Pendidikan Kimia,S1,Unggul,1273/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+678,UNIB,Pendidikan Matematika,S1,Unggul,1254/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+679,UNIB,Pendidikan Nonformal,S1,Unggul,854/SK/LAMDIK/Ak/S/VIII/2024,2024,2029-07-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+684,UNIB,Sistem Informasi,S1,Baik Sekali,256/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1704,UNILA,Bimbingan Dan Konseling,S1,Unggul,1378/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-05-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1718,UNILA,Ilmu Komputer,S1,Unggul,001/SK/LAM-INFOKOM/Ak.Int/S/IV/2026,2026,2031-04-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1689,UNILA,Manajemen Informatika,D3,Baik Sekali,046/SK/LAM-INFOKOM/Ak/D3/XII/2022,2022,2027-12-12,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1729,UNILA,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,391/SK/LAMDIK/Ak-BDG/S/III/2024,2024,2028-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1730,UNILA,Pendidikan Bahasa Inggris,S1,Unggul,1448/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1731,UNILA,Pendidikan Bahasa Lampung,S1,Baik Sekali,1959/SK/LAMDIK/Ak/S/XII/2024,2024,2029-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1732,UNILA,Pendidikan Bahasa Perancis,S1,Baik Sekali,1128/SK/LAMDIK/Ak/S/XI/2023,2023,2028-10-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1733,UNILA,Pendidikan Biologi,S1,Unggul,1393/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1734,UNILA,Pendidikan Ekonomi,S1,Unggul,1914/SK/LAMDIK/Ak/S/XII/2024,2024,2029-09-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1735,UNILA,Pendidikan Fisika,S1,Unggul,1372/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1736,UNILA,Pendidikan Geografi,S1,Unggul,163/SK/LAMDIK/Ak/S/III/2024,2024,2028-12-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1737,UNILA,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Baik Sekali,393/SK/LAMDIK/Ak/S/X/2022,2022,2027-08-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1738,UNILA,Pendidikan Guru Sekolah Dasar,S1,Unggul,674/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-07-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1739,UNILA,Pendidikan Jasmani,S1,Unggul,1636/SK/LAMDIK/Ak/S/VIII/2026,2026,2031-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1740,UNILA,Pendidikan Kimia,S1,Baik Sekali,404/SK/LAMDIK/Ak/S/IV/2024,2024,2028-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1741,UNILA,Pendidikan Matematika,S1,Unggul,1084/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1742,UNILA,Pendidikan Musik,S1,Unggul,387/SK/LAMDIK/Ak/S/III/2026,2026,2031-03-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1743,UNILA,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,1114/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1744,UNILA,Pendidikan Sejarah,S1,Unggul,1734/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1745,UNILA,Pendidikan Tari,S1,Unggul,870/SK/LAMDIK/Ak/S/VII/2025,2025,2030-04-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1746,UNILA,Pendidikan Teknologi Informasi,S1,Unggul,1421/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1757,UNILA,Teknik Informatika,S1,Baik Sekali,063/SK/LAM-INFOKOM/Ak/S/III/2024,2024,2029-03-29,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2330,UNIMA,Bimbingan Konseling,S1,Baik Sekali,2012/SK/LAMDIK/Ak/S/XII/2024,2024,2028-01-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2344,UNIMA,Pendidikan Bahasa Inggris,S1,Unggul,400/SK/LAMDIK/Ak/S/III/2026,2026,2030-12-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2346,UNIMA,Pendidikan Bahasa Jerman,S1,Terakreditasi,2789/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2347,UNIMA,Pendidikan Bahasa Perancis,S1,Baik Sekali,1031/SK/LAMDIK/Ak/S/X/2023,2023,2027-08-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2348,UNIMA,Pendidikan Biologi,S1,Terakreditasi Unggul,2814/SK/LAMDIK/Ak-ISK/S/XII/2026,2026,2029-12-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2349,UNIMA,Pendidikan Ekonomi,S1,Unggul,434/SK/LAMDIK/Ak/S/IV/2023,2023,2028-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2350,UNIMA,Pendidikan Fisika,S1,Unggul,2416/SK/LAMDIK/Ak/S/XI/2026,2026,2029-10-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2352,UNIMA,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Baik Sekali,55/SK/LAMDIK/Ak/S/I/2024,2024,2027-11-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2353,UNIMA,Pendidikan Guru Sekolah Dasar,S1,Terakreditasi Unggul,2821/SK/LAMDIK/Ak-ISK/S/XII/2026,2026,2029-12-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2354,UNIMA,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,2287/SK/LAMDIK/Ak/S/XII/2025,2025,2030-08-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan IPA
+2355,UNIMA,Pendidikan Ilmu Pengetahuan Sosial,S1,Terakreditasi Unggul,2974/SK/LAMDIK/Ak-ISK/S/XII/2026,2026,2029-12-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan IPS
+2356,UNIMA,"Pendidikan Jasmani, Kesehatan & Rekreasi",S1,Baik Sekali,827/SK/LAMDIK/Ak/S/VII/2024,2024,2028-07-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2357,UNIMA,Pendidikan Kepelatihan Olahraga,S1,Baik Sekali,1120/SK/LAMDIK/Ak/S/XI/2023,2023,2028-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2359,UNIMA,Pendidikan Khusus,S1,Baik Sekali,7/SK/LAMDIK/Ak/S/I/2024,2024,2027-08-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2360,UNIMA,Pendidikan Kimia,S1,Baik Sekali,201/SK/LAMDIK/Ak/S/III/2024,2024,2028-03-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2362,UNIMA,Pendidikan Matematika,S1,Unggul,1136/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2363,UNIMA,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,1265/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2364,UNIMA,Pendidikan Sejarah,S1,Unggul,391/SK/LAMDIK/Ak/S/III/2023,2023,2027-07-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2366,UNIMA,Pendidikan Seni Rupa,S1,Terakreditasi,2954/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2367,UNIMA,Pendidikan Sosiologi,S1,Unggul,331/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2369,UNIMA,Pendidikan Teknik Bangunan,S1,Unggul,2834/SK/LAMDIK/Ak/S/XII/2026,2026,2029-10-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2370,UNIMA,Pendidikan Teknik Elektro,S1,Terakreditasi,2936/SK/LAMDIK/Ak-S/S/XII/2026,2026,2027-06-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2371,UNIMA,Pendidikan Teknik Mesin,S1,Terakreditasi,2495/SK/LAMDIK/Ak-S/S/XI/2026,2026,2027-04-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2368,UNIMA,Pendidikan Teknologi Informasi Dan Komunikasi,S1,Terakreditasi Unggul,2469/SK/LAMDIK/Ak-ISK/S/XI/2026,2026,2029-11-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan Tekn. Informasi & Komunikasi
+1786,UNIMAL,Pendidikan Bahasa Indonesia,S1,Unggul,1294/SK/LAMDIK/Ak/S/VII/2026,2026,2031-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1787,UNIMAL,Pendidikan Fisika,S1,Unggul,1864/SK/LAMDIK/Ak/S/IX/2026,2026,2031-04-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1788,UNIMAL,Pendidikan Kimia,S1,Unggul,578/SK/LAMDIK/Ak/S/IV/2026,2026,2030-11-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1789,UNIMAL,Pendidikan Matematika,S1,Unggul,1358/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-07-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1803,UNIMAL,Pendidikan Profesi Guru,profesi,Baik Sekali,1651/SK/LAMDIK/Ak/P/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1790,UNIMAL,Pendidikan Vokasional Teknik Mesin,S1,Unggul,301/SK/LAMDIK/Ak/S/II/2026,2026,2030-08-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1792,UNIMAL,Sistem Informasi,S1,Baik Sekali,035/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-12,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1796,UNIMAL,Teknik Informatika,S1,Unggul,103/SK/LAM-INFOKOM/Ak/S/VII/2026,2026,2031-07-31,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2382,UNIMED,Bimbingan Konseling,S1,Unggul,87/SK/LAMDIK/Ak/S/I/2026,2026,2030-10-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2396,UNIMED,Pendidikan Administrasi Perkantoran,S1,Baik Sekali,1493/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2397,UNIMED,Pendidikan Akuntansi,S1,Unggul,2879/SK/LAMDIK/Ak/S/XII/2026,2026,2031-11-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2398,UNIMED,Pendidikan Antropologi,S1,Unggul,1537/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2399,UNIMED,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,887/SK/LAMDIK/Ak/S/VIII/2024,2024,2029-09-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2400,UNIMED,Pendidikan Bahasa Inggris,S1,Unggul,1660/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2401,UNIMED,Pendidikan Bahasa Jerman,S1,Unggul,2036/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2402,UNIMED,Pendidikan Bahasa Perancis,S1,Unggul,1794/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2403,UNIMED,Pendidikan Biologi,S1,Unggul,974/SK/LAMDIK/Ak/S/VI/2026,2026,2031-04-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2404,UNIMED,Pendidikan Bisnis,S1,Baik Sekali,285/SK/LAMDIK/Ak/S/II/2026,2026,2030-09-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2405,UNIMED,Pendidikan Ekonomi,S1,Unggul,2414/SK/LAMDIK/Ak/S/XI/2026,2026,2029-07-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2406,UNIMED,Pendidikan Fisika,S1,Unggul,1395/SK/LAMDIK/Ak/S/VII/2026,2026,2031-05-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2407,UNIMED,Pendidikan Geografi,S1,Unggul,2310/SK/LAMDIK/Ak/S/XII/2025,2025,2030-11-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2408,UNIMED,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,2492/SK/LAMDIK/Ak/S/XII/2025,2025,2030-10-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2409,UNIMED,Pendidikan Guru Sekolah Dasar,S1,Unggul,2459/SK/LAMDIK/Ak/S/XII/2025,2025,2030-10-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2410,UNIMED,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,1421/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2411,UNIMED,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,Unggul,1146/SK/LAMDIK/Ak/S/VI/2026,2026,2031-06-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2412,UNIMED,Pendidikan Kepelatihan Olahraga,S1,Unggul,1951/SK/LAMDIK/Ak/S/IX/2026,2026,2031-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2414,UNIMED,Pendidikan Kimia,S1,Unggul,1425/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2417,UNIMED,Pendidikan Musik,S1,Unggul,1838/SK/LAMDIK/Ak/S/X/2025,2025,2030-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2418,UNIMED,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,1259/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2419,UNIMED,Pendidikan Sejarah,S1,Unggul,1297/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2421,UNIMED,Pendidikan Seni Rupa,S1,Unggul,2432/SK/LAMDIK/Ak/S/XII/2025,2025,2030-12-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2422,UNIMED,Pendidikan Tari,S1,Unggul,1879/SK/LAMDIK/Ak/S/X/2025,2025,2030-08-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2423,UNIMED,Pendidikan Tata Boga,S1,Unggul,408/SK/LAMDIK/Ak/S/III/2025,2025,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2424,UNIMED,Pendidikan Tata Busana,S1,Baik Sekali,1843/SK/LAMDIK/Ak/S/XII/2024,2024,2029-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2425,UNIMED,Pendidikan Tata Rias,S1,Baik Sekali,1514/SK/LAMDIK/Ak/S/VII/2026,2026,2031-06-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2426,UNIMED,Pendidikan Teknik Bangunan,S1,Unggul,968/SK/LAMDIK/Ak/S/VI/2026,2026,2031-04-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2427,UNIMED,Pendidikan Teknik Elektro,S1,Baik Sekali,2573/SK/LAMDIK/Ak/S/XII/2025,2025,2030-10-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2429,UNIMED,Pendidikan Teknik Otomotif,S1,Unggul,707/SK/LAMDIK/Ak/S/V/2026,2026,2031-03-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2430,UNIMED,Pendidikan Teknologi Informatika Dan Komputer,S1,Unggul,2381/SK/LAMDIK/Ak/S/XI/2026,2026,2029-09-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4297,UNIMOR,Pendidikan Bahasa Dan Sastra Indonesia,S1,Baik Sekali,401/SK/LAMDIK/Ak/S/III/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4296,UNIMOR,Pendidikan Bahasa Inggris,S1,Baik,169/SK/LAMDIK/Ak/S/I/2023,2023,2028-03-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4298,UNIMOR,Pendidikan Biologi,S1,Baik Sekali,87/SK/LAMDIK/Ak/S/I/2023,2023,2028-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4299,UNIMOR,Pendidikan Matematika,S1,Baik Sekali,59/SK/LAMDIK/Ak/S/I/2023,2023,2028-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4301,UNIMOR,Teknologi Informasi,S1,Terakreditasi,161/SK/LAM-INFOKOM/Ak/S/X/2026,2026,2031-10-21,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3054,UNIPA,Pendidikan Bahasa Indonesia,S1,Baik Sekali,464/SK/LAMDIK/Ak/S/IV/2024,2024,2029-03-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3055,UNIPA,Pendidikan Bahasa Inggris,S1,Baik Sekali,444/SK/LAMDIK/Ak/S/IV/2024,2024,2029-04-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3056,UNIPA,Pendidikan Biologi,S1,Baik Sekali,86/SK/LAMDIK/Ak/S/I/2023,2023,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3058,UNIPA,Pendidikan Fisika,S1,Baik Sekali,123/SK/LAMDIK/Ak/S/I/2023,2023,2028-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3059,UNIPA,Pendidikan Guru Sekolah Dasar,S1,Baik,2488/SK/LAMDIK/Ak/S/XII/2025,2025,2030-12-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3060,UNIPA,Pendidikan Kimia,S1,Terakreditasi Unggul,2065/SK/LAMDIK/Ak-ISK/S/IX/2026,2026,2029-09-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3061,UNIPA,Pendidikan Matematika,S1,Baik Sekali,85/SK/LAMDIK/Ak/S/I/2023,2023,2027-12-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3075,UNIPA,Pendidikan Profesi Guru,profesi,Baik Sekali,242/SK/LAMDIK/Ak/P/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3067,UNIPA,Teknik Informatika,S1,Baik Sekali,183/SK/LAM-INFOKOM/Ak/S/XII/2024,2024,2029-12-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3032,UNIPA,Teknik Komputer,D3,Unggul,202/SK/LAM-INFOKOM/Ak/D3/XII/2026,2026,2029-12-04,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2106,UNJ,Pendidikan Ilmu Pengetahuan Sosial,S1,Unggul,1735/SK/LAMDIK/Ak/S/XII/2024,2024,2029-11-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan IPS; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+1362,UNJA,Administrasi Pendidikan,S1,Unggul,196/SK/LAMDIK/Ak/S/III/2024,2024,2028-10-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1367,UNJA,Bimbingan Dan Konseling,S1,Unggul,1023/SK/LAMDIK/Ak/S/X/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1388,UNJA,Pendidikan Bahasa Arab,S1,Unggul,361/SK/LAMDIK/Ak/S/X/2022,2022,2027-08-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1389,UNJA,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,1841/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1390,UNJA,Pendidikan Bahasa Inggris,S1,Unggul,441/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1391,UNJA,Pendidikan Biologi,S1,Unggul,295/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1392,UNJA,Pendidikan Ekonomi,S1,Unggul,1340/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1393,UNJA,Pendidikan Fisika,S1,Baik Sekali,677/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-08-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1394,UNJA,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,350/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1395,UNJA,Pendidikan Guru Sekolah Dasar,S1,Unggul,625/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-07-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1397,UNJA,Pendidikan Kimia,S1,Unggul,880/SK/LAMDIK/Ak/S/IX/2023,2023,2028-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1398,UNJA,Pendidikan Matematika,S1,Unggul,647/SK/LAMDIK/Ak/S/VI/2023,2023,2028-05-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1399,UNJA,Pendidikan Olahraga Dan Kesehatan,S1,Unggul,855/SK/LAMDIK/Ak/S/V/2026,2026,2031-01-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1400,UNJA,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,2561/SK/LAMDIK/Ak/S/XII/2025,2025,2030-10-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1420,UNJA,Pendidikan Profesi Guru,profesi,Unggul,1435/SK/LAMDIK/Ak/P/VII/2026,2026,2031-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1401,UNJA,Pendidikan Sejarah,S1,Baik Sekali,814/SK/LAMDIK/Ak/S/XII/2022,2022,2027-10-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1407,UNJA,Sistem Informasi,S1,Unggul,034/SK/LAM-INFOKOM/Ak/S/IV/2023,2023,2028-04-03,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1579,UNKHAIR,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,2263/SK/LAMDIK/Ak/S/X/2026,2026,2031-09-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1580,UNKHAIR,Pendidikan Bahasa Inggris,S1,Baik Sekali,1139/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1581,UNKHAIR,Pendidikan Biologi,S1,Unggul,628/SK/LAMDIK/Ak/S/VI/2024,2024,2029-08-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1583,UNKHAIR,Pendidikan Fisika,S1,Unggul,956/SK/LAMDIK/Ak/S/VII/2025,2025,2030-05-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1584,UNKHAIR,Pendidikan Geografi,S1,Unggul,2273/SK/LAMDIK/Ak/S/X/2026,2026,2031-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1585,UNKHAIR,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Baik Sekali,552/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1586,UNKHAIR,Pendidikan Guru Sekolah Dasar,S1,Unggul,2230/SK/LAMDIK/Ak/S/X/2026,2026,2031-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1587,UNKHAIR,Pendidikan Ilmu Pengetahuan Alam,S1,Baik,677/SK/LAMDIK/Ak-PSB/S/VI/2025,2025,,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; valid_until kosong di direktori (""-"")"
+1588,UNKHAIR,Pendidikan Kimia,S1,Unggul,411/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1602,UNKHAIR,Pendidikan Profesi Guru,profesi,B,2931/SK/LAMDIK/Ak-P/P/XII/2026,2026,2027-06-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1597,UNKHAIR,Teknik Informatika,S1,Baik Sekali,067/SK/LAM-INFOKOM/Ak/S/VIII/2023,2023,2028-08-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2191,UNM,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,487/SK/LAMDIK/Ak-BDG/S/V/2023,2023,2027-08-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan IPA; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+2192,UNM,Pendidikan Ilmu Pengetahuan Sosial,S1,Unggul,364/SK/LAMDIK/Ak/S/III/2024,2024,2028-12-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan IPS; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+1891,UNMUL,Bimbingan Dan Konseling,S1,Baik Sekali,107/SK/LAMDIK/Ak/S/II/2024,2024,2028-11-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1908,UNMUL,Informatika,S1,Unggul,217/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1917,UNMUL,Pendidikan Bahasa Dan Sastra Indonesia,S1,Baik Sekali,899/SK/LAMDIK/Ak/S/XII/2022,2022,2027-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1918,UNMUL,Pendidikan Bahasa Inggris,S1,Unggul,868/SK/LAMDIK/Ak/S/IX/2023,2023,2028-05-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1919,UNMUL,Pendidikan Biologi,S1,Unggul,927/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1921,UNMUL,Pendidikan Ekonomi,S1,Baik Sekali,1162/SK/LAMDIK/Ak/S/XII/2023,2023,2028-09-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1922,UNMUL,Pendidikan Fisika,S1,Unggul,632/SK/LAMDIK/Ak/S/VI/2023,2023,2028-02-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1923,UNMUL,Pendidikan Geografi,S1,Unggul,386/SK/LAMDIK/Ak/S/X/2022,2022,2027-08-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1924,UNMUL,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,1353/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1925,UNMUL,Pendidikan Guru Sekolah Dasar,S1,Unggul,774/SK/LAMDIK/Ak/S/XI/2022,2022,2027-11-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1926,UNMUL,Pendidikan Jasmani,S1,Baik Sekali,911/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1927,UNMUL,Pendidikan Kimia,S1,Unggul,405/SK/LAMDIK/Ak/S/X/2022,2022,2027-05-08,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1928,UNMUL,Pendidikan Komputer,S1,Baik Sekali,1362/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1929,UNMUL,Pendidikan Masyarakat,S1,Unggul,759/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1930,UNMUL,Pendidikan Matematika,S1,Unggul,716/SK/LAMDIK/Ak/S/VI/2024,2024,2029-03-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1931,UNMUL,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,59/SK/LAMDIK/Ak/S/I/2024,2024,2028-10-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1952,UNMUL,Pendidikan Profesi Guru,profesi,Unggul,1939/SK/LAMDIK/Ak/P/IX/2026,2026,2029-09-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1932,UNMUL,Pendidikan Sejarah,S1,Baik Sekali,1860/SK/LAMDIK/Ak/S/XII/2024,2024,2029-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1939,UNMUL,Sistem Informasi,S1,Baik Sekali,218/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1969,UNMUS,Pendidikan Bahasa Dan Sastra Indonesia,S1,Baik Sekali,751/SK/LAMDIK/Ak/S/VII/2023,2023,2028-10-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1970,UNMUS,Pendidikan Bahasa Inggris,S1,Baik Sekali,692/SK/LAMDIK/Ak/S/VI/2023,2023,2028-07-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1972,UNMUS,Pendidikan Fisika,S1,Baik Sekali,628/SK/LAMDIK/Ak/S/VI/2023,2023,2028-08-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1973,UNMUS,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Baik Sekali,589/SK/LAMDIK/Ak/S/VI/2023,2023,2028-09-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1974,UNMUS,Pendidikan Guru Sekolah Dasar,S1,Baik Sekali,602/SK/LAMDIK/Ak/S/VI/2023,2023,2028-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1975,UNMUS,"Pendidikan Jasmani, Kesehatan & Rekreasi",S1,Baik Sekali,781/SK/LAMDIK/Ak/S/VII/2023,2023,2028-08-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1976,UNMUS,Pendidikan Kimia,S1,Baik Sekali,634/SK/LAMDIK/Ak/S/VI/2023,2023,2028-07-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1978,UNMUS,Pendidikan Matematika,S1,Baik Sekali,784/SK/LAMDIK/Ak/S/VII/2023,2023,2028-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1982,UNMUS,Sistem Informasi,S1,Baik Sekali,160/SK/LAM-INFOKOM/Ak/S/XII/2023,2023,2028-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1984,UNMUS,Teknik Informatika,S1,Baik Sekali,055/SK/LAM-INFOKOM/Ak/S/IV/2023,2023,2028-04-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2590,UNNES,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,1013/SK/LAMDIK/Ak/S/X/2023,2023,2028-10-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan Ipa; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+2532,UNP,Pendidikan Teknik Otomotif,S1,Unggul,728/SK/LAMDIK/Ak-I/S/VI/2023,2023,2027-09-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidkan Teknik Otomotif; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+2962,UNPAD,Teknik Informatika,S1,Unggul,272/SK/LAM-INFOKOM/Ak/S/XI/2025,2025,2030-11-26,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3076,UNPATTI,Administrasi Pendidikan,S1,Baik,1762/SK/LAMDIK/Ak/S/X/2024,2024,2029-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3083,UNPATTI,Bimbingan Dan Konseling,S1,Baik Sekali,28/SK/LAMDIK/Ak/S/I/2024,2024,2028-04-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3096,UNPATTI,Ilmu Komputer,S1,Baik Sekali,091/SK/LAM-INFOKOM/Ak.P/S/XII/2024,2024,2029-12-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3113,UNPATTI,Pendidikan Akuntansi,S1,Baik,1993/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3114,UNPATTI,Pendidikan Bahasa Dan Sastra Indonesia,S1,Baik Sekali,674/SK/LAMDIK/Ak/S/XI/2022,2022,2027-08-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3115,UNPATTI,Pendidikan Bahasa Inggris,S1,Baik Sekali,816/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-06-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3117,UNPATTI,Pendidikan Bahasa Inggris (Kampus Kab. Maluku Barat Daya),S1,Terakreditasi,2809/SK/LAMDIK/Ak-S/S/XII/2026,2026,2027-06-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3118,UNPATTI,Pendidikan Bahasa Jerman,S1,Unggul,1726/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3119,UNPATTI,Pendidikan Biologi,S1,Unggul,1646/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3121,UNPATTI,Pendidikan Ekonomi,S1,Baik Sekali,1738/SK/LAMDIK/Ak/S/X/2024,2024,2029-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3122,UNPATTI,Pendidikan Fisika,S1,Baik Sekali,46/SK/LAMDIK/Ak/S/I/2024,2024,2028-07-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3125,UNPATTI,Pendidikan Guru Sekolah Dasar,S1,Baik Sekali,1131/SK/LAMDIK/Ak/S/XI/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3129,UNPATTI,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,Baik Sekali,1217/SK/LAMDIK/Ak/S/VII/2025,2025,2030-03-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3130,UNPATTI,Pendidikan Kimia,S1,Baik Sekali,1208/SK/LAMDIK/Ak/S/XII/2023,2023,2028-06-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3131,UNPATTI,Pendidikan Luar Sekolah,S1,Baik Sekali,53/SK/LAMDIK/Ak/S/I/2024,2024,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3132,UNPATTI,Pendidikan Matematika,S1,Baik Sekali,1212/SK/LAMDIK/Ak/S/XII/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3134,UNPATTI,Pendidikan Matematika (Kampus Kab. Maluku Barat Daya),S1,Unggul,2835/SK/LAMDIK/Ak/S/XII/2026,2026,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3135,UNPATTI,Pendidikan Pancasila Dan Kewarganegaraan,S1,Baik Sekali,1756/SK/LAMDIK/Ak/S/XII/2024,2024,2029-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3160,UNPATTI,Pendidikan Profesi Guru,profesi,Baik Sekali,596/SK/LAMDIK/Ak/P/VI/2023,2023,2027-09-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3136,UNPATTI,Pendidikan Sejarah,S1,Unggul,818/SK/LAMDIK/Ak/S/V/2026,2026,2030-12-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1860,UNRAM,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,1954/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1861,UNRAM,Pendidikan Bahasa Inggris,S1,Unggul,1989/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1862,UNRAM,Pendidikan Biologi,S1,Unggul,1523/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1863,UNRAM,Pendidikan Fisika,S1,Unggul,1513/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1864,UNRAM,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,1716/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1865,UNRAM,Pendidikan Guru Sekolah Dasar,S1,Unggul,1917/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1866,UNRAM,Pendidikan Kimia,S1,Unggul,1502/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1867,UNRAM,Pendidikan Matematika,S1,Unggul,1504/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1868,UNRAM,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,1697/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1869,UNRAM,Pendidikan Sosiologi,S1,Unggul,333/SK/LAMDIK/Ak/S/III/2024,2024,2029-03-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1875,UNRAM,Teknik Informatika,S1,Unggul,058/SK/LAM-INFOKOM/Ak/S/III/2024,2024,2029-03-26,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3345,UNRI,Bimbingan Konseling,S1,Unggul,1107/SK/LAMDIK/Ak/S/XI/2023,2023,2028-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3332,UNRI,Manajemen Informatika,D3,Unggul,086/SK/LAM-INFOKOM/Ak/D3/VII/2026,2026,2029-07-27,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3367,UNRI,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,851/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3368,UNRI,Pendidikan Bahasa Inggris,S1,Unggul,56/SK/LAMDIK/Ak/S/I/2024,2024,2028-10-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3369,UNRI,Pendidikan Bahasa Jepang,S1,Baik Sekali,390/SK/LAMDIK/Ak/S/III/2024,2024,2028-12-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3370,UNRI,Pendidikan Biologi,S1,Unggul,235/SK/LAMDIK/Ak/S/II/2023,2023,2028-04-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3371,UNRI,Pendidikan Ekonomi,S1,Unggul,610/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-06-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3372,UNRI,Pendidikan Fisika,S1,Unggul,1233/SK/LAMDIK/Ak-BDG/S/XII/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3373,UNRI,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,756/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3374,UNRI,Pendidikan Guru Sekolah Dasar,S1,Unggul,353/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3375,UNRI,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,Baik Sekali,174/SK/LAMDIK/Ak/S/I/2023,2023,2028-04-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3376,UNRI,Pendidikan Kepelatihan Olahraga,S1,Baik Sekali,46/SK/LAMDIK/Ak/S/I/2023,2023,2028-03-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3377,UNRI,Pendidikan Kimia,S1,Unggul,966/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3379,UNRI,Pendidikan Matematika,S1,Unggul,960/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3380,UNRI,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,923/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3396,UNRI,Pendidikan Profesi Guru,profesi,Unggul,1252/SK/LAMDIK/Ak/P/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3381,UNRI,Pendidikan Sejarah,S1,Baik Sekali,95/SK/LAMDIK/Ak/S/I/2023,2023,2028-03-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3384,UNRI,Sistem Informasi,S1,Baik Sekali,132/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-13,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3388,UNRI,Teknik Informatika,S1,Baik Sekali,102/SK/LAM-INFOKOM/Ak/S/VIII/2024,2024,2029-08-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3552,UNS,Informatika,S1,Unggul,033/SK/LAM-INFOKOM/Ak/S/IV/2023,2023,2028-04-03,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3509,UNS,Teknik Informatika,D3,Unggul,144/SK/LAM-INFOKOM/Ak/D3/VIII/2024,2024,2029-08-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3510,UNS,Teknik Informatika K. Kab. Madiun,D3,Baik,042/SK/LAM-INFOKOM/Ak.Min/D3/IV/2025,2025,2027-04-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3466,UNSAM,Informatika,S1,Terakreditasi,118/SK/LAM-INFOKOM/Ak/S/X/2026,2026,2031-10-12,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3471,UNSAM,Pendidikan Bahasa Indonesia,S1,Baik Sekali,1380/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3472,UNSAM,Pendidikan Bahasa Inggris,S1,Unggul,150/SK/LAMDIK/Ak/S/II/2024,2024,2029-02-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3473,UNSAM,Pendidikan Biologi,S1,Unggul,807/SK/LAMDIK/Ak/S/XII/2022,2022,2027-06-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3474,UNSAM,Pendidikan Fisika,S1,Baik Sekali,881/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3475,UNSAM,Pendidikan Geografi,S1,Unggul,504/SK/LAMDIK/Ak/S/X/2022,2022,2027-10-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3476,UNSAM,Pendidikan Guru Sekolah Dasar,S1,Unggul,805/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3477,UNSAM,Pendidikan Ilmu Pengetahuan Alam,S1,Terakreditasi,2725/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3478,UNSAM,Pendidikan Jasmani,S1,Unggul,1218/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3479,UNSAM,Pendidikan Kimia,S1,Baik Sekali,1653/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3480,UNSAM,Pendidikan Matematika,S1,Baik Sekali,1033/SK/LAMDIK/Ak/S/X/2023,2023,2028-10-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3481,UNSAM,Pendidikan Pancasila Dan Kewarganegaraan,S1,Terakreditasi,2745/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3488,UNSAM,Pendidikan Profesi Guru,profesi,Baik Sekali,196/SK/LAMDIK/Ak/P/II/2026,2026,2031-02-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3482,UNSAM,Pendidikan Sejarah,S1,Baik Sekali,653/SK/LAMDIK/Ak/S/XI/2022,2022,2027-05-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3483,UNSAM,Pendidikan Vokasional Seni Kuliner,S1,Terakreditasi,2782/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3688,UNSIKA,Informatika,S1,Baik Sekali,008/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-05,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3691,UNSIKA,Manajemen Pendidikan Islam,S1,Unggul,2589/SK/LAMDIK/Ak/S/XII/2025,2025,2030-11-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3692,UNSIKA,Pendidikan Agama Islam,S1,Unggul,2913/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3693,UNSIKA,Pendidikan Bahasa Dan Sastra Indonesia,S1,Baik Sekali,2026/SK/LAMDIK/Ak/S/X/2025,2025,2030-09-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3695,UNSIKA,Pendidikan Islam Anak Usia Dini,S1,Unggul,2481/SK/LAMDIK/Ak/S/XII/2025,2025,2030-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3697,UNSIKA,Pendidikan Masyarakat,S1,Unggul,1462/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3707,UNSIKA,Pendidikan Profesi Guru,profesi,Baik Sekali,2479/SK/LAMDIK/Ak/P/XII/2025,2025,2030-12-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3699,UNSIKA,Sistem Informasi,S1,Baik Sekali,198/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3653,UNSIL,Informatika,S1,Baik Sekali,044/SK/LAM-INFOKOM/Ak/S/III/2025,2025,2030-03-21,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3657,UNSIL,Pendidikan Bahasa Indonesia,S1,Unggul,1831/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3658,UNSIL,Pendidikan Bahasa Inggris,S1,Unggul,1315/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3659,UNSIL,Pendidikan Biologi,S1,Unggul,232/SK/LAMDIK/Ak/S/III/2024,2024,2029-04-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3660,UNSIL,Pendidikan Ekonomi,S1,Unggul,1812/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3661,UNSIL,Pendidikan Fisika,S1,Unggul,1558/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3662,UNSIL,Pendidikan Geografi,S1,Unggul,834/SK/LAMDIK/Ak/S/IX/2023,2023,2028-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3663,UNSIL,Pendidikan Jasmani,S1,Unggul,1715/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3664,UNSIL,Pendidikan Masyarakat,S1,Unggul,631/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3665,UNSIL,Pendidikan Matematika,S1,Unggul,1552/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3671,UNSIL,Pendidikan Profesi Guru,profesi,Baik Sekali,746/SK/LAMDIK/Ak/P/VI/2025,2025,2030-04-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3666,UNSIL,Pendidikan Sejarah,S1,Unggul,1871/SK/LAMDIK/Ak/S/XII/2024,2024,2029-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3667,UNSIL,Sistem Informasi,S1,Baik Sekali,041/SK/LAM-INFOKOM/Ak.P/S/XII/2024,2024,2029-12-02,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1526,UNSOED,Informatika,S1,Unggul,197/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+1537,UNSOED,Pendidikan Bahasa Indonesia,S1,Unggul,1514/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1536,UNSOED,Pendidikan Bahasa Inggris,S1,Unggul,372/SK/LAMDIK/Ak/S/III/2023,2023,2028-02-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1538,UNSOED,Pendidikan Bahasa Jepang,S1,Baik,1282/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1539,UNSOED,Pendidikan Ekonomi,S1,Unggul,1175/SK/LAMDIK/Ak/S/VI/2026,2026,2031-06-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+1540,UNSOED,Pendidikan Jasmani,S1,Unggul,1877/SK/LAMDIK/Ak/S/X/2025,2025,2030-09-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3440,UNSRAT,Sistem Informasi,S1,Unggul,091/SK/LAM-INFOKOM/Ak/S/VII/2026,2026,2029-07-29,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3444,UNSRAT,Teknik Informatika,S1,Unggul,139/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3719,UNSRI,Bimbingan Dan Konseling,S1,Unggul,2490/SK/LAMDIK/Ak/S/XII/2025,2025,2030-10-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3710,UNSRI,Komputerisasi Akuntansi,D3,Unggul,083/SK/LAM-INFOKOM/Ak/D3/IV/2025,2025,2030-04-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3711,UNSRI,Manajemen Informatika,D3,Baik Sekali,004/SK/LAM-INFOKOM/Ak/D3/III/2025,2025,2030-03-13,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3738,UNSRI,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,2528/SK/LAMDIK/Ak/S/XII/2025,2025,2030-11-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3739,UNSRI,Pendidikan Bahasa Inggris,S1,Unggul,371/SK/LAMDIK/Ak/S/III/2026,2026,2031-03-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3740,UNSRI,Pendidikan Biologi,S1,Unggul,779/SK/LAMDIK/Ak/S/VII/2023,2023,2028-07-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3742,UNSRI,Pendidikan Ekonomi,S1,Unggul,1686/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3743,UNSRI,Pendidikan Fisika,S1,Unggul,782/SK/LAMDIK/Ak/S/VII/2023,2023,2028-07-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3744,UNSRI,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,2739/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3745,UNSRI,Pendidikan Guru Sekolah Dasar,S1,Unggul,957/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3747,UNSRI,Pendidikan Kimia,S1,Unggul,640/SK/LAMDIK/Ak/S/VI/2023,2023,2028-06-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3749,UNSRI,Pendidikan Matematika,S1,Unggul,2839/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3750,UNSRI,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,1103/SK/LAMDIK/Ak/S/XI/2023,2023,2028-11-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3771,UNSRI,Pendidikan Profesi Guru,profesi,Unggul,1306/SK/LAMDIK/Ak/P/VII/2026,2026,2031-07-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3751,UNSRI,Pendidikan Sejarah,S1,Unggul,906/SK/LAMDIK/Ak/S/IX/2023,2023,2028-10-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3752,UNSRI,Pendidikan Teknik Mesin,S1,Unggul,580/SK/LAMDIK/Ak/S/V/2025,2025,2030-04-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3757,UNSRI,Sistem Informasi,S1,Unggul,175/SK/LAM-INFOKOM/Ak/S/XII/2023,2023,2028-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3758,UNSRI,Sistem Komputer,S1,Unggul,167/SK/LAM-INFOKOM/Ak/S/XII/2023,2023,2028-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3762,UNSRI,Teknik Informatika,S1,Baik Sekali,171/SK/LAM-INFOKOM/Ak/S/XII/2023,2023,2028-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3712,UNSRI,Teknik Komputer,D3,Unggul,073/SK/LAM-INFOKOM/Ak/D3/IV/2025,2025,2030-04-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3797,UNSULBAR,Informatika,S1,Baik Sekali,010/SK/LAM-INFOKOM/Ak.PNB/S/V/2026,2026,2030-04-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3803,UNSULBAR,Pendidikan Bahasa Inggris,S1,Baik Sekali,464/SK/LAMDIK/Ak/S/X/2022,2022,2027-09-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3804,UNSULBAR,Pendidikan Biologi,S1,Baik Sekali,1043/SK/LAMDIK/Ak/S/X/2023,2023,2028-10-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3806,UNSULBAR,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Terakreditasi Pertama,264/SK/LAMDIK/Ak-PSB/S/II/2026,2026,2028-08-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3807,UNSULBAR,Pendidikan Guru Sekolah Dasar,S1,Baik,973/SK/LAMDIK/Ak/S/VII/2025,2025,2029-11-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3808,UNSULBAR,Pendidikan Ilmu Pengetahuan Alam,S1,Baik,212/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3809,UNSULBAR,Pendidikan Matematika,S1,Baik Sekali,416/SK/LAMDIK/Ak/S/X/2022,2022,2027-08-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3810,UNSULBAR,Pendidikan Teknologi Informasi,S1,Baik,1668/SK/LAMDIK/Ak/S/VIII/2026,2026,2031-08-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3814,UNSULBAR,Sistem Informasi,S1,Baik,009/SK/LAM-INFOKOM/Ak.Min/S/I/2025,2025,2027-01-30,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3817,UNSULBAR,Teknik Informatika,S1,Baik Sekali,084/SK/LAM-INFOKOM/Ak/S/IV/2025,2025,2030-04-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4061,UNTAD,Bimbingan Dan Konseling,S1,Unggul,466/SK/LAMDIK/Ak/S/IV/2024,2024,2029-04-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4080,UNTAD,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,810/SK/LAMDIK/Ak/S/XII/2022,2022,2027-10-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4081,UNTAD,Pendidikan Bahasa Inggris,S1,Unggul,1186/SK/LAMDIK/Ak/S/XII/2023,2023,2028-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4082,UNTAD,Pendidikan Biologi,S1,Unggul,612/SK/LAMDIK/Ak/S/VI/2024,2024,2029-06-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4083,UNTAD,Pendidikan Fisika,S1,Unggul,1671/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4084,UNTAD,Pendidikan Geografi,S1,Unggul,1171/SK/LAMDIK/Ak/S/XII/2023,2023,2028-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4085,UNTAD,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,762/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4086,UNTAD,Pendidikan Guru Sekolah Dasar,S1,Unggul,1562/SK/LAMDIK/Ak/S/X/2024,2024,2029-10-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4087,UNTAD,Pendidikan Ilmu Pengetahuan Alam,S1,Baik,2020/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4088,UNTAD,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,Unggul,627/SK/LAMDIK/Ak/S/VI/2024,2024,2029-06-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4089,UNTAD,Pendidikan Kepelatihan Olahraga,S1,Terakreditasi,2737/SK/LAMDIK/Ak/S/XII/2026,2026,2031-12-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4090,UNTAD,Pendidikan Kimia,S1,Unggul,1874/SK/LAMDIK/Ak/S/X/2025,2025,2030-09-08,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4091,UNTAD,Pendidikan Matematika,S1,Unggul,571/SK/LAMDIK/Ak/S/XI/2022,2022,2027-06-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4092,UNTAD,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,429/SK/LAMDIK/Ak/S/IV/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4113,UNTAD,Pendidikan Profesi Guru,profesi,Unggul,2599/SK/LAMDIK/Ak/P/XII/2025,2025,2030-12-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4093,UNTAD,Pendidikan Sejarah,S1,Unggul,636/SK/LAMDIK/Ak/S/VI/2023,2023,2028-06-26,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4097,UNTAD,Sains Data,S1,Baik,087/SK/LAM-INFOKOM/Ak.Min/S/VII/2025,2025,2027-07-10,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4098,UNTAD,Sistem Informasi,S1,Unggul,253/SK/LAM-INFOKOM/Ak/S/XII/2026,2026,2029-12-11,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4106,UNTAD,Teknik Informatika,S1,Baik Sekali,133/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-23,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4127,UNTAN,Bimbingan Dan Konseling,S1,Baik Sekali,238/SK/LAMDIK/Ak/S/II/2023,2023,2027-10-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4149,UNTAN,Pendidikan Bahasa Indonesia,S1,Unggul,2077/SK/LAMDIK/Ak/S/IX/2026,2026,2031-06-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4150,UNTAN,Pendidikan Bahasa Inggris,S1,Unggul,128/SK/LAMDIK/Ak/S/I/2026,2026,2030-09-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4151,UNTAN,Pendidikan Bahasa Mandarin,S1,Baik Sekali,354/SK/LAMDIK/Ak/S/III/2023,2023,2028-07-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4152,UNTAN,Pendidikan Biologi,S1,Unggul,1640/SK/LAMDIK/Ak/S/VIII/2026,2026,2031-04-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4154,UNTAN,Pendidikan Ekonomi,S1,Unggul,694/SK/LAMDIK/Ak/S/V/2026,2026,2030-12-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4155,UNTAN,Pendidikan Fisika,S1,Terakreditasi Unggul,2823/SK/LAMDIK/Ak-ISK/S/XII/2026,2026,2029-03-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4156,UNTAN,Pendidikan Geografi,S1,Baik Sekali,231/SK/LAMDIK/Ak/S/II/2023,2023,2028-03-13,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4157,UNTAN,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,320/SK/LAMDIK/Ak/S/III/2023,2023,2027-08-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4158,UNTAN,Pendidikan Guru Sekolah Dasar,S1,Unggul,1911/SK/LAMDIK/Ak/S/IX/2026,2026,2031-06-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4159,UNTAN,Pendidikan Ilmu Pengetahuan Sosial,S1,Baik Sekali,366/SK/LAMDIK/Ak/S/III/2023,2023,2028-05-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan IPS
+4160,UNTAN,Pendidikan Jasmani,S1,Terakreditasi Unggul,2820/SK/LAMDIK/Ak-ISK/S/XII/2026,2026,2029-12-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4161,UNTAN,Pendidikan Kepelatihan Olahraga,S1,Baik Sekali,90/SK/LAMDIK/Ak/S/I/2023,2023,2028-05-08,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4162,UNTAN,Pendidikan Kimia,S1,Unggul,1557/SK/LAMDIK/Ak/S/X/2024,2024,2029-09-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4163,UNTAN,Pendidikan Matematika,S1,Unggul,1784/SK/LAMDIK/Ak/S/IX/2026,2026,2031-04-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4164,UNTAN,Pendidikan Pancasila Dan Kewarganegaraan,S1,Baik Sekali,564/SK/LAMDIK/Ak/S/VI/2023,2023,2028-07-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4184,UNTAN,Pendidikan Profesi Guru,profesi,Terakreditasi,2624/SK/LAMDIK/Ak-S/P/XII/2026,2026,2027-05-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4165,UNTAN,Pendidikan Sejarah,S1,Baik Sekali,432/SK/LAMDIK/Ak/S/IV/2023,2023,2028-05-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4166,UNTAN,Pendidikan Seni Pertunjukan,S1,Baik Sekali,448/SK/LAMDIK/Ak/S/IV/2023,2023,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4170,UNTAN,Sistem Informasi,S1,Baik Sekali,077/SK/LAM-INFOKOM/Ak/S/VIII/2023,2023,2028-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4171,UNTAN,Sistem Komputer,S1,Baik Sekali,052/SK/LAM-INFOKOM/Ak/S/IV/2023,2023,2028-04-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4272,UNTIDAR,Pendidikan Bahasa Inggris,S1,Unggul,799/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4273,UNTIDAR,Pendidikan Biologi,S1,Baik Sekali,391/SK/LAMDIK/Ak/S/III/2026,2026,2031-03-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4274,UNTIDAR,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,1773/SK/LAMDIK/Ak-BDG/S/X/2024,2024,2029-07-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan IPA
+4275,UNTIDAR,Pendidikan Matematika,S1,Baik Sekali,565/SK/LAMDIK/Ak/S/IV/2026,2026,2031-02-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4284,UNTIDAR,Pendidikan Profesi Guru,profesi,Baik Sekali,1221/SK/LAMDIK/Ak/P/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3831,UNTIRTA,Bimbingan Dan Konseling,S1,Unggul,1169/SK/LAMDIK/Ak/S/XII/2023,2023,2028-09-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3841,UNTIRTA,Informatika,S1,Baik,051/SK/LAM-INFOKOM/Ak.B/S/VIII/2024,2024,2029-08-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3845,UNTIRTA,Pendidikan Bahasa Indonesia,S1,Unggul,367/SK/LAMDIK/Ak/S/X/2022,2022,2027-06-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3846,UNTIRTA,Pendidikan Bahasa Inggris,S1,Unggul,1125/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3847,UNTIRTA,Pendidikan Biologi,S1,Unggul,1088/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3848,UNTIRTA,Pendidikan Fisika,S1,Unggul,1151/SK/LAMDIK/Ak/S/XI/2023,2023,2028-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3849,UNTIRTA,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,699/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3850,UNTIRTA,Pendidikan Guru Sekolah Dasar,S1,Unggul,1413/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-06-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3851,UNTIRTA,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,1165/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3852,UNTIRTA,Pendidikan Khusus,S1,Unggul,831/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3853,UNTIRTA,Pendidikan Kimia,S1,Unggul,884/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3854,UNTIRTA,Pendidikan Matematika,S1,Unggul,744/SK/LAMDIK/Ak/S/XI/2022,2022,2028-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3855,UNTIRTA,Pendidikan Non Formal,S1,Unggul,352/SK/LAMDIK/Ak/S/X/2022,2022,2027-07-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3856,UNTIRTA,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,1126/SK/LAMDIK/Ak/S/XI/2023,2023,2028-09-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3857,UNTIRTA,Pendidikan Sejarah,S1,Unggul,6/SK/LAMDIK/Ak/S/I/2024,2024,2028-10-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3858,UNTIRTA,Pendidikan Seni Pertunjukan,S1,Unggul,1187/SK/LAMDIK/Ak/S/XII/2023,2023,2028-09-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3859,UNTIRTA,Pendidikan Sosiologi,S1,Unggul,3/SK/LAMDIK/Ak/S/I/2024,2024,2028-10-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3860,UNTIRTA,Pendidikan Vokasional Teknik Elektro,S1,Unggul,928/SK/LAMDIK/Ak/S/IX/2023,2023,2028-08-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3861,UNTIRTA,Pendidikan Vokasional Teknik Mesin,S1,Baik Sekali,942/SK/LAMDIK/Ak/S/IX/2023,2023,2028-07-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4385,UNUD,Teknologi Informasi,S1,Unggul,128/SK/LAM-INFOKOM/Ak/S/VIII/2023,2023,2028-08-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2774,UNY,Bimbingan Dan Konseling,S1,Unggul,848/SK/LAMDIK/Ak/S/XII/2022,2022,2027-09-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2791,UNY,Pendidikan Akuntansi,S1,Unggul,579/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2792,UNY,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,431/SK/LAMDIK/Ak/S/X/2022,2022,2027-08-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2798,UNY,Pendidikan Ekonomi,S1,Unggul,380/SK/LAMDIK/Ak/S/X/2022,2022,2027-06-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2804,UNY,Pendidikan Ilmu Pengetahuan Sosial,S1,Unggul,694/SK/LAMDIK/Ak/S/XI/2022,2022,2027-09-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2809,UNY,Pendidikan Kriya,S1,Unggul,366/SK/LAMDIK/Ak/S/X/2022,2022,2027-08-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2817,UNY,Pendidikan Seni Tari,S1,Unggul,369/SK/LAMDIK/Ak/S/X/2022,2022,2027-08-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2818,UNY,Pendidikan Sosiologi,S1,Unggul,656/SK/LAMDIK/Ak/S/XI/2022,2022,2027-07-25,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3221,UPI,Administrasi Pendidikan,S1,Unggul,599/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3226,UPI,Bimbingan Dan Konseling,S1,Unggul,558/SK/LAMDIK/Ak/S/XI/2022,2022,2027-10-24,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3237,UPI,Ilmu Komputer,S1,Unggul,002/SK/LAM-INFOKOM/Ak.Int/S/XII/2023,2023,2027-09-30,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3257,UPI,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,487/SK/LAMDIK/Ak/S/X/2022,2022,2027-06-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3302,UPI,Pendidikan Guru Pendidikan Anak Usia Dini (Kampus Cibiru),S1,Unggul,621/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-07-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: PGPAUD Kampus Cibiru; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+3303,UPI,Pendidikan Guru Pendidikan Anak Usia Dini (Kampus Purwakarta),S1,Unggul,1089/SK/LAMDIK/Ak/S/VII/2025,2025,2030-07-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: PGPAUD Kampus Purwakarta; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+3304,UPI,Pendidikan Guru Pendidikan Anak Usia Dini (Kampus Serang),S1,Baik Sekali,317/SK/LAMDIK/Ak/S/III/2023,2023,2027-11-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: PGPAUD Kampus Serang; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+3305,UPI,Pendidikan Guru Pendidikan Anak Usia Dini (Kampus Tasikmalaya),S1,Unggul,237/SK/LAMDIK/Ak/S/II/2023,2023,2028-02-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: PGPAUD Kampus Tasikmalaya; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+3306,UPI,Pendidikan Guru Sekolah Dasar (Kampus Cibiru),S1,Unggul,723/SK/LAMDIK/Ak/S/VIII/2023,2023,2028-10-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: PGSD Kampus Cibiru; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+3307,UPI,Pendidikan Guru Sekolah Dasar (Kampus Purwakarta),S1,Unggul,436/SK/LAMDIK/Ak/S/X/2022,2022,2027-12-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: PGSD Kampus Purwakarta
+3308,UPI,Pendidikan Guru Sekolah Dasar (Kampus Serang),S1,Unggul,672/SK/LAMDIK/Ak/S/XI/2022,2022,2028-03-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: PGSD Kampus Serang
+3309,UPI,Pendidikan Guru Sekolah Dasar (Kampus Sumedang),S1,Unggul,489/SK/LAMDIK/Ak/S/X/2022,2022,2027-11-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: PGSD Kampus Sumedang
+3310,UPI,Pendidikan Guru Sekolah Dasar (Kampus Tasikmalaya),S1,Unggul,886/SK/LAMDIK/Ak/S/XII/2022,2022,2027-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: PGSD Kampus Tasikmalaya
+3311,UPI,Pendidikan Guru Sekolah Dasar Pendidikan Jasmani,S1,Unggul,907/SK/LAMDIK/Ak/S/XII/2022,2022,2027-11-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: PGSD Pendidikan Jasmani
+3312,UPI,Pendidikan Guru Sekolah Dasar Pendidikan Jasmani (Kampus Sumedang),S1,Unggul,598/SK/LAMDIK/Ak/S/XI/2022,2022,2027-11-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: PGSD Penjas Kampus Sumedang
+3272,UPI,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,820/SK/LAMDIK/Ak-I/S/VIII/2023,2023,2028-08-22,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan IPA; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+3273,UPI,Pendidikan Ilmu Pengetahuan Sosial,S1,Unggul,1105/SK/LAMDIK/Ak/S/XI/2023,2023,2029-02-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,"LAMDIK; alias nama DB: Pendidikan IPS; sebelumnya di file tak-terpadan lama, kini terpadan via alias"
+3276,UPI,Pendidikan Kepelatihan Olahraga,S1,Unggul,618/SK/LAMDIK/Ak/S/XI/2022,2022,2027-08-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3277,UPI,Pendidikan Kesejahteraan Keluarga,S1,Unggul,816/SK/LAMDIK/Ak/S/XII/2022,2022,2028-01-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3288,UPI,Pendidikan Seni Rupa,S1,Unggul,486/SK/LAMDIK/Ak/S/X/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3289,UPI,Pendidikan Seni Tari,S1,Unggul,702/SK/LAMDIK/Ak/S/XI/2022,2022,2027-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3291,UPI,Pendidikan Sosiologi,S1,Unggul,411/SK/LAMDIK/Ak/S/X/2022,2022,2027-09-05,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3297,UPI,Pendidikan Teknik Mesin,S1,Unggul,616/SK/LAMDIK/Ak/S/XI/2022,2022,2028-01-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3314,UPI,Rekayasa Perangkat Lunak,S1,Baik Sekali,171/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3316,UPI,Sistem Informasi Kelautan,S1,Baik Sekali,155/SK/LAM-INFOKOM/Ak/S/VIII/2024,2024,2029-08-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3321,UPI,Teknik Komputer,S1,Baik Sekali,170/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-16,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+395,UPN Veteran Jakarta,Informatika,S1,Unggul,221/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+382,UPN Veteran Jakarta,Sistem Informasi,D3,Baik Sekali,042/SK/LAM-INFOKOM/Ak/D3/III/2025,2025,2030-03-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+403,UPN Veteran Jakarta,Sistem Informasi,S1,Baik Sekali,115/SK/LAM-INFOKOM/Ak/S/VIII/2024,2024,2029-08-09,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+426,UPN Veteran Jawa Timur,Informatika,S1,Baik Sekali,112/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+432,UPN Veteran Jawa Timur,Sains Data,S1,Baik Sekali,034/SK/LAM-INFOKOM/Ak.B/S/III/2024,2024,2029-03-29,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+433,UPN Veteran Jawa Timur,Sistem Informasi,S1,Baik Sekali,036/SK/LAM-INFOKOM/Ak/S/IV/2023,2023,2028-04-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+451,UPN Veteran Yogyakarta,Informatika,S1,Baik Sekali,134/SK/LAM-INFOKOM/Ak/S/XII/2022,2022,2027-12-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+453,UPN Veteran Yogyakarta,Sistem Informasi,S1,Baik Sekali,257/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+2981,UPR,Bimbingan Dan Konseling,S1,Unggul,3036/SK/LAMDIK/Ak/S/XII/2026,2026,2029-12-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2994,UPR,Manajemen Pendidikan,S1,Baik Sekali,1711/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2997,UPR,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,927/SK/LAMDIK/Ak/S/VII/2025,2025,2030-03-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2998,UPR,Pendidikan Bahasa Inggris,S1,Unggul,790/SK/LAMDIK/Ak/S/VI/2025,2025,2030-05-03,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+2999,UPR,Pendidikan Biologi,S1,Unggul,1226/SK/LAMDIK/Ak/S/VII/2025,2025,2030-06-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3000,UPR,Pendidikan Ekonomi,S1,Unggul,1365/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-06-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3001,UPR,Pendidikan Fisika,S1,Unggul,1638/SK/LAMDIK/Ak/S/IX/2025,2025,2030-08-02,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3004,UPR,"Pendidikan Jasmani, Kesehatan & Rekreasi",S1,Unggul,1718/SK/LAMDIK/Ak/S/IX/2025,2025,2030-09-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3005,UPR,Pendidikan Kimia,S1,Unggul,1338/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-08-21,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3006,UPR,Pendidikan Matematika,S1,Baik Sekali,1256/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-07,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3007,UPR,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,1473/SK/LAMDIK/Ak/S/VIII/2025,2025,2030-04-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3020,UPR,Pendidikan Profesi Guru,profesi,Baik Sekali,451/SK/LAMDIK/Ak/P/IV/2023,2023,2027-09-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3008,UPR,Pendidikan Seni Drama Tari Dan Musik,S1,Unggul,1778/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3010,UPR,Pendidikan Teknik Mesin,S1,Baik Sekali,466/SK/LAMDIK/Ak/S/X/2022,2022,2027-10-31,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3014,UPR,Teknik Informatika,S1,Baik Sekali,103/SK/LAM-INFOKOM/Ak/S/VIII/2024,2024,2029-08-07,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3019,UPR,Teknologi Pendidikan,S1,Baik Sekali,771/SK/LAMDIK/Ak/S/VII/2023,2023,2028-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3976,USK,Bimbingan Dan Konseling,S1,Unggul,2011/SK/LAMDIK/Ak/S/X/2025,2025,2030-07-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3990,USK,Informatika,S1,Unggul,028/SK/LAM-INFOKOM/Ak/S/III/2025,2025,2030-03-17,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3963,USK,Manajemen Informatika,D3,Unggul,133/SK/LAM-INFOKOM/Ak/D3/VIII/2024,2024,2029-08-12,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3998,USK,Pendidikan Bahasa Indonesia,S1,Unggul,1179/SK/LAMDIK/Ak/S/XII/2023,2023,2028-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+3999,USK,Pendidikan Bahasa Inggris,S1,Unggul,712/SK/LAMDIK/Ak/S/VI/2025,2025,2030-06-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4000,USK,Pendidikan Biologi,S1,Unggul,734/SK/LAMDIK/Ak/S/XI/2022,2022,2027-05-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4001,USK,Pendidikan Biologi (Kampus Kab. Gayo Lues),S1,Baik Sekali,814/SK/LAMDIK/Ak/S/VIII/2024,2024,2029-04-30,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; alias nama DB: Pendidikan Biologi K. Kab. Gayo Lues
+4005,USK,Pendidikan Ekonomi,S1,Unggul,708/SK/LAMDIK/Ak/S/XI/2022,2022,2027-05-09,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4006,USK,Pendidikan Fisika,S1,Unggul,688/SK/LAMDIK/Ak/S/XI/2022,2022,2027-09-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4007,USK,Pendidikan Geografi,S1,Unggul,419/SK/LAMDIK/Ak/S/X/2022,2022,2027-11-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4008,USK,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Baik Sekali,468/SK/LAMDIK/Ak/S/IV/2023,2023,2028-04-17,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4009,USK,Pendidikan Guru Sekolah Dasar,S1,Unggul,1743/SK/LAMDIK/Ak/S/IX/2025,2025,2030-04-11,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4010,USK,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,Unggul,584/SK/LAMDIK/Ak/S/VII/2023,2023,2028-09-19,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4011,USK,Pendidikan Kesejahteraan Keluarga,S1,Unggul,768/SK/LAMDIK/Ak/S/XI/2022,2022,2027-06-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4013,USK,Pendidikan Matematika,S1,Unggul,1765/SK/LAMDIK/Ak/S/X/2025,2025,2030-10-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4014,USK,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,704/SK/LAMDIK/Ak/S/XI/2022,2022,2027-11-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4039,USK,Pendidikan Profesi Guru,profesi,Baik Sekali,1275/SK/LAMDIK/Ak/P/VII/2026,2026,2031-05-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4015,USK,Pendidikan Sejarah,S1,Unggul,625/SK/LAMDIK/Ak/S/XI/2022,2022,2027-12-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4016,USK,"Pendidikan Seni Drama, Tari dan Musik",S1,Unggul,106/SK/LAMDIK/Ak/S/I/2023,2023,2027-05-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4028,USK,Teknik Komputer,S1,Unggul,132/SK/LAM-INFOKOM/Ak/S/VIII/2024,2024,2029-08-12,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3629,USN Kolaka,Pendidikan Bahasa Indonesia,S1,Baik Sekali,102/SK/LAMDIK/Ak/S/I/2023,2023,2027-06-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Sembilanbelas November Kolaka
+3628,USN Kolaka,Pendidikan Bahasa Inggris,S1,Baik Sekali,62/SK/LAMDIK/Ak/S/I/2023,2023,2027-12-12,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Sembilanbelas November Kolaka
+3631,USN Kolaka,Pendidikan Fisika,S1,Baik,51/SK/LAMDIK/Ak/S/I/2024,2024,2028-08-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Sembilanbelas November Kolaka
+3632,USN Kolaka,Pendidikan Geografi,S1,Baik Sekali,1458/SK/LAMDIK/Ak/S/VII/2026,2026,2031-07-06,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Sembilanbelas November Kolaka
+3633,USN Kolaka,Pendidikan Jasmani,S1,Unggul,2892/SK/LAMDIK/Ak/S/XII/2026,2026,2029-09-28,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Sembilanbelas November Kolaka
+3634,USN Kolaka,Pendidikan Kimia,S1,Unggul,2906/SK/LAMDIK/Ak/S/XII/2026,2026,2029-09-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Sembilanbelas November Kolaka
+3636,USN Kolaka,Pendidikan Pancasila dan Kewarganegaraan,S1,Terakreditasi,2928/SK/LAMDIK/Ak-P/S/XII/2026,2026,2027-05-16,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Sembilanbelas November Kolaka
+3638,USN Kolaka,Sistem Informasi,S1,Baik,162/SK/LAM-INFOKOM/Ak/S/XII/2023,2023,2028-12-15,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Sembilanbelas November Kolaka
+3915,USU,Ilmu Komputer,S1,Unggul,056/SK/LAM-INFOKOM/Ak/S/III/2024,2024,2029-03-26,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3888,USU,Teknik Informatika,D3,Baik Sekali,059/SK/LAM-INFOKOM/Ak/D3/XII/2022,2022,2027-12-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+3949,USU,Teknologi Informasi,S1,Unggul,021/SK/LAM-INFOKOM/Ak/S/III/2024,2024,2029-03-19,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4206,UT,Pendidikan Agama Islam,S1,Baik,213/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4207,UT,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,136/SK/LAMDIK/Ak/S/I/2026,2026,2031-01-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4208,UT,Pendidikan Bahasa Inggris,S1,Unggul,413/SK/LAMDIK/Ak/S/III/2026,2026,2031-03-15,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4209,UT,Pendidikan Biologi,S1,Unggul,2559/SK/LAMDIK/Ak/S/XII/2025,2025,2030-12-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4210,UT,Pendidikan Ekonomi,S1,Unggul,202/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4211,UT,Pendidikan Fisika,S1,Unggul,99/SK/LAMDIK/Ak/S/I/2026,2026,2031-01-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4214,UT,Pendidikan Kimia,S1,Unggul,237/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4215,UT,Pendidikan Matematika,S1,Unggul,300/SK/LAMDIK/Ak/S/II/2026,2026,2031-02-27,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4216,UT,Pendidikan Pancasila Dan Kewarganegaraan,S1,Unggul,2581/SK/LAMDIK/Ak/S/XII/2025,2025,2030-12-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4227,UT,Pendidikan Profesi Guru,profesi,Baik Sekali,183/SK/LAMDIK/Ak/P/II/2025,2025,2030-02-20,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4222,UT,Sistem Informasi,S1,Baik,112/SK/LAM-INFOKOM/Ak/S/VIII/2023,2023,2028-08-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori
+4226,UT,Teknologi Pendidikan,S1,Unggul,2555/SK/LAMDIK/Ak/S/XII/2025,2025,2030-12-29,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK
+4315,UTM,Pendidikan Bahasa Dan Sastra Indonesia,S1,Unggul,938/SK/LAMDIK/Ak/S/IX/2023,2023,2028-09-18,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Trunojoyo
+4316,UTM,Pendidikan Guru Pendidikan Anak Usia Dini,S1,Unggul,914/SK/LAMDIK/Ak/S/IX/2023,2023,2028-09-04,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Trunojoyo
+4317,UTM,Pendidikan Guru Sekolah Dasar,S1,Unggul,70/SK/LAMDIK/Ak/S/I/2023,2023,2027-08-01,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Trunojoyo
+4318,UTM,Pendidikan Ilmu Pengetahuan Alam,S1,Unggul,419/SK/LAMDIK/Ak/S/III/2025,2025,2030-03-23,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Trunojoyo
+4319,UTM,Pendidikan Informatika,S1,Unggul,920/SK/LAMDIK/Ak/S/VIII/2024,2024,2029-05-14,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Trunojoyo
+4331,UTM,Pendidikan Profesi Guru,profesi,Baik Sekali,209/SK/LAMDIK/Ak/P/II/2026,2026,2031-02-10,https://lamdik.or.id/hasil-akreditasi/,2026-12-30,LAMDIK; nama PTN di direktori: Universitas Trunojoyo
+4322,UTM,Sistem Informasi,S1,Baik Sekali,146/SK/LAM-INFOKOM/Ak/S/VIII/2024,2024,2029-08-14,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Trunojoyo
+4326,UTM,Teknik Informatika,S1,Unggul,242/SK/LAM-INFOKOM/Ak/S/VIII/2025,2025,2030-08-18,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori; nama PTN di direktori: Universitas Trunojoyo
+4254,UTU,Teknologi Informasi,S1,Baik,005/SK/LAM-INFOKOM/Ak.P/S/XII/2022,2022,2027-12-05,https://laminfokom.or.id/official/data-akreditasi-1.html,2026-12-30,LAMINFOKOM; status Masih Berlaku di direktori

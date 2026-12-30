@@ -1,0 +1,78 @@
+study_program_id,name,degree,code
+463,Akuntansi,D3,62401
+464,Bahasa Inggris,D3,79402
+465,Keperawatan,D3,14401
+466,Keselamatan Kesehatan Kerja,D3,13441
+467,Manajemen Pemasaran,D3,61404
+468,Paramedik Veteriner,D3,54461
+469,Perpajakan,D3,62402
+470,Teknik Gigi,D3,12401
+471,Destinasi Pariwisata,D4,93304
+472,Fisioterapi,D4,11301
+473,Kearsipan Dan Informasi Digital,D4,71302
+474,Keselamatan dan Kesehatan Kerja,D4,13341
+475,Manajemen Perhotelan,D4,93315
+476,Manajemen Perkantoran Digital,D4,61303
+477,Pengobat Tradisional,D4,11306
+478,Perbankan dan Keuangan,D4,61306
+479,Teknik Informatika,D4,55301
+480,Teknologi Kesehatan Gigi,D4,12302
+481,Teknologi Laboratorium Medik,D4,13350
+482,Teknologi Radiologi Pencitraan,D4,11302
+483,Teknologi Rekayasa Instrumentasi dan Kontrol,D4,30404
+484,Teknologi Veteriner,D4,54362
+485,Administrasi Publik,S1,63203
+486,Akuakultur,S1,54243
+487,"Akuakultur Fakultas Ilmu Kesehatan, Kedokteran, dan Ilmu Alam Banyuwangi",S1,54224
+488,Akuntansi,S1,62201
+489,Antropologi,S1,82201
+490,Bahasa dan Sastra Indonesia,S1,79201
+491,Bahasa dan Sastra Inggris,S1,79202
+492,Bahasa dan Sastra Jepang,S1,88228
+493,Biologi,S1,46201
+494,Ekonomi Islam,S1,60202
+495,Ekonomi Pembangunan,S1,60201
+496,Farmasi,S1,48201
+497,Fisika,S1,45201
+498,Gizi,S1,13211
+499,Ilmu Ekonomi,S1,60207
+500,Ilmu Hubungan Internasional,S1,64201
+501,Ilmu Hukum,S1,74201
+502,Ilmu Informasi dan Perpustakaan,S1,71202
+503,Ilmu Komunikasi,S1,70201
+504,Ilmu Politik,S1,67201
+505,Ilmu Sejarah,S1,80201
+506,Kebidanan,S1,15201
+507,Kedokteran,S1,11201
+508,"Kedokteran Fakultas Ilmu Kesehatan, Kedokteran, dan Ilmu Alam Banyuwangi",S1,11204
+509,Kedokteran Gigi,S1,12201
+510,Kedokteran Hewan,S1,54261
+511,"Kedokteran Hewan Fakultas Ilmu Kesehatan, Kedokteran, dan Ilmu Alam Banyuwangi",S1,54267
+512,Keperawatan,S1,14201
+513,Kesehatan Masyarakat,S1,13201
+514,"Kesehatan Masyarakat Fakultas Ilmu Kesehatan, Kedokteran, dan Ilmu Alam Banyuwangi",S1,13204
+515,Kimia,S1,47201
+516,Manajemen,S1,61201
+517,Matematika,S1,44201
+518,Psikologi,S1,73201
+519,Rekayasa Nanoteknologi,S1,30203
+520,Sistem Informasi,S1,57201
+521,Sosiologi,S1,69201
+522,Statistika,S1,49201
+523,Teknik Biomedis,S1,11410
+524,Teknik Elektro,S1,20201
+525,Teknik Industri,S1,26201
+526,Teknik Lingkungan,S1,25201
+527,Teknik Robotika dan Kecerdasan Buatan,S1,56203
+528,Teknologi Hasil Perikanan,S1,54249
+529,Teknologi Sains Data,S1,49202
+530,Pendidikan Profesi Akuntan,profesi,62901
+531,Pendidikan Profesi Apoteker,profesi,48091
+532,Pendidikan Profesi Bidan,profesi,15901
+533,Pendidikan Profesi Dokter,profesi,11901
+534,Pendidikan Profesi Dokter Gigi,profesi,12901
+535,Pendidikan Profesi Dokter Hewan,profesi,54961
+536,"Pendidikan Profesi Dokter Hewan Fakultas Ilmu Kesehatan, Kedokteran, dan Ilmu Alam Banyuwangi",profesi,54964
+537,"Pendidikan Profesi Kedokteran Fakultas Ilmu Kesehatan, Kedokteran, dan Ilmu Alam Banyuwangi",profesi,11905
+538,Pendidikan Profesi Ners,profesi,14901
+539,Pendidikan Profesi Psikologi,profesi,73901

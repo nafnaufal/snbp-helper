@@ -1,0 +1,21 @@
+id,name,base_url,kind,notes
+1,Daftar PTN SNPMB 2026 via cekdayatampung + inferensi PTKIN 2027,https://cekdayatampung.my.id/ptn,media,"Rekonstruksi 159 PTN 2027 (76/44/39); 13 PTKIN tambahan berstatus inferensi, belum terverifikasi per nama. Lihat raw/ptn-wilayah-notes.md"
+2,Dataset wilayah Indonesia (rujukan Kepmendagri 2025),https://github.com/prodhokter/dataset-wilayah-indonesia,manual,"38 provinsi, 514 kab/kota, kode Kemendagri. Lihat raw/ptn-wilayah-notes.md"
+3,"Kepmendikdasmen 102/M/2025 (salinan publik, server resmi menolak koneksi)",https://drive.google.com/file/d/1GT8xdULhZ6yf-sF9nX5vIfoLE2D0oQea,official,"Salinan berstempel Biro Hukum, ukuran cocok dengan resmi di Pusmendik; belum dibandingkan byte-per-byte. Lihat raw/mapel-pendukung-notes.md"
+4,SNPMB jadwal penting,https://snpmb.id/jadwal-penting,official,"Jadwal SNBP/SNBT 2027, diverifikasi 2026-12-20T17:18Z"
+5,SNPMB unduhan,https://www.snpmb.id/unduhan,official,Dokumen resmi 2027
+6,SNPMB Monitoring PDSS (pantau-snbp),https://www.snpmb.id/snbp/viewer-data-sekolah,official,Daftar sekolah siklus 2026 via endpoint publik /api/public/v1/pdss/school/finalization/search. Lihat raw/jadwal-pdss-notes.md
+7,"BAN-PT direktori akreditasi institusi (sampel 5 PTN, verifikasi silang)",https://www.banpt.or.id/direktori/institusi/pencarian_institusi.php,official,Sampel saja; pola form pencarian belum terverifikasi. Lihat raw/prodi-akreditasi-notes.md
+8,Portal Data Kemdiktisaintek - Program Studi 2025,https://data.kemdiktisaintek.go.id/dataset/data-program-studi-pendidikan-tinggi-tahun-2025,official,"XLSX publik, prodi aktif TA 2024; diunduh 27 Des 2026 dari /download/datasets/5"
+9,Portal Data Kemdiktisaintek - akreditasi PT 2025 + sampel BAN-PT,https://data.kemdiktisaintek.go.id/dataset/data-jumlah-perguruan-tinggi-dan-status-akreditasi-pada-tahun-2025,official,"BAN-PT tidak terjangkau dari VM 27 Des 2026; peringkat fallback Portal Data TA 2024, SK hanya sampel 5"
+10,Paparan/siaran pers resmi SNPMB hasil SNBP,https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf,official,Hasil SNBP 2026/2025/2024; provinsi_asal tidak ada di paparan resmi yang terjangkau
+11,Pengumuman sekolah/Kemenag/Dinas/media lokal,raw/school_acceptance_reports.csv,school,"Persebaran per sekolah 2024-2026, parsial dan bias; agregat tanpa nama siswa"
+12,Situs PTN resmi - UKT dan syarat khusus,raw/tuition_fees.csv,ptn,Kurasi UKT 11 PTN + syarat khusus; source_url per baris
+13,Riwayat daya tampung SNPMB 2021-2026 via 3 penyalin (sofyan/junio/cekdayatampung),https://snpmb.id/snbp/daya-tampung-snbp,media,"Halaman resmi daya tampung sudah 404 per 27 Des 2026; angka dari salinan pihak ketiga yang mengklaim sumber SNPMB, diverifikasi silang antar penyalin + agregat resmi. 2021-2022 era SNMPTN. Peminat/diterima 2026 hanya 20 prodi terlaris (junio, dari paparan resmi)."
+14,SNPMB Kuota Sekolah 2027,https://www.snpmb.id/snbp/kuota-sekolah,official,Snapshot announced 29 Des 2026 (masa sanggah s.d. 15 Jan 2027; ambil ulang pertengahan Jan). Endpoint publik dari JS halaman: /ajax/id:<kode_kab>/master:2. Raw+manifest di raw/kuota-sekolah-2027-2026-12-29/.
+15,Situs PTN resmi - UKT batch 2026-12-30,raw/ukt-2026-12-30/,ptn,"Pengumpulan UKT 149 PTN + UI parsial, 18 batch, sumber resmi per PTN di source_url tiap baris"
+16,BAN-PT direktori institusi 2026-12-30,https://www.banpt.or.id/direktori/institusi/pencarian_institusi.php,official,Endpoint direktori BAN-PT diambil 2026-12-30; UNIMED/POLINES dari situs resmi PTN. Raw raw/akreditasi-institusi-2026-12-30.csv
+17,LAMDIK/LAMINFOKOM/LAM Teknik direktori 2026-12-30,https://lamdik.or.id/hasil-akreditasi/,official,Raw raw/akreditasi-prodi-2026-12-30.csv
+18,LAMDIK/LAMINFOKOM direktori 2026-12-30 (lanjutan),https://lamdik.or.id/hasil-akreditasi/,official,Raw raw/akreditasi-prodi-lam-2026-12-30.csv
+19,BAN-PT direktori prodi 2026-12-30,https://www.banpt.or.id/direktori/prodi/pencarian_prodi.php,official,Raw raw/akreditasi-prodi-banpt-2026-12-30.csv
+20,SNPMB Kuota Sekolah 2027 (27 kab/kota susulan 2026-12-30),https://www.snpmb.id/snbp/kuota-sekolah,official,Retry sekali 2026-12-30: 27 dari 29 kab/kota berhasil; Sukabumi+Ponorogo masih error SQLSTATE[22P02]. Raw raw/kuota-29-2026-12-30/

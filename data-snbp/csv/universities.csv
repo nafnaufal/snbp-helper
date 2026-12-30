@@ -1,0 +1,160 @@
+id,code,name,short_name,kind,legal_status,province_id,city,website,slug,snpmb_2027_status
+1,,Institut Seni Budaya Indonesia Aceh,ISBI Aceh,akademik,,11,Aceh Besar,,institut-seni-budaya-indonesia-aceh,peserta_2026_asumsi_lanjut
+2,,Institut Seni Budaya Indonesia Bandung,ISBI Bandung,akademik,,32,Bandung,,institut-seni-budaya-indonesia-bandung,peserta_2026_asumsi_lanjut
+3,,Institut Seni Budaya Indonesia Tanah Papua,ISBI Tanah Papua,akademik,,91,Jayapura,,institut-seni-budaya-indonesia-tanah-papua,peserta_2026_asumsi_lanjut
+4,,Institut Seni Indonesia Bali,ISI Bali,akademik,,51,Denpasar,,institut-seni-indonesia-bali,peserta_2026_asumsi_lanjut
+5,,Institut Seni Indonesia Padang Panjang,ISI Padang Panjang,akademik,,13,Padang Panjang,,institut-seni-indonesia-padang-panjang,peserta_2026_asumsi_lanjut
+6,,Institut Seni Indonesia Surakarta,ISI Surakarta,akademik,,33,Surakarta,,institut-seni-indonesia-surakarta,peserta_2026_asumsi_lanjut
+7,,Institut Seni Indonesia Yogyakarta,ISI Yogyakarta,akademik,,34,Bantul,,institut-seni-indonesia-yogyakarta,peserta_2026_asumsi_lanjut
+8,,Institut Pertanian Bogor,IPB,akademik,,32,Bogor,,institut-pertanian-bogor,peserta_2026_asumsi_lanjut
+9,,Institut Teknologi Bacharuddin Jusuf Habibie,IT BJ Habibie,akademik,,73,Parepare,,institut-teknologi-bacharuddin-jusuf-habibie,peserta_2026_asumsi_lanjut
+10,,Institut Teknologi Bandung,ITB,akademik,,32,Bandung,,institut-teknologi-bandung,peserta_2026_asumsi_lanjut
+11,,Institut Teknologi Kalimantan,ITK,akademik,,64,Balikpapan,,institut-teknologi-kalimantan,peserta_2026_asumsi_lanjut
+12,,Institut Teknologi Sepuluh Nopember,ITS,akademik,,35,Surabaya,,institut-teknologi-sepuluh-nopember,peserta_2026_asumsi_lanjut
+13,,Institut Teknologi Sumatera,ITERA,akademik,,18,Lampung Selatan,,institut-teknologi-sumatera,peserta_2026_asumsi_lanjut
+14,,Universitas Pembangunan Nasional Veteran Jakarta,UPN Veteran Jakarta,akademik,,31,Jakarta Selatan,,universitas-pembangunan-nasional-veteran-jakarta,peserta_2026_asumsi_lanjut
+15,,Universitas Pembangunan Nasional Veteran Jawa Timur,UPN Veteran Jawa Timur,akademik,,35,Surabaya,,universitas-pembangunan-nasional-veteran-jawa-timur,peserta_2026_asumsi_lanjut
+16,,Universitas Pembangunan Nasional Veteran Yogyakarta,UPN Veteran Yogyakarta,akademik,,34,Sleman,,universitas-pembangunan-nasional-veteran-yogyakarta,peserta_2026_asumsi_lanjut
+17,,Universitas Airlangga,UNAIR,akademik,,35,Surabaya,,universitas-airlangga,peserta_2026_asumsi_lanjut
+18,,Universitas Andalas,UNAND,akademik,,13,Padang,,universitas-andalas,peserta_2026_asumsi_lanjut
+19,,Universitas Bangka Belitung,UBB,akademik,,19,Bangka,,universitas-bangka-belitung,peserta_2026_asumsi_lanjut
+20,,Universitas Bengkulu,UNIB,akademik,,17,Bengkulu,,universitas-bengkulu,peserta_2026_asumsi_lanjut
+21,,Universitas Borneo Tarakan,UBT,akademik,,65,Tarakan,,universitas-borneo-tarakan,peserta_2026_asumsi_lanjut
+22,,Universitas Brawijaya,UB,akademik,,35,Malang,,universitas-brawijaya,peserta_2026_asumsi_lanjut
+23,,Universitas Cenderawasih,UNCEN,akademik,,91,Jayapura,,universitas-cenderawasih,peserta_2026_asumsi_lanjut
+24,,Universitas Diponegoro,UNDIP,akademik,,33,Semarang,,universitas-diponegoro,peserta_2026_asumsi_lanjut
+25,,Universitas Gadjah Mada,UGM,akademik,,34,Sleman,,universitas-gadjah-mada,peserta_2026_asumsi_lanjut
+26,,Universitas Haluoleo,UHO,akademik,,74,Kendari,,universitas-haluoleo,peserta_2026_asumsi_lanjut
+27,,Universitas Hasanuddin,UNHAS,akademik,,73,Makassar,,universitas-hasanuddin,peserta_2026_asumsi_lanjut
+28,,Universitas Indonesia,UI,akademik,,31,Depok,,universitas-indonesia,peserta_2026_asumsi_lanjut
+29,,Universitas Jambi,UNJA,akademik,,15,Muaro Jambi,,universitas-jambi,peserta_2026_asumsi_lanjut
+30,,Universitas Jember,UNEJ,akademik,,35,Jember,,universitas-jember,peserta_2026_asumsi_lanjut
+31,,Universitas Jenderal Soedirman,UNSOED,akademik,,33,Banyumas,,universitas-jenderal-soedirman,peserta_2026_asumsi_lanjut
+32,,Universitas Khairun,UNKHAIR,akademik,,82,Ternate,,universitas-khairun,peserta_2026_asumsi_lanjut
+33,,Universitas Lambung Mangkurat,ULM,akademik,,63,Banjarmasin,,universitas-lambung-mangkurat,peserta_2026_asumsi_lanjut
+34,,Universitas Lampung,UNILA,akademik,,18,Bandar Lampung,,universitas-lampung,peserta_2026_asumsi_lanjut
+35,,Universitas Malikussaleh,UNIMAL,akademik,,11,Aceh Utara,,universitas-malikussaleh,peserta_2026_asumsi_lanjut
+36,,Universitas Maritim Raja Ali Haji,UMRAH,akademik,,21,Tanjung Pinang,,universitas-maritim-raja-ali-haji,peserta_2026_asumsi_lanjut
+37,,Universitas Mataram,UNRAM,akademik,,52,Mataram,,universitas-mataram,peserta_2026_asumsi_lanjut
+38,,Universitas Mulawarman,UNMUL,akademik,,64,Samarinda,,universitas-mulawarman,peserta_2026_asumsi_lanjut
+39,,Universitas Musamus Merauke,UNMUS,akademik,,93,Merauke,,universitas-musamus-merauke,peserta_2026_asumsi_lanjut
+40,,Universitas Negeri Gorontalo,UNG,akademik,,75,Gorontalo,,universitas-negeri-gorontalo,peserta_2026_asumsi_lanjut
+41,,Universitas Negeri Jakarta,UNJ,akademik,,31,Jakarta Timur,,universitas-negeri-jakarta,peserta_2026_asumsi_lanjut
+42,,Universitas Negeri Makassar,UNM,akademik,,73,Makassar,,universitas-negeri-makassar,peserta_2026_asumsi_lanjut
+43,,Universitas Negeri Malang,UM,akademik,,35,Malang,,universitas-negeri-malang,peserta_2026_asumsi_lanjut
+44,,Universitas Negeri Manado,UNIMA,akademik,,71,Minahasa,,universitas-negeri-manado,peserta_2026_asumsi_lanjut
+45,,Universitas Negeri Medan,UNIMED,akademik,,12,Medan,,universitas-negeri-medan,peserta_2026_asumsi_lanjut
+46,,Universitas Negeri Padang,UNP,akademik,,13,Padang,,universitas-negeri-padang,peserta_2026_asumsi_lanjut
+47,,Universitas Negeri Semarang,UNNES,akademik,,33,Semarang,,universitas-negeri-semarang,peserta_2026_asumsi_lanjut
+48,,Universitas Negeri Surabaya,UNESA,akademik,,35,Surabaya,,universitas-negeri-surabaya,peserta_2026_asumsi_lanjut
+49,,Universitas Negeri Yogyakarta,UNY,akademik,,34,Yogyakarta,,universitas-negeri-yogyakarta,peserta_2026_asumsi_lanjut
+50,,Universitas Nusa Cendana,UNDANA,akademik,,53,Kupang,,universitas-nusa-cendana,peserta_2026_asumsi_lanjut
+51,,Universitas Padjadjaran,UNPAD,akademik,,32,Sumedang,,universitas-padjadjaran,peserta_2026_asumsi_lanjut
+52,,Universitas Palangka Raya,UPR,akademik,,62,Palangka Raya,,universitas-palangka-raya,peserta_2026_asumsi_lanjut
+53,,Universitas Papua,UNIPA,akademik,,92,Manokwari,,universitas-papua,peserta_2026_asumsi_lanjut
+54,,Universitas Pattimura,UNPATTI,akademik,,81,Ambon,,universitas-pattimura,peserta_2026_asumsi_lanjut
+55,,Universitas Pendidikan Ganesha,UNDIKSHA,akademik,,51,Buleleng,,universitas-pendidikan-ganesha,peserta_2026_asumsi_lanjut
+56,,Universitas Pendidikan Indonesia,UPI,akademik,,32,Bandung,,universitas-pendidikan-indonesia,peserta_2026_asumsi_lanjut
+57,,Universitas Riau,UNRI,akademik,,14,Pekanbaru,,universitas-riau,peserta_2026_asumsi_lanjut
+58,,Universitas Sam Ratulangi,UNSRAT,akademik,,71,Manado,,universitas-sam-ratulangi,peserta_2026_asumsi_lanjut
+59,,Universitas Samudra,UNSAM,akademik,,11,Langsa,,universitas-samudra,peserta_2026_asumsi_lanjut
+60,,Universitas Sebelas Maret,UNS,akademik,,33,Surakarta,,universitas-sebelas-maret,peserta_2026_asumsi_lanjut
+61,,Universitas Sembilan Belas November Kolaka,USN Kolaka,akademik,,74,Kolaka,,universitas-sembilan-belas-november-kolaka,peserta_2026_asumsi_lanjut
+62,,Universitas Siliwangi,UNSIL,akademik,,32,Tasikmalaya,,universitas-siliwangi,peserta_2026_asumsi_lanjut
+63,,Universitas Singaperbangsa Karawang,UNSIKA,akademik,,32,Karawang,,universitas-singaperbangsa-karawang,peserta_2026_asumsi_lanjut
+64,,Universitas Sriwijaya,UNSRI,akademik,,16,Ogan Ilir,,universitas-sriwijaya,peserta_2026_asumsi_lanjut
+65,,Universitas Sulawesi Barat,UNSULBAR,akademik,,76,Majene,,universitas-sulawesi-barat,peserta_2026_asumsi_lanjut
+66,,Universitas Sultan Ageng Tirtayasa,UNTIRTA,akademik,,36,Serang,,universitas-sultan-ageng-tirtayasa,peserta_2026_asumsi_lanjut
+67,,Universitas Sumatera Utara,USU,akademik,,12,Medan,,universitas-sumatera-utara,peserta_2026_asumsi_lanjut
+68,,Universitas Syiah Kuala,USK,akademik,,11,Banda Aceh,,universitas-syiah-kuala,peserta_2026_asumsi_lanjut
+69,,Universitas Tadulako,UNTAD,akademik,,72,Palu,,universitas-tadulako,peserta_2026_asumsi_lanjut
+70,,Universitas Tanjungpura,UNTAN,akademik,,61,Pontianak,,universitas-tanjungpura,peserta_2026_asumsi_lanjut
+71,,Universitas Terbuka,UT,akademik,,36,Tangerang Selatan,,universitas-terbuka,peserta_2026_asumsi_lanjut
+72,,Universitas Teuku Umar,UTU,akademik,,11,Aceh Barat,,universitas-teuku-umar,peserta_2026_asumsi_lanjut
+73,,Universitas Tidar,UNTIDAR,akademik,,33,Magelang,,universitas-tidar,peserta_2026_asumsi_lanjut
+74,,Universitas Timor,UNIMOR,akademik,,53,Timor Tengah Utara,,universitas-timor,peserta_2026_asumsi_lanjut
+75,,Universitas Trunojoyo Madura,UTM,akademik,,35,Bangkalan,,universitas-trunojoyo-madura,peserta_2026_asumsi_lanjut
+76,,Universitas Udayana,UNUD,akademik,,51,Badung,,universitas-udayana,peserta_2026_asumsi_lanjut
+77,,Politeknik Elektronika Negeri Surabaya,PENS,vokasi,,35,Surabaya,,politeknik-elektronika-negeri-surabaya,peserta_2026_asumsi_lanjut
+78,,Politeknik Manufaktur Bandung,POLMAN Bandung,vokasi,,32,Bandung,,politeknik-manufaktur-bandung,peserta_2026_asumsi_lanjut
+79,,Politeknik Manufaktur Negeri Bangka Belitung,POLMAN Babel,vokasi,,19,Bangka,,politeknik-manufaktur-negeri-bangka-belitung,peserta_2026_asumsi_lanjut
+80,,Politeknik Maritim Negeri Indonesia,POLIMARIN,vokasi,,33,Semarang,,politeknik-maritim-negeri-indonesia,peserta_2026_asumsi_lanjut
+81,,Politeknik Negeri Ambon,POLNAM,vokasi,,81,Ambon,,politeknik-negeri-ambon,peserta_2026_asumsi_lanjut
+82,,Politeknik Negeri Bali,PNB,vokasi,,51,Badung,,politeknik-negeri-bali,peserta_2026_asumsi_lanjut
+83,,Politeknik Negeri Balikpapan,POLTEKBA,vokasi,,64,Balikpapan,,politeknik-negeri-balikpapan,peserta_2026_asumsi_lanjut
+84,,Politeknik Negeri Bandung,POLBAN,vokasi,,32,Bandung Barat,,politeknik-negeri-bandung,peserta_2026_asumsi_lanjut
+85,,Politeknik Negeri Banjarmasin,POLIBAN,vokasi,,63,Banjarmasin,,politeknik-negeri-banjarmasin,peserta_2026_asumsi_lanjut
+86,,Politeknik Negeri Banyuwangi,POLIWANGI,vokasi,,35,Banyuwangi,,politeknik-negeri-banyuwangi,peserta_2026_asumsi_lanjut
+87,,Politeknik Negeri Batam,POLIBATAM,vokasi,,21,Batam,,politeknik-negeri-batam,peserta_2026_asumsi_lanjut
+88,,Politeknik Negeri Bengkalis,POLBENG,vokasi,,14,Bengkalis,,politeknik-negeri-bengkalis,peserta_2026_asumsi_lanjut
+89,,Politeknik Negeri Cilacap,PNC,vokasi,,33,Cilacap,,politeknik-negeri-cilacap,peserta_2026_asumsi_lanjut
+90,,Politeknik Negeri Fakfak,POLINEF,vokasi,,92,Fakfak,,politeknik-negeri-fakfak,peserta_2026_asumsi_lanjut
+91,,Politeknik Negeri Indramayu,POLINDRA,vokasi,,32,Indramayu,,politeknik-negeri-indramayu,peserta_2026_asumsi_lanjut
+92,,Politeknik Negeri Jakarta,PNJ,vokasi,,32,Depok,,politeknik-negeri-jakarta,peserta_2026_asumsi_lanjut
+93,,Politeknik Negeri Jember,POLIJE,vokasi,,35,Jember,,politeknik-negeri-jember,peserta_2026_asumsi_lanjut
+94,,Politeknik Negeri Ketapang,POLITAP,vokasi,,61,Ketapang,,politeknik-negeri-ketapang,peserta_2026_asumsi_lanjut
+95,,Politeknik Negeri Kupang,PNK,vokasi,,53,Kupang,,politeknik-negeri-kupang,peserta_2026_asumsi_lanjut
+96,,Politeknik Negeri Lampung,POLINELA,vokasi,,18,Bandar Lampung,,politeknik-negeri-lampung,peserta_2026_asumsi_lanjut
+97,,Politeknik Negeri Lhokseumawe,PNL,vokasi,,11,Lhokseumawe,,politeknik-negeri-lhokseumawe,peserta_2026_asumsi_lanjut
+98,,Politeknik Negeri Madiun,PNM,vokasi,,35,Madiun,,politeknik-negeri-madiun,peserta_2026_asumsi_lanjut
+99,,Politeknik Negeri Madura,POLTERA,vokasi,,35,Sampang,,politeknik-negeri-madura,peserta_2026_asumsi_lanjut
+100,,Politeknik Negeri Malang,POLINEMA,vokasi,,35,Malang,,politeknik-negeri-malang,peserta_2026_asumsi_lanjut
+101,,Politeknik Negeri Manado,POLIMDO,vokasi,,71,Minahasa Utara,,politeknik-negeri-manado,peserta_2026_asumsi_lanjut
+102,,Politeknik Negeri Medan,POLMED,vokasi,,12,Medan,,politeknik-negeri-medan,peserta_2026_asumsi_lanjut
+103,,Politeknik Negeri Media Kreatif,POLIMEDIA,vokasi,,31,Jakarta Selatan,,politeknik-negeri-media-kreatif,peserta_2026_asumsi_lanjut
+104,,Politeknik Negeri Nunukan,PNN,vokasi,,65,Nunukan,,politeknik-negeri-nunukan,peserta_2026_asumsi_lanjut
+105,,Politeknik Negeri Nusa Utara,POLNUSTAR,vokasi,,71,Kepulauan Sangihe,,politeknik-negeri-nusa-utara,peserta_2026_asumsi_lanjut
+106,,Politeknik Negeri Padang,PNP,vokasi,,13,Padang,,politeknik-negeri-padang,peserta_2026_asumsi_lanjut
+107,,Politeknik Negeri Pontianak,POLNEP,vokasi,,61,Pontianak,,politeknik-negeri-pontianak,peserta_2026_asumsi_lanjut
+108,,Politeknik Negeri Samarinda,POLNES,vokasi,,64,Samarinda,,politeknik-negeri-samarinda,peserta_2026_asumsi_lanjut
+109,,Politeknik Negeri Sambas,POLTESA,vokasi,,61,Sambas,,politeknik-negeri-sambas,peserta_2026_asumsi_lanjut
+110,,Politeknik Negeri Semarang,POLINES,vokasi,,33,Semarang,,politeknik-negeri-semarang,peserta_2026_asumsi_lanjut
+111,,Politeknik Negeri Sriwijaya,POLSRI,vokasi,,16,Palembang,,politeknik-negeri-sriwijaya,peserta_2026_asumsi_lanjut
+112,,Politeknik Negeri Subang,POLSUB,vokasi,,32,Subang,,politeknik-negeri-subang,peserta_2026_asumsi_lanjut
+113,,Politeknik Negeri Tanah Laut,POLITALA,vokasi,,63,Tanah Laut,,politeknik-negeri-tanah-laut,peserta_2026_asumsi_lanjut
+114,,Politeknik Negeri Ujung Pandang,PNUP,vokasi,,73,Makassar,,politeknik-negeri-ujung-pandang,peserta_2026_asumsi_lanjut
+115,,Politeknik Perikanan Negeri Tual,POLIKANT,vokasi,,81,Tual,,politeknik-perikanan-negeri-tual,peserta_2026_asumsi_lanjut
+116,,Politeknik Perkapalan Negeri Surabaya,PPNS,vokasi,,35,Surabaya,,politeknik-perkapalan-negeri-surabaya,peserta_2026_asumsi_lanjut
+117,,Politeknik Pertanian Negeri Kupang,POLITANI Kupang,vokasi,,53,Kupang,,politeknik-pertanian-negeri-kupang,peserta_2026_asumsi_lanjut
+118,,Politeknik Pertanian Negeri Pangkajene Kepulauan,POLITANI Pangkep,vokasi,,73,Pangkajene dan Kepulauan,,politeknik-pertanian-negeri-pangkajene-kepulauan,peserta_2026_asumsi_lanjut
+119,,Politeknik Pertanian Negeri Payakumbuh,POLITANI Payakumbuh,vokasi,,13,Lima Puluh Kota,,politeknik-pertanian-negeri-payakumbuh,peserta_2026_asumsi_lanjut
+120,,Politeknik Pertanian Negeri Samarinda,POLITANI Samarinda,vokasi,,64,Samarinda,,politeknik-pertanian-negeri-samarinda,peserta_2026_asumsi_lanjut
+121,,Universitas Islam Negeri Alauddin Makassar,UIN Alauddin,ptkin,,73,Gowa,,universitas-islam-negeri-alauddin-makassar,peserta_2026_asumsi_lanjut
+122,,Universitas Islam Negeri Antasari Banjarmasin,UIN Antasari,ptkin,,63,Banjarmasin,,universitas-islam-negeri-antasari-banjarmasin,peserta_2026_asumsi_lanjut
+123,,Universitas Islam Negeri Ar-Raniry Banda Aceh,UIN Ar-Raniry,ptkin,,11,Banda Aceh,,universitas-islam-negeri-ar-raniry-banda-aceh,peserta_2026_asumsi_lanjut
+124,,Universitas Islam Negeri Datokarama Palu,UIN Datokarama,ptkin,,72,Palu,,universitas-islam-negeri-datokarama-palu,peserta_2026_asumsi_lanjut
+125,,Universitas Islam Negeri Imam Bonjol Padang,UIN Imam Bonjol,ptkin,,13,Padang,,universitas-islam-negeri-imam-bonjol-padang,peserta_2026_asumsi_lanjut
+126,,Universitas Islam Negeri Syarif Hidayatullah Jakarta,UIN Jakarta,ptkin,,36,Tangerang Selatan,,universitas-islam-negeri-syarif-hidayatullah-jakarta,peserta_2026_asumsi_lanjut
+127,,Universitas Islam Negeri K.H. Abdurrahman Wahid Pekalongan,UIN Gus Dur,ptkin,,33,Pekalongan,,universitas-islam-negeri-k-h-abdurrahman-wahid-pekalongan,peserta_2026_asumsi_lanjut
+128,,Universitas Islam Negeri Mahmud Yunus Batusangkar,UIN Mahmud Yunus,ptkin,,13,Tanah Datar,,universitas-islam-negeri-mahmud-yunus-batusangkar,peserta_2026_asumsi_lanjut
+129,,Universitas Islam Negeri Maulana Malik Ibrahim Malang,UIN Malang,ptkin,,35,Malang,,universitas-islam-negeri-maulana-malik-ibrahim-malang,peserta_2026_asumsi_lanjut
+130,,Universitas Islam Negeri Mataram,UIN Mataram,ptkin,,52,Mataram,,universitas-islam-negeri-mataram,peserta_2026_asumsi_lanjut
+131,,Universitas Islam Negeri Profesor Kiai Haji Saifuddin Zuhri Purwokerto,UIN Saifuddin Zuhri,ptkin,,33,Banyumas,,universitas-islam-negeri-profesor-kiai-haji-saifuddin-zuhri-purwokerto,peserta_2026_asumsi_lanjut
+132,,Universitas Islam Negeri Raden Fatah Palembang,UIN Raden Fatah,ptkin,,16,Palembang,,universitas-islam-negeri-raden-fatah-palembang,peserta_2026_asumsi_lanjut
+133,,Universitas Islam Negeri Raden Intan Lampung,UIN Raden Intan,ptkin,,18,Bandar Lampung,,universitas-islam-negeri-raden-intan-lampung,peserta_2026_asumsi_lanjut
+134,,Universitas Islam Negeri Raden Mas Said Surakarta,UIN Raden Mas Said,ptkin,,33,Sukoharjo,,universitas-islam-negeri-raden-mas-said-surakarta,peserta_2026_asumsi_lanjut
+135,,Universitas Islam Negeri Salatiga,UIN Salatiga,ptkin,,33,Salatiga,,universitas-islam-negeri-salatiga,peserta_2026_asumsi_lanjut
+136,,Universitas Islam Negeri Sjech M. Djamil Djambek Bukittinggi,UIN Bukittinggi,ptkin,,13,Bukittinggi,,universitas-islam-negeri-sjech-m-djamil-djambek-bukittinggi,peserta_2026_asumsi_lanjut
+137,,Universitas Islam Negeri Sultan Aji Muhammad Idris Samarinda,UINSI Samarinda,ptkin,,64,Samarinda,,universitas-islam-negeri-sultan-aji-muhammad-idris-samarinda,peserta_2026_asumsi_lanjut
+138,,Universitas Islam Negeri Sultan Maulana Hasanuddin Banten,UIN SMH Banten,ptkin,,36,Serang,,universitas-islam-negeri-sultan-maulana-hasanuddin-banten,peserta_2026_asumsi_lanjut
+139,,Universitas Islam Negeri Sultan Syarif Kasim Riau,UIN Suska Riau,ptkin,,14,Pekanbaru,,universitas-islam-negeri-sultan-syarif-kasim-riau,peserta_2026_asumsi_lanjut
+140,,Universitas Islam Negeri Sulthan Thaha Saifuddin Jambi,UIN STS Jambi,ptkin,,15,Muaro Jambi,,universitas-islam-negeri-sulthan-thaha-saifuddin-jambi,peserta_2026_asumsi_lanjut
+141,,Universitas Islam Negeri Sumatera Utara,UINSU,ptkin,,12,Medan,,universitas-islam-negeri-sumatera-utara,peserta_2026_asumsi_lanjut
+142,,Universitas Islam Negeri Sunan Ampel Surabaya,UINSA Surabaya,ptkin,,35,Surabaya,,universitas-islam-negeri-sunan-ampel-surabaya,peserta_2026_asumsi_lanjut
+143,,Universitas Islam Negeri Sunan Gunung Djati Bandung,UIN Bandung,ptkin,,32,Bandung,,universitas-islam-negeri-sunan-gunung-djati-bandung,peserta_2026_asumsi_lanjut
+144,,Universitas Islam Negeri Sunan Kalijaga Yogyakarta,UIN Sunan Kalijaga,ptkin,,34,Sleman,,universitas-islam-negeri-sunan-kalijaga-yogyakarta,peserta_2026_asumsi_lanjut
+145,,Universitas Islam Negeri Syekh Ali Hasan Ahmad Addary Padangsidimpuan,UIN Syahada,ptkin,,12,Padangsidimpuan,,universitas-islam-negeri-syekh-ali-hasan-ahmad-addary-padangsidimpuan,peserta_2026_asumsi_lanjut
+146,,Universitas Islam Negeri Walisongo Semarang,UIN Walisongo,ptkin,,33,Semarang,,universitas-islam-negeri-walisongo-semarang,peserta_2026_asumsi_lanjut
+147,,Universitas Islam Negeri Sultanah Nahrasiyah Lhokseumawe,UIN Sultanah Nahrasiyah,ptkin,,11,Lhokseumawe,,universitas-islam-negeri-sultanah-nahrasiyah-lhokseumawe,inferensi_ptkin_belum_terverifikasi
+148,,Universitas Islam Negeri Fatmawati Sukarno Bengkulu,UIN Fatmawati Sukarno,ptkin,,17,Bengkulu,,universitas-islam-negeri-fatmawati-sukarno-bengkulu,inferensi_ptkin_belum_terverifikasi
+149,,Universitas Islam Negeri Jurai Siwo Lampung,UIN Jurai Siwo,ptkin,,18,Metro,,universitas-islam-negeri-jurai-siwo-lampung,inferensi_ptkin_belum_terverifikasi
+150,,Universitas Islam Negeri Siber Syekh Nurjati Cirebon,UIN Siber Syekh Nurjati,ptkin,,32,Cirebon,,universitas-islam-negeri-siber-syekh-nurjati-cirebon,inferensi_ptkin_belum_terverifikasi
+151,,Universitas Islam Negeri Sunan Kudus,UIN Sunan Kudus,ptkin,,33,Kudus,,universitas-islam-negeri-sunan-kudus,inferensi_ptkin_belum_terverifikasi
+152,,Universitas Islam Negeri Kiai Haji Achmad Siddiq Jember,UIN KHAS Jember,ptkin,,35,Jember,,universitas-islam-negeri-kiai-haji-achmad-siddiq-jember,inferensi_ptkin_belum_terverifikasi
+153,,Universitas Islam Negeri Madura,UIN Madura,ptkin,,35,Pamekasan,,universitas-islam-negeri-madura,inferensi_ptkin_belum_terverifikasi
+154,,Universitas Islam Negeri Syekh Wasil Kediri,UIN Syekh Wasil,ptkin,,35,Kediri,,universitas-islam-negeri-syekh-wasil-kediri,inferensi_ptkin_belum_terverifikasi
+155,,Universitas Islam Negeri Sayyid Ali Rahmatullah Tulungagung,UIN Sayyid Ali Rahmatullah,ptkin,,35,Tulungagung,,universitas-islam-negeri-sayyid-ali-rahmatullah-tulungagung,inferensi_ptkin_belum_terverifikasi
+156,,Universitas Islam Negeri Kiai Ageng Muhammad Besari Ponorogo,UIN Kiai Ageng Muhammad Besari,ptkin,,35,Ponorogo,,universitas-islam-negeri-kiai-ageng-muhammad-besari-ponorogo,inferensi_ptkin_belum_terverifikasi
+157,,Universitas Islam Negeri Palangka Raya,UIN Palangka Raya,ptkin,,62,Palangka Raya,,universitas-islam-negeri-palangka-raya,inferensi_ptkin_belum_terverifikasi
+158,,Universitas Islam Negeri Abdul Muthalib Sangadji Ambon,UIN Abdul Muthalib Sangadji,ptkin,,81,Ambon,,universitas-islam-negeri-abdul-muthalib-sangadji-ambon,inferensi_ptkin_belum_terverifikasi
+159,,Universitas Islam Negeri Palopo,UIN Palopo,ptkin,,73,Palopo,,universitas-islam-negeri-palopo,inferensi_ptkin_belum_terverifikasi

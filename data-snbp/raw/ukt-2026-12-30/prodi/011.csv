@@ -1,0 +1,23 @@
+study_program_id,name,degree,code
+256,Arsitektur,S1,23201
+257,Bisnis Digital,S1,61209
+258,Desain Komunikasi Visual,S1,90241
+259,Fisika,S1,45201
+260,Ilmu Aktuaria,S1,94203
+261,Informatika,S1,55202
+262,Matematika,S1,44201
+263,Perencanaan Wilayah dan Kota,S1,35201
+264,Rekayasa Keselamatan,S1,13241
+265,Sistem Informasi,S1,57201
+266,Statistika,S1,49201
+267,Teknik Elektro,S1,20201
+268,Teknik Industri,S1,26201
+269,Teknik Kelautan,S1,38201
+270,Teknik Kimia,S1,24201
+271,Teknik Lingkungan,S1,352045
+272,Teknik Logistik,S1,63315
+273,Teknik Material dan Metalurgi,S1,27201
+274,Teknik Mesin,S1,21201
+275,Teknik Perkapalan,S1,36201
+276,Teknik Sipil,S1,22201
+277,Teknologi Pangan,S1,41221

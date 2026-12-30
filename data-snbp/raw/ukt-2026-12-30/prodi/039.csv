@@ -1,0 +1,33 @@
+study_program_id,name,degree,code
+1958,Agrobisnis,S1,54201
+1959,Agroteknologi,S1,54211
+1960,Akuntansi,S1,62201
+1961,Arsitektur,S1,23201
+1962,Ekonomi Pembangunan,S1,60201
+1963,Ilmu Administrasi Negara,S1,63201
+1964,Ilmu Hukum,S1,74201
+1965,Ilmu Politik,S1,67201
+1966,Manajemen,S1,61201
+1967,Manajemen Sumberdaya Perairan,S1,54242
+1968,Pembangunan Sosial,S1,86228
+1970,Pendidikan Bahasa Inggris,S1,88203
+1969,Pendidikan Bahasa dan Sastra Indonesia,S1,88201
+1971,Pendidikan Ekonomi,S1,87203
+1972,Pendidikan Fisika,S1,84203
+1973,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+1974,Pendidikan Guru Sekolah Dasar,S1,86206
+1975,"Pendidikan Jasmani, Kesehatan & Rekreasi",S1,85201
+1976,Pendidikan Kimia,S1,84204
+1977,Pendidikan Komputer,S1,83207
+1978,Pendidikan Matematika,S1,84202
+1979,Perencanaan Wilayah dan Kota,S1,35201
+1980,Peternakan,S1,54231
+1981,Sastra Inggris,S1,79202
+1982,Sistem Informasi,S1,57201
+1983,Teknik Elektro,S1,20201
+1984,Teknik Informatika,S1,55201
+1985,Teknik Mesin,S1,21201
+1986,Teknik Pertanian,S1,41201
+1987,Teknik Sipil,S1,22201
+1988,Teknik Sistem Perkapalan,S1,36202
+1989,Pendidikan Profesi Guru,profesi,86904

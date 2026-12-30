@@ -1,0 +1,846 @@
+{
+ "per_ptn": {
+  "2": {
+   "name": "Institut Seni Budaya Indonesia Bandung",
+   "rows": 104,
+   "prodi": 13
+  },
+  "5": {
+   "name": "Institut Seni Indonesia Padang Panjang",
+   "rows": 176,
+   "prodi": 22
+  },
+  "6": {
+   "name": "Institut Seni Indonesia Surakarta",
+   "rows": 168,
+   "prodi": 21
+  },
+  "7": {
+   "name": "Institut Seni Indonesia Yogyakarta",
+   "rows": 192,
+   "prodi": 24
+  },
+  "28": {
+   "name": "Universitas Indonesia",
+   "rows": 758,
+   "prodi": 80
+  },
+  "11": {
+   "name": "Institut Teknologi Kalimantan",
+   "rows": 176,
+   "prodi": 22
+  },
+  "13": {
+   "name": "Institut Teknologi Sumatera",
+   "rows": 492,
+   "prodi": 41
+  },
+  "18": {
+   "name": "Universitas Andalas",
+   "rows": 406,
+   "prodi": 58
+  },
+  "19": {
+   "name": "Universitas Bangka Belitung",
+   "rows": 162,
+   "prodi": 27
+  },
+  "20": {
+   "name": "Universitas Bengkulu",
+   "rows": 742,
+   "prodi": 53
+  },
+  "21": {
+   "name": "Universitas Borneo Tarakan",
+   "rows": 168,
+   "prodi": 28
+  },
+  "30": {
+   "name": "Universitas Jember",
+   "rows": 420,
+   "prodi": 70
+  },
+  "31": {
+   "name": "Universitas Jenderal Soedirman",
+   "rows": 385,
+   "prodi": 56
+  },
+  "33": {
+   "name": "Universitas Lambung Mangkurat",
+   "rows": 137,
+   "prodi": 70
+  },
+  "35": {
+   "name": "Universitas Malikussaleh",
+   "rows": 171,
+   "prodi": 33
+  },
+  "36": {
+   "name": "Universitas Maritim Raja Ali Haji",
+   "rows": 142,
+   "prodi": 28
+  },
+  "40": {
+   "name": "Universitas Negeri Gorontalo",
+   "rows": 520,
+   "prodi": 65
+  },
+  "41": {
+   "name": "Universitas Negeri Jakarta",
+   "rows": 702,
+   "prodi": 78
+  },
+  "42": {
+   "name": "Universitas Negeri Makassar",
+   "rows": 86,
+   "prodi": 86
+  },
+  "44": {
+   "name": "Universitas Negeri Manado",
+   "rows": 336,
+   "prodi": 48
+  },
+  "45": {
+   "name": "Universitas Negeri Medan",
+   "rows": 448,
+   "prodi": 56
+  },
+  "46": {
+   "name": "Universitas Negeri Padang",
+   "rows": 800,
+   "prodi": 100
+  },
+  "47": {
+   "name": "Universitas Negeri Semarang",
+   "rows": 532,
+   "prodi": 76
+  },
+  "48": {
+   "name": "Universitas Negeri Surabaya",
+   "rows": 936,
+   "prodi": 117
+  },
+  "50": {
+   "name": "Universitas Nusa Cendana",
+   "rows": 490,
+   "prodi": 49
+  },
+  "16": {
+   "name": "Universitas Pembangunan Nasional Veteran Yogyakarta",
+   "rows": 176,
+   "prodi": 22
+  },
+  "55": {
+   "name": "Universitas Pendidikan Ganesha",
+   "rows": 385,
+   "prodi": 55
+  },
+  "56": {
+   "name": "Universitas Pendidikan Indonesia",
+   "rows": 848,
+   "prodi": 106
+  },
+  "57": {
+   "name": "Universitas Riau",
+   "rows": 360,
+   "prodi": 60
+  },
+  "59": {
+   "name": "Universitas Samudra",
+   "rows": 248,
+   "prodi": 31
+  },
+  "61": {
+   "name": "Universitas Sembilan Belas November Kolaka",
+   "rows": 240,
+   "prodi": 30
+  },
+  "63": {
+   "name": "Universitas Singaperbangsa Karawang",
+   "rows": 272,
+   "prodi": 34
+  },
+  "65": {
+   "name": "Universitas Sulawesi Barat",
+   "rows": 228,
+   "prodi": 38
+  },
+  "66": {
+   "name": "Universitas Sultan Ageng Tirtayasa",
+   "rows": 213,
+   "prodi": 48
+  },
+  "68": {
+   "name": "Universitas Syiah Kuala",
+   "rows": 588,
+   "prodi": 79
+  },
+  "69": {
+   "name": "Universitas Tadulako",
+   "rows": 65,
+   "prodi": 65
+  },
+  "70": {
+   "name": "Universitas Tanjungpura",
+   "rows": 1316,
+   "prodi": 67
+  },
+  "71": {
+   "name": "Universitas Terbuka",
+   "rows": 39,
+   "prodi": 37
+  },
+  "72": {
+   "name": "Universitas Teuku Umar",
+   "rows": 232,
+   "prodi": 27
+  },
+  "73": {
+   "name": "Universitas Tidar",
+   "rows": 336,
+   "prodi": 28
+  },
+  "74": {
+   "name": "Universitas Timor",
+   "rows": 102,
+   "prodi": 17
+  },
+  "75": {
+   "name": "Universitas Trunojoyo Madura",
+   "rows": 200,
+   "prodi": 29
+  },
+  "76": {
+   "name": "Universitas Udayana",
+   "rows": 830,
+   "prodi": 54
+  },
+  "77": {
+   "name": "Politeknik Elektronika Negeri Surabaya",
+   "rows": 160,
+   "prodi": 20
+  },
+  "78": {
+   "name": "Politeknik Manufaktur Bandung",
+   "rows": 112,
+   "prodi": 14
+  },
+  "79": {
+   "name": "Politeknik Manufaktur Negeri Bangka Belitung",
+   "rows": 90,
+   "prodi": 9
+  },
+  "80": {
+   "name": "Politeknik Maritim Negeri Indonesia",
+   "rows": 71,
+   "prodi": 7
+  },
+  "82": {
+   "name": "Politeknik Negeri Bali",
+   "rows": 179,
+   "prodi": 28
+  },
+  "83": {
+   "name": "Politeknik Negeri Balikpapan",
+   "rows": 106,
+   "prodi": 12
+  },
+  "86": {
+   "name": "Politeknik Negeri Banyuwangi",
+   "rows": 152,
+   "prodi": 19
+  },
+  "87": {
+   "name": "Politeknik Negeri Batam",
+   "rows": 176,
+   "prodi": 22
+  },
+  "88": {
+   "name": "Politeknik Negeri Bengkalis",
+   "rows": 144,
+   "prodi": 18
+  },
+  "92": {
+   "name": "Politeknik Negeri Jakarta",
+   "rows": 9,
+   "prodi": 3
+  },
+  "93": {
+   "name": "Politeknik Negeri Jember",
+   "rows": 156,
+   "prodi": 39
+  },
+  "94": {
+   "name": "Politeknik Negeri Ketapang",
+   "rows": 54,
+   "prodi": 9
+  },
+  "98": {
+   "name": "Politeknik Negeri Madiun",
+   "rows": 120,
+   "prodi": 15
+  },
+  "99": {
+   "name": "Politeknik Negeri Madura",
+   "rows": 49,
+   "prodi": 7
+  },
+  "100": {
+   "name": "Politeknik Negeri Malang",
+   "rows": 243,
+   "prodi": 41
+  },
+  "101": {
+   "name": "Politeknik Negeri Manado",
+   "rows": 20,
+   "prodi": 20
+  },
+  "103": {
+   "name": "Politeknik Negeri Media Kreatif",
+   "rows": 189,
+   "prodi": 21
+  },
+  "104": {
+   "name": "Politeknik Negeri Nunukan",
+   "rows": 28,
+   "prodi": 4
+  },
+  "109": {
+   "name": "Politeknik Negeri Sambas",
+   "rows": 11,
+   "prodi": 11
+  },
+  "110": {
+   "name": "Politeknik Negeri Semarang",
+   "rows": 208,
+   "prodi": 26
+  },
+  "112": {
+   "name": "Politeknik Negeri Subang",
+   "rows": 56,
+   "prodi": 7
+  },
+  "113": {
+   "name": "Politeknik Negeri Tanah Laut",
+   "rows": 62,
+   "prodi": 10
+  },
+  "119": {
+   "name": "Politeknik Pertanian Negeri Payakumbuh",
+   "rows": 112,
+   "prodi": 14
+  },
+  "158": {
+   "name": "Universitas Islam Negeri Abdul Muthalib Sangadji Ambon",
+   "rows": 189,
+   "prodi": 27
+  },
+  "121": {
+   "name": "Universitas Islam Negeri Alauddin Makassar",
+   "rows": 432,
+   "prodi": 54
+  },
+  "122": {
+   "name": "Universitas Islam Negeri Antasari Banjarmasin",
+   "rows": 256,
+   "prodi": 32
+  },
+  "123": {
+   "name": "Universitas Islam Negeri Ar-Raniry Banda Aceh",
+   "rows": 376,
+   "prodi": 47
+  },
+  "124": {
+   "name": "Universitas Islam Negeri Datokarama Palu",
+   "rows": 213,
+   "prodi": 27
+  },
+  "148": {
+   "name": "Universitas Islam Negeri Fatmawati Sukarno Bengkulu",
+   "rows": 192,
+   "prodi": 24
+  },
+  "125": {
+   "name": "Universitas Islam Negeri Imam Bonjol Padang",
+   "rows": 271,
+   "prodi": 34
+  },
+  "149": {
+   "name": "Universitas Islam Negeri Jurai Siwo Lampung",
+   "rows": 126,
+   "prodi": 21
+  },
+  "127": {
+   "name": "Universitas Islam Negeri K.H. Abdurrahman Wahid Pekalongan",
+   "rows": 200,
+   "prodi": 25
+  },
+  "128": {
+   "name": "Universitas Islam Negeri Mahmud Yunus Batusangkar",
+   "rows": 248,
+   "prodi": 31
+  },
+  "129": {
+   "name": "Universitas Islam Negeri Maulana Malik Ibrahim Malang",
+   "rows": 272,
+   "prodi": 34
+  },
+  "130": {
+   "name": "Universitas Islam Negeri Mataram",
+   "rows": 216,
+   "prodi": 27
+  },
+  "152": {
+   "name": "Universitas Islam Negeri Kiai Haji Achmad Siddiq Jember",
+   "rows": 224,
+   "prodi": 28
+  },
+  "153": {
+   "name": "Universitas Islam Negeri Madura",
+   "rows": 168,
+   "prodi": 21
+  },
+  "156": {
+   "name": "Universitas Islam Negeri Kiai Ageng Muhammad Besari Ponorogo",
+   "rows": 176,
+   "prodi": 22
+  },
+  "157": {
+   "name": "Universitas Islam Negeri Palangka Raya",
+   "rows": 152,
+   "prodi": 19
+  },
+  "159": {
+   "name": "UIN Palopo",
+   "rows": 108,
+   "prodi": 18
+  },
+  "131": {
+   "name": "UIN Saifuddin Zuhri Purwokerto",
+   "rows": 209,
+   "prodi": 27
+  },
+  "132": {
+   "name": "UIN Raden Fatah Palembang",
+   "rows": 296,
+   "prodi": 37
+  },
+  "133": {
+   "name": "UIN Raden Intan Lampung",
+   "rows": 280,
+   "prodi": 35
+  },
+  "134": {
+   "name": "UIN Raden Mas Said Surakarta",
+   "rows": 288,
+   "prodi": 36
+  },
+  "135": {
+   "name": "UIN Salatiga",
+   "rows": 224,
+   "prodi": 28
+  },
+  "155": {
+   "name": "UIN Sayyid Ali Rahmatullah Tulungagung",
+   "rows": 280,
+   "prodi": 35
+  },
+  "150": {
+   "name": "UIN Siber Syekh Nurjati Cirebon",
+   "rows": 253,
+   "prodi": 36
+  },
+  "136": {
+   "name": "Universitas Islam Negeri Sjech M. Djamil Djambek Bukittinggi",
+   "rows": 208,
+   "prodi": 26
+  },
+  "137": {
+   "name": "Universitas Islam Negeri Sultan Aji Muhammad Idris Samarinda",
+   "rows": 160,
+   "prodi": 20
+  },
+  "138": {
+   "name": "Universitas Islam Negeri Sultan Maulana Hasanuddin Banten",
+   "rows": 224,
+   "prodi": 28
+  },
+  "139": {
+   "name": "Universitas Islam Negeri Sultan Syarif Kasim Riau",
+   "rows": 352,
+   "prodi": 44
+  },
+  "147": {
+   "name": "Universitas Islam Negeri Sultanah Nahrasiyah Lhokseumawe",
+   "rows": 160,
+   "prodi": 20
+  },
+  "140": {
+   "name": "Universitas Islam Negeri Sulthan Thaha Saifuddin Jambi",
+   "rows": 328,
+   "prodi": 41
+  },
+  "141": {
+   "name": "Universitas Islam Negeri Sumatera Utara",
+   "rows": 336,
+   "prodi": 42
+  },
+  "142": {
+   "name": "Universitas Islam Negeri Sunan Ampel Surabaya",
+   "rows": 392,
+   "prodi": 49
+  },
+  "126": {
+   "name": "Universitas Islam Negeri Syarif Hidayatullah Jakarta",
+   "rows": 459,
+   "prodi": 59
+  },
+  "143": {
+   "name": "Universitas Islam Negeri Sunan Gunung Djati Bandung",
+   "rows": 392,
+   "prodi": 49
+  },
+  "144": {
+   "name": "Universitas Islam Negeri Sunan Kalijaga Yogyakarta",
+   "rows": 352,
+   "prodi": 44
+  },
+  "145": {
+   "name": "Universitas Islam Negeri Syekh Ali Hasan Ahmad Addary Padangsidimpuan",
+   "rows": 216,
+   "prodi": 27
+  },
+  "146": {
+   "name": "Universitas Islam Negeri Walisongo Semarang",
+   "rows": 337,
+   "prodi": 42
+  },
+  "151": {
+   "name": "Universitas Islam Negeri Sunan Kudus",
+   "rows": 156,
+   "prodi": 26
+  },
+  "154": {
+   "name": "Universitas Islam Negeri Syekh Wasil Kediri",
+   "rows": 200,
+   "prodi": 25
+  }
+ },
+ "zero": [
+  {
+   "university_id": "8",
+   "name": "Institut Pertanian Bogor",
+   "short_name": "IPB",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "1",
+   "name": "Institut Seni Budaya Indonesia Aceh",
+   "short_name": "ISBI Aceh",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "3",
+   "name": "Institut Seni Budaya Indonesia Tanah Papua",
+   "short_name": "ISBI Tanah Papua",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "4",
+   "name": "Institut Seni Indonesia Bali",
+   "short_name": "ISI Bali",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "9",
+   "name": "Institut Teknologi Bacharuddin Jusuf Habibie",
+   "short_name": "IT BJ Habibie",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "10",
+   "name": "Institut Teknologi Bandung",
+   "short_name": "ITB",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "12",
+   "name": "Institut Teknologi Sepuluh Nopember",
+   "short_name": "ITS",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "23",
+   "name": "Universitas Cenderawasih",
+   "short_name": "UNCEN",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "26",
+   "name": "Universitas Haluoleo",
+   "short_name": "UHO",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "29",
+   "name": "Universitas Jambi",
+   "short_name": "UNJA",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "32",
+   "name": "Universitas Khairun",
+   "short_name": "UNKHAIR",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "34",
+   "name": "Universitas Lampung",
+   "short_name": "UNILA",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "37",
+   "name": "Universitas Mataram",
+   "short_name": "UNRAM",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "38",
+   "name": "Universitas Mulawarman",
+   "short_name": "UNMUL",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "39",
+   "name": "Universitas Musamus Merauke",
+   "short_name": "UNMUS",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "43",
+   "name": "Universitas Negeri Malang",
+   "short_name": "UM",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "52",
+   "name": "Universitas Palangka Raya",
+   "short_name": "UPR",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "53",
+   "name": "Universitas Papua",
+   "short_name": "UNIPA",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "54",
+   "name": "Universitas Pattimura",
+   "short_name": "UNPATTI",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "14",
+   "name": "Universitas Pembangunan Nasional Veteran Jakarta",
+   "short_name": "UPN Veteran Jakarta",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "15",
+   "name": "Universitas Pembangunan Nasional Veteran Jawa Timur",
+   "short_name": "UPN Veteran Jawa Timur",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "58",
+   "name": "Universitas Sam Ratulangi",
+   "short_name": "UNSRAT",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "62",
+   "name": "Universitas Siliwangi",
+   "short_name": "UNSIL",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "64",
+   "name": "Universitas Sriwijaya",
+   "short_name": "UNSRI",
+   "kind": "akademik",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "81",
+   "name": "Politeknik Negeri Ambon",
+   "short_name": "POLNAM",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "84",
+   "name": "Politeknik Negeri Bandung",
+   "short_name": "POLBAN",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "85",
+   "name": "Politeknik Negeri Banjarmasin",
+   "short_name": "POLIBAN",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "89",
+   "name": "Politeknik Negeri Cilacap",
+   "short_name": "PNC",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "90",
+   "name": "Politeknik Negeri Fakfak",
+   "short_name": "POLINEF",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "91",
+   "name": "Politeknik Negeri Indramayu",
+   "short_name": "POLINDRA",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "95",
+   "name": "Politeknik Negeri Kupang",
+   "short_name": "PNK",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "96",
+   "name": "Politeknik Negeri Lampung",
+   "short_name": "POLINELA",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "97",
+   "name": "Politeknik Negeri Lhokseumawe",
+   "short_name": "PNL",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "102",
+   "name": "Politeknik Negeri Medan",
+   "short_name": "POLMED",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "105",
+   "name": "Politeknik Negeri Nusa Utara",
+   "short_name": "POLNUSTAR",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "106",
+   "name": "Politeknik Negeri Padang",
+   "short_name": "PNP",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "107",
+   "name": "Politeknik Negeri Pontianak",
+   "short_name": "POLNEP",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "108",
+   "name": "Politeknik Negeri Samarinda",
+   "short_name": "POLNES",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "111",
+   "name": "Politeknik Negeri Sriwijaya",
+   "short_name": "POLSRI",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "114",
+   "name": "Politeknik Negeri Ujung Pandang",
+   "short_name": "PNUP",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "115",
+   "name": "Politeknik Perikanan Negeri Tual",
+   "short_name": "POLIKANT",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "116",
+   "name": "Politeknik Perkapalan Negeri Surabaya",
+   "short_name": "PPNS",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "117",
+   "name": "Politeknik Pertanian Negeri Kupang",
+   "short_name": "POLITANI Kupang",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "118",
+   "name": "Politeknik Pertanian Negeri Pangkajene Kepulauan",
+   "short_name": "POLITANI Pangkep",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  },
+  {
+   "university_id": "120",
+   "name": "Politeknik Pertanian Negeri Samarinda",
+   "short_name": "POLITANI Samarinda",
+   "kind": "vokasi",
+   "ukt_prodi_existing": "0"
+  }
+ ]
+}

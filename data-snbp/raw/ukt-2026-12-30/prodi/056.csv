@@ -1,0 +1,114 @@
+study_program_id,name,degree,code
+3218,Keperawatan,D3,14401
+3219,Keperawatan Kampus Sumedang,D3,14472
+3220,Survei Pemetaan dan Informasi Geografis,D4,35303
+3221,Administrasi Pendidikan,S1,86204
+3222,Akuntansi,S1,62201
+3223,Arsitektur,S1,23201
+3224,Bahasa dan Sastra Indonesia,S1,79201
+3225,Bahasa dan Sastra Inggris,S1,79202
+3226,Bimbingan Dan Konseling,S1,86201
+3227,Biologi,S1,46201
+3228,Bisnis Digital,S1,61209
+3229,Desain Komunikasi Visual,S1,90241
+3230,Desain Produk Industri Kampus Tasikmalaya,S1,90231
+3231,Film dan Televisi,S1,91362
+3232,Fisika,S1,45201
+3233,Gizi,S1,13211
+3234,Ilmu Ekonomi dan Keuangan Islam,S1,60204
+3235,Ilmu Hukum,S1,74201
+3236,Ilmu Keolahragaan,S1,89201
+3237,Ilmu Komputer,S1,55201
+3238,Ilmu Komunikasi,S1,70201
+3239,Ilmu Pendidikan Agama Islam,S1,86208
+3240,Industri Pariwisata,S1,93272
+3241,Kedokteran,S1,11203
+3242,Kepelatihan Fisik Olahraga,S1,85272
+3243,Keperawatan,S1,14201
+3244,Keperawatan Kampus Sumedang,S1,14203
+3245,Kewirausahaan Kampus Tasikmalaya,S1,94202
+3246,Kimia,S1,47201
+3247,Logistik Kelautan,S1,63215
+3248,Manajemen,S1,61201
+3249,Manajemen Industri Katering,S1,93203
+3250,Manajemen Pemasaran Pariwisata,S1,93201
+3251,Manajemen Resort dan Leisure,S1,93202
+3252,Matematika,S1,44201
+3253,Mekatronika dan Kecerdasan Buatan Kampus Purwakarta,S1,21204
+3254,Musik,S1,91221
+3302,PGPAUD Kampus Cibiru,S1,86280
+3303,PGPAUD Kampus Purwakarta,S1,86281
+3304,PGPAUD Kampus Serang,S1,86282
+3305,PGPAUD Kampus Tasikmalaya,S1,86283
+3306,PGSD Kampus Cibiru,S1,86284
+3307,PGSD Kampus Purwakarta,S1,86285
+3308,PGSD Kampus Serang,S1,86286
+3309,PGSD Kampus Sumedang,S1,86287
+3310,PGSD Kampus Tasikmalaya,S1,86288
+3311,PGSD Pendidikan Jasmani,S1,89202
+3312,PGSD Penjas Kampus Sumedang,S1,89270
+3255,Pendidikan Akuntansi,S1,87209
+3256,Pendidikan Bahasa Arab,S1,88204
+3257,Pendidikan Bahasa Dan Sastra Indonesia,S1,88201
+3258,Pendidikan Bahasa Inggris,S1,88203
+3259,Pendidikan Bahasa Jepang,S1,88205
+3260,Pendidikan Bahasa Jerman,S1,88207
+3261,Pendidikan Bahasa Korea,S1,88213
+3262,Pendidikan Bahasa Perancis,S1,88206
+3263,Pendidikan Bahasa Sunda,S1,88202
+3264,Pendidikan Biologi,S1,84205
+3265,Pendidikan Bisnis,S1,87210
+3266,Pendidikan Ekonomi,S1,87203
+3267,Pendidikan Fisika,S1,84203
+3268,Pendidikan Geografi,S1,87202
+3269,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+3270,Pendidikan Guru Sekolah Dasar,S1,86206
+3272,Pendidikan IPA,S1,84201
+3273,Pendidikan IPS,S1,87220
+3271,Pendidikan Ilmu Komputer,S1,83207
+3274,"Pendidikan Jasmani, Kesehatan Dan Rekreasi",S1,85201
+3275,Pendidikan Kelautan dan Perikanan Kampus Serang,S1,54249
+3276,Pendidikan Kepelatihan Olahraga,S1,85202
+3277,Pendidikan Kesejahteraan Keluarga,S1,83206
+3278,Pendidikan Khusus,S1,86202
+3279,Pendidikan Kimia,S1,84204
+3280,Pendidikan Manajemen Perkantoran,S1,87211
+3281,Pendidikan Masyarakat,S1,86205
+3282,Pendidikan Matematika,S1,84202
+3283,Pendidikan Multimedia Kampus Cibiru,S1,90343
+3284,Pendidikan Pancasila Dan Kewarganegaraan,S1,87205
+3285,Pendidikan Pariwisata,S1,85205
+3286,Pendidikan Sejarah,S1,87201
+3287,Pendidikan Seni Musik,S1,88209
+3288,Pendidikan Seni Rupa,S1,88210
+3289,Pendidikan Seni Tari,S1,88216
+3290,Pendidikan Sistem dan Teknologi Informasi Kampus Purwakarta,S1,59201
+3291,Pendidikan Sosiologi,S1,87204
+3292,Pendidikan Tata Boga,S1,83211
+3293,Pendidikan Tata Busana,S1,83212
+3294,Pendidikan Teknik Arsitektur,S1,83208
+3295,Pendidikan Teknik Bangunan,S1,83205
+3296,Pendidikan Teknik Elektro,S1,83201
+3297,Pendidikan Teknik Mesin,S1,83203
+3298,Pendidikan Teknik Otomasi Industri dan Robotika,S1,56203
+3299,Pendidikan Teknik Otomotif,S1,83204
+3300,Pendidikan Teknologi Agroindustri,S1,84211
+3301,Perpustakaan dan Sains Informasi,S1,71201
+3313,Psikologi,S1,73201
+3314,Rekayasa Perangkat Lunak,S1,58201
+3315,Sains Informasi Geografi,S1,25201
+3316,Sistem Informasi Kelautan,S1,54241
+3317,Sistem Telekomunikasi,S1,20202
+3318,Teknik Elektro,S1,20201
+3319,Teknik Energi Terbarukan,S1,21202
+3320,Teknik Kimia,S1,24201
+3321,Teknik Komputer,S1,56202
+3322,Teknik Logistik,S1,63315
+3323,Teknik Sipil,S1,22201
+3324,Teknologi Pangan,S1,41221
+3325,Teknologi Pendidikan,S1,86203
+3326,Ners,profesi,14901
+3327,Pendidikan Profesi Dokter,profesi,11903
+3328,Pendidikan Profesi Guru,profesi,86904
+3329,Profesi Ners Kampus Sumedang,profesi,14902
+3330,Program Profesi Insinyur,profesi,23907

@@ -1,0 +1,66 @@
+study_program_id,name,degree,code
+4332,Akuntansi,D3,62401
+4333,Perpajakan,D3,62402
+4334,Perpustakaan,D3,71401
+4335,Pengelolaan Perhotelan,D4,93309
+4336,Administrasi Publik,S1,63203
+4337,Agribisnis,S1,54201
+4338,Agroekoteknologi,S1,54211
+4339,Akuakultur,S1,54250
+4340,Akuntansi,S1,62201
+4341,Antropologi Budaya,S1,82201
+4342,Arkeologi,S1,81201
+4343,Arsitektur,S1,23201
+4344,Arsitektur Lanskap,S1,54214
+4345,Biologi,S1,46201
+4346,Ekonomi,S1,87220
+4347,Farmasi,S1,48201
+4348,Fisika,S1,45201
+4349,Fisioterapi,S1,11202
+4350,Hubungan Internasional,S1,84201
+4351,Ilmu Hukum,S1,74201
+4352,Ilmu Kelautan,S1,54241
+4353,Ilmu Komunikasi,S1,70201
+4354,Ilmu Politik,S1,67201
+4355,Ilmu Sejarah,S1,80201
+4356,Industri Perjalanan Wisata,S1,93201
+4357,Informatika,S1,55200
+4358,Kedokteran,S1,11203
+4359,Kedokteran Hewan,S1,54268
+4360,Keperawatan,S1,14206
+4361,Kesehatan Masyarakat,S1,13201
+4362,Kimia,S1,47201
+4363,Manajemen,S1,61201
+4364,Manajemen Sumberdaya Perairan,S1,54242
+4365,Matematika,S1,44201
+4366,Pariwisata,S1,93207
+4367,Pendidikan Dokter,S1,11201
+4368,Pendidikan Dokter Gigi,S1,12201
+4369,Perpustakaan dan Sains Informasi,S1,71203
+4370,Peternakan,S1,54231
+4371,Psikologi,S1,73201
+4372,Sastra Bali,S1,79212
+4373,Sastra Indonesia,S1,79201
+4374,Sastra Inggris,S1,79202
+4375,Sastra Jawa Kuno,S1,79222
+4376,Sastra Jepang,S1,79204
+4377,Sosiologi,S1,69201
+4378,Teknik Elektro,S1,20201
+4379,Teknik Industri,S1,26201
+4380,Teknik Lingkungan,S1,352045
+4381,Teknik Mesin,S1,21201
+4382,Teknik Pertanian dan Biosistem,S1,80203
+4383,Teknik Sipil,S1,22201
+4384,Teknologi Industri Pertanian,S1,41211
+4385,Teknologi Informasi,S1,59201
+4386,Teknologi Pangan,S1,41221
+4387,Pendidikan Profesi Akuntan,profesi,62902
+4388,Pendidikan Profesi Arsitek,profesi,23906
+4389,Pendidikan Profesi Dokter,profesi,11903
+4390,Pendidikan Profesi Dokter Hewan,profesi,54963
+4391,Pendidikan Profesi Fisioterapi,profesi,11904
+4392,Pendidikan Profesi Ners,profesi,14905
+4393,Profesi Apoteker,profesi,48901
+4394,Profesi Dokter,profesi,11901
+4395,Profesi Dokter Gigi,profesi,12901
+4396,Program Profesi Insinyur,profesi,23902

@@ -1,0 +1,819 @@
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+STOP HTTP 503 https://www.snpmb.id/ajax/id:010100/master:2
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 1/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 2/5
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 1/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 2/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 3/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 4/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 5/5
+Prov. D.I. Yogyakarta: 0 kab/kota
+Prov. Jawa Timur: 38 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:060000/master:1 percobaan 1/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:060000/master:1 percobaan 2/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:060000/master:1 percobaan 3/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:060000/master:1 percobaan 4/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:060000/master:1 percobaan 5/5
+Prov. Aceh: 0 kab/kota
+Prov. Sumatera Utara: 33 kab/kota
+Prov. Sumatera Barat: 19 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:090000/master:1 percobaan 1/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:090000/master:1 percobaan 2/5
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:090000/master:1 percobaan 3/5
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 1/3
+  gagal HTTP 504 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 2/3
+  gagal HTTP 504 https://www.snpmb.id/ajax/id:040000/master:1 percobaan 3/3
+Prov. D.I. Yogyakarta: 0 kab/kota
+Prov. Jawa Timur: 38 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:060000/master:1 percobaan 1/3
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:060000/master:1 percobaan 2/3
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:060000/master:1 percobaan 3/3
+Prov. Aceh: 0 kab/kota
+Prov. Sumatera Utara: 33 kab/kota
+Prov. Sumatera Barat: 19 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:090000/master:1 percobaan 1/3
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:090000/master:1 percobaan 2/3
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:090000/master:1 percobaan 3/3
+Prov. Riau: 0 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:100000/master:1 percobaan 1/3
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:100000/master:1 percobaan 2/3
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:100000/master:1 percobaan 3/3
+Prov. Jambi: 0 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:110000/master:1 percobaan 1/3
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:110000/master:1 percobaan 2/3
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:110000/master:1 percobaan 3/3
+Prov. Sumatera Selatan: 0 kab/kota
+Prov. Lampung: 15 kab/kota
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:130000/master:1 percobaan 1/3
+  gagal HTTP 502 https://www.snpmb.id/ajax/id:130000/master:1 percobaan 2/3
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+Prov. D.I. Yogyakarta: 5 kab/kota
+Prov. Jawa Timur: 38 kab/kota
+Prov. Aceh: 23 kab/kota
+Prov. Sumatera Utara: 33 kab/kota
+Prov. Sumatera Barat: 19 kab/kota
+Prov. Riau: 12 kab/kota
+Prov. Jambi: 11 kab/kota
+Prov. Sumatera Selatan: 17 kab/kota
+Prov. Lampung: 15 kab/kota
+Prov. Kalimantan Barat: 14 kab/kota
+Prov. Kalimantan Tengah: 14 kab/kota
+Prov. Kalimantan Selatan: 13 kab/kota
+Prov. Kalimantan Timur: 10 kab/kota
+Prov. Sulawesi Utara: 15 kab/kota
+Prov. Sulawesi Tengah: 13 kab/kota
+Prov. Sulawesi Selatan: 24 kab/kota
+Prov. Sulawesi Tenggara: 17 kab/kota
+Prov. Maluku: 11 kab/kota
+Prov. Bali: 9 kab/kota
+Prov. Nusa Tenggara Barat: 10 kab/kota
+Prov. Nusa Tenggara Timur: 22 kab/kota
+Prov. Papua: 9 kab/kota
+Prov. Bengkulu: 10 kab/kota
+Prov. Maluku Utara: 10 kab/kota
+Prov. Banten: 8 kab/kota
+Prov. Kepulauan Bangka Belitung: 7 kab/kota
+Prov. Gorontalo: 6 kab/kota
+Prov. Kepulauan Riau: 7 kab/kota
+Prov. Papua Barat: 7 kab/kota
+Prov. Sulawesi Barat: 6 kab/kota
+Prov. Kalimantan Utara: 5 kab/kota
+Luar Negeri: 12 kab/kota
+Prov. Papua Tengah: 8 kab/kota
+  gagal HTTP 504 https://snpmb.id/ajax/id:370000/master:1 percobaan 1/3
+Prov. Papua Selatan: 4 kab/kota
+  gagal HTTP 502 https://snpmb.id/ajax/id:380000/master:1 percobaan 1/3
+  gagal HTTP 504 https://snpmb.id/ajax/id:380000/master:1 percobaan 2/3
+  gagal HTTP 504 https://snpmb.id/ajax/id:380000/master:1 percobaan 3/3
+Prov. Papua Pegunungan: 0 kab/kota
+Prov. Papua Barat Daya: 6 kab/kota
+total kab/kota: 518
+  gagal HTTP 504 https://snpmb.id/ajax/id:010100/master:2 percobaan 1/3
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 1/3
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 2/3
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 3/3
+  8/518 kab, 2059 sekolah, gagal=2
+  10/518 kab, 2906 sekolah, gagal=2
+  gagal HTTP 504 https://snpmb.id/ajax/id:021200/master:2 percobaan 1/3
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+Prov. D.I. Yogyakarta: 5 kab/kota
+Prov. Jawa Timur: 38 kab/kota
+Prov. Aceh: 23 kab/kota
+Prov. Sumatera Utara: 33 kab/kota
+Prov. Sumatera Barat: 19 kab/kota
+Prov. Riau: 12 kab/kota
+Prov. Jambi: 11 kab/kota
+Prov. Sumatera Selatan: 17 kab/kota
+Prov. Lampung: 15 kab/kota
+Prov. Kalimantan Barat: 14 kab/kota
+Prov. Kalimantan Tengah: 14 kab/kota
+Prov. Kalimantan Selatan: 13 kab/kota
+Prov. Kalimantan Timur: 10 kab/kota
+Prov. Sulawesi Utara: 15 kab/kota
+Prov. Sulawesi Tengah: 13 kab/kota
+Prov. Sulawesi Selatan: 24 kab/kota
+Prov. Sulawesi Tenggara: 17 kab/kota
+Prov. Maluku: 11 kab/kota
+Prov. Bali: 9 kab/kota
+Prov. Nusa Tenggara Barat: 10 kab/kota
+Prov. Nusa Tenggara Timur: 22 kab/kota
+Prov. Papua: 9 kab/kota
+Prov. Bengkulu: 10 kab/kota
+Prov. Maluku Utara: 10 kab/kota
+Prov. Banten: 8 kab/kota
+Prov. Kepulauan Bangka Belitung: 7 kab/kota
+Prov. Gorontalo: 6 kab/kota
+Prov. Kepulauan Riau: 7 kab/kota
+Prov. Papua Barat: 7 kab/kota
+Prov. Sulawesi Barat: 6 kab/kota
+Prov. Kalimantan Utara: 5 kab/kota
+Luar Negeri: 12 kab/kota
+Prov. Papua Tengah: 8 kab/kota
+Prov. Papua Selatan: 4 kab/kota
+  gagal HTTP 504 https://snpmb.id/ajax/id:380000/master:1 percobaan 1/3
+  gagal HTTP 504 https://snpmb.id/ajax/id:380000/master:1 percobaan 2/3
+  gagal HTTP 504 https://snpmb.id/ajax/id:380000/master:1 percobaan 3/3
+Prov. Papua Pegunungan: 0 kab/kota
+Prov. Papua Barat Daya: 6 kab/kota
+total kab/kota: 518
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 1/3
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 2/3
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 3/3
+  8/518 kab, 2059 sekolah, gagal=2
+  10/518 kab, 2906 sekolah, gagal=2
+  gagal HTTP 504 https://snpmb.id/ajax/id:022000/master:2 percobaan 1/3
+  gagal HTTP 504 https://snpmb.id/ajax/id:022000/master:2 percobaan 2/3
+  gagal HTTP 504 https://snpmb.id/ajax/id:022000/master:2 percobaan 3/3
+  20/518 kab, 5069 sekolah, gagal=3
+  gagal HTTP 504 https://snpmb.id/ajax/id:022300/master:2 percobaan 1/3
+  gagal HTTP 504 https://snpmb.id/ajax/id:026200/master:2 percobaan 1/3
+  gagal HTTP 504 https://snpmb.id/ajax/id:026200/master:2 percobaan 2/3
+=== pass lanjut 2026-12-29T09:18:07Z retry2 ===
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+Prov. D.I. Yogyakarta: 5 kab/kota
+Prov. Jawa Timur: 38 kab/kota
+Prov. Aceh: 23 kab/kota
+Prov. Sumatera Utara: 33 kab/kota
+Prov. Sumatera Barat: 19 kab/kota
+Prov. Riau: 12 kab/kota
+Prov. Jambi: 11 kab/kota
+Prov. Sumatera Selatan: 17 kab/kota
+Prov. Lampung: 15 kab/kota
+Prov. Kalimantan Barat: 14 kab/kota
+Prov. Kalimantan Tengah: 14 kab/kota
+Prov. Kalimantan Selatan: 13 kab/kota
+Prov. Kalimantan Timur: 10 kab/kota
+Prov. Sulawesi Utara: 15 kab/kota
+Prov. Sulawesi Tengah: 13 kab/kota
+Prov. Sulawesi Selatan: 24 kab/kota
+Prov. Sulawesi Tenggara: 17 kab/kota
+Prov. Maluku: 11 kab/kota
+Prov. Bali: 9 kab/kota
+Prov. Nusa Tenggara Barat: 10 kab/kota
+Prov. Nusa Tenggara Timur: 22 kab/kota
+Prov. Papua: 9 kab/kota
+Prov. Bengkulu: 10 kab/kota
+Prov. Maluku Utara: 10 kab/kota
+Prov. Banten: 8 kab/kota
+Prov. Kepulauan Bangka Belitung: 7 kab/kota
+Prov. Gorontalo: 6 kab/kota
+Prov. Kepulauan Riau: 7 kab/kota
+Prov. Papua Barat: 7 kab/kota
+Prov. Sulawesi Barat: 6 kab/kota
+Prov. Kalimantan Utara: 5 kab/kota
+Luar Negeri: 12 kab/kota
+Prov. Papua Tengah: 8 kab/kota
+Prov. Papua Selatan: 4 kab/kota
+  gagal HTTP 504 https://snpmb.id/ajax/id:380000/master:1 percobaan 1/2
+  gagal HTTP 504 https://snpmb.id/ajax/id:380000/master:1 percobaan 2/2
+Prov. Papua Pegunungan: 0 kab/kota
+Prov. Papua Barat Daya: 6 kab/kota
+total kab/kota: 518
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 1/2
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 2/2
+  8/518 kab, 2059 sekolah, gagal=2
+  10/518 kab, 2906 sekolah, gagal=2
+  gagal HTTP 504 https://snpmb.id/ajax/id:022000/master:2 percobaan 1/2
+  gagal HTTP 504 https://snpmb.id/ajax/id:022000/master:2 percobaan 2/2
+  20/518 kab, 5069 sekolah, gagal=3
+  gagal HTTP 504 https://snpmb.id/ajax/id:026200/master:2 percobaan 1/2
+  gagal HTTP 504 https://snpmb.id/ajax/id:026200/master:2 percobaan 2/2
+  27/518 kab, 6533 sekolah, gagal=4
+  30/518 kab, 7162 sekolah, gagal=4
+=== pass lanjut2 2026-12-29T09:22:35Z timeout20 ===
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+Prov. D.I. Yogyakarta: 5 kab/kota
+Prov. Jawa Timur: 38 kab/kota
+Prov. Aceh: 23 kab/kota
+Prov. Sumatera Utara: 33 kab/kota
+Prov. Sumatera Barat: 19 kab/kota
+Prov. Riau: 12 kab/kota
+Prov. Jambi: 11 kab/kota
+Prov. Sumatera Selatan: 17 kab/kota
+Prov. Lampung: 15 kab/kota
+Prov. Kalimantan Barat: 14 kab/kota
+Prov. Kalimantan Tengah: 14 kab/kota
+Prov. Kalimantan Selatan: 13 kab/kota
+Prov. Kalimantan Timur: 10 kab/kota
+Prov. Sulawesi Utara: 15 kab/kota
+Prov. Sulawesi Tengah: 13 kab/kota
+Prov. Sulawesi Selatan: 24 kab/kota
+Prov. Sulawesi Tenggara: 17 kab/kota
+Prov. Maluku: 11 kab/kota
+Prov. Bali: 9 kab/kota
+Prov. Nusa Tenggara Barat: 10 kab/kota
+Prov. Nusa Tenggara Timur: 22 kab/kota
+Prov. Papua: 9 kab/kota
+Prov. Bengkulu: 10 kab/kota
+Prov. Maluku Utara: 10 kab/kota
+Prov. Banten: 8 kab/kota
+Prov. Kepulauan Bangka Belitung: 7 kab/kota
+Prov. Gorontalo: 6 kab/kota
+Prov. Kepulauan Riau: 7 kab/kota
+Prov. Papua Barat: 7 kab/kota
+Prov. Sulawesi Barat: 6 kab/kota
+Prov. Kalimantan Utara: 5 kab/kota
+Luar Negeri: 12 kab/kota
+Prov. Papua Tengah: 8 kab/kota
+Prov. Papua Selatan: 4 kab/kota
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:380000/master:1 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:380000/master:1 percobaan 2/2
+Prov. Papua Pegunungan: 0 kab/kota
+Prov. Papua Barat Daya: 6 kab/kota
+total kab/kota: 518
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 1/2
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 2/2
+  8/518 kab, 2059 sekolah, gagal=2
+  10/518 kab, 2906 sekolah, gagal=2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:022000/master:2 percobaan 1/2
+  gagal HTTP 502 https://snpmb.id/ajax/id:022000/master:2 percobaan 2/2
+  20/518 kab, 5069 sekolah, gagal=3
+  gagal HTTP 503 https://snpmb.id/ajax/id:026200/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:026200/master:2 percobaan 2/2
+  27/518 kab, 6533 sekolah, gagal=4
+  30/518 kab, 7162 sekolah, gagal=4
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:030300/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:030600/master:2 percobaan 1/2
+  40/518 kab, 8106 sekolah, gagal=4
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:031100/master:2 percobaan 1/2
+  50/518 kab, 9097 sekolah, gagal=4
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:032500/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:032500/master:2 percobaan 2/2
+  58/518 kab, 9942 sekolah, gagal=5
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:032700/master:2 percobaan 1/2
+  60/518 kab, 10114 sekolah, gagal=5
+  70/518 kab, 11165 sekolah, gagal=5
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:040400/master:2 percobaan 1/2
+  80/518 kab, 12849 sekolah, gagal=5
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:051100/master:2 percobaan 1/2
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:051100/master:2 percobaan 2/2
+  84/518 kab, 13093 sekolah, gagal=6
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:051300/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:051700/master:2 percobaan 1/2
+  90/518 kab, 13750 sekolah, gagal=6
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052100/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052200/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052200/master:2 percobaan 2/2
+  95/518 kab, 14730 sekolah, gagal=7
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052300/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052300/master:2 percobaan 2/2
+  96/518 kab, 14730 sekolah, gagal=8
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052500/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052600/master:2 percobaan 1/2
+  100/518 kab, 16009 sekolah, gagal=8
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052900/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:056700/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:056700/master:2 percobaan 2/2
+  110/518 kab, 17225 sekolah, gagal=9
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060200/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060400/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060400/master:2 percobaan 2/2
+  115/518 kab, 17536 sekolah, gagal=10
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060500/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060500/master:2 percobaan 2/2
+  116/518 kab, 17536 sekolah, gagal=11
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060700/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060700/master:2 percobaan 2/2
+  118/518 kab, 17585 sekolah, gagal=12
+  120/518 kab, 17706 sekolah, gagal=12
+  gagal HTTP 503 https://snpmb.id/ajax/id:061300/master:2 percobaan 1/2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:061300/master:2 percobaan 2/2
+  122/518 kab, 17794 sekolah, gagal=13
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:061400/master:2 percobaan 1/2
+=== pass lanjut3 2026-12-29T09:44:34Z attempt1 ===
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+Prov. D.I. Yogyakarta: 5 kab/kota
+Prov. Jawa Timur: 38 kab/kota
+Prov. Aceh: 23 kab/kota
+Prov. Sumatera Utara: 33 kab/kota
+Prov. Sumatera Barat: 19 kab/kota
+Prov. Riau: 12 kab/kota
+Prov. Jambi: 11 kab/kota
+Prov. Sumatera Selatan: 17 kab/kota
+Prov. Lampung: 15 kab/kota
+Prov. Kalimantan Barat: 14 kab/kota
+Prov. Kalimantan Tengah: 14 kab/kota
+Prov. Kalimantan Selatan: 13 kab/kota
+Prov. Kalimantan Timur: 10 kab/kota
+Prov. Sulawesi Utara: 15 kab/kota
+Prov. Sulawesi Tengah: 13 kab/kota
+Prov. Sulawesi Selatan: 24 kab/kota
+Prov. Sulawesi Tenggara: 17 kab/kota
+Prov. Maluku: 11 kab/kota
+Prov. Bali: 9 kab/kota
+Prov. Nusa Tenggara Barat: 10 kab/kota
+Prov. Nusa Tenggara Timur: 22 kab/kota
+Prov. Papua: 9 kab/kota
+Prov. Bengkulu: 10 kab/kota
+Prov. Maluku Utara: 10 kab/kota
+Prov. Banten: 8 kab/kota
+Prov. Kepulauan Bangka Belitung: 7 kab/kota
+Prov. Gorontalo: 6 kab/kota
+Prov. Kepulauan Riau: 7 kab/kota
+Prov. Papua Barat: 7 kab/kota
+Prov. Sulawesi Barat: 6 kab/kota
+Prov. Kalimantan Utara: 5 kab/kota
+Luar Negeri: 12 kab/kota
+Prov. Papua Tengah: 8 kab/kota
+Prov. Papua Selatan: 4 kab/kota
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:380000/master:1 percobaan 1/1
+Prov. Papua Pegunungan: 0 kab/kota
+Prov. Papua Barat Daya: 6 kab/kota
+total kab/kota: 518
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 1/1
+  8/518 kab, 2059 sekolah, gagal=2
+  10/518 kab, 2906 sekolah, gagal=2
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:022000/master:2 percobaan 1/1
+  20/518 kab, 5069 sekolah, gagal=3
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:026200/master:2 percobaan 1/1
+  27/518 kab, 6533 sekolah, gagal=4
+  30/518 kab, 7162 sekolah, gagal=4
+  40/518 kab, 8106 sekolah, gagal=4
+  50/518 kab, 9097 sekolah, gagal=4
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:032500/master:2 percobaan 1/1
+  58/518 kab, 9942 sekolah, gagal=5
+  60/518 kab, 10114 sekolah, gagal=5
+  70/518 kab, 11165 sekolah, gagal=5
+  80/518 kab, 12849 sekolah, gagal=5
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:051100/master:2 percobaan 1/1
+  84/518 kab, 13093 sekolah, gagal=6
+  90/518 kab, 13750 sekolah, gagal=6
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052200/master:2 percobaan 1/1
+  95/518 kab, 14730 sekolah, gagal=7
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:052300/master:2 percobaan 1/1
+  96/518 kab, 14730 sekolah, gagal=8
+  100/518 kab, 16009 sekolah, gagal=8
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:056700/master:2 percobaan 1/1
+  110/518 kab, 17225 sekolah, gagal=9
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060400/master:2 percobaan 1/1
+  115/518 kab, 17536 sekolah, gagal=10
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060500/master:2 percobaan 1/1
+  116/518 kab, 17536 sekolah, gagal=11
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:060700/master:2 percobaan 1/1
+  118/518 kab, 17585 sekolah, gagal=12
+  120/518 kab, 17706 sekolah, gagal=12
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:061300/master:2 percobaan 1/1
+  122/518 kab, 17794 sekolah, gagal=13
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:061400/master:2 percobaan 1/1
+  123/518 kab, 17794 sekolah, gagal=14
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:061500/master:2 percobaan 1/1
+  124/518 kab, 17794 sekolah, gagal=15
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:061700/master:2 percobaan 1/1
+  126/518 kab, 17822 sekolah, gagal=16
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:061800/master:2 percobaan 1/1
+  127/518 kab, 17822 sekolah, gagal=17
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:061900/master:2 percobaan 1/1
+  128/518 kab, 17822 sekolah, gagal=18
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:062000/master:2 percobaan 1/1
+  129/518 kab, 17822 sekolah, gagal=19
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:066000/master:2 percobaan 1/1
+  130/518 kab, 17822 sekolah, gagal=20
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:066200/master:2 percobaan 1/1
+  132/518 kab, 17882 sekolah, gagal=21
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:066300/master:2 percobaan 1/1
+  133/518 kab, 17882 sekolah, gagal=22
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:066400/master:2 percobaan 1/1
+  134/518 kab, 17882 sekolah, gagal=23
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:070300/master:2 percobaan 1/1
+  137/518 kab, 18468 sekolah, gagal=24
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:070600/master:2 percobaan 1/1
+  140/518 kab, 18639 sekolah, gagal=25
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:070700/master:2 percobaan 1/1
+  141/518 kab, 18639 sekolah, gagal=26
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:070900/master:2 percobaan 1/1
+  143/518 kab, 18689 sekolah, gagal=27
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:071700/master:2 percobaan 1/1
+  148/518 kab, 18894 sekolah, gagal=28
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:071900/master:2 percobaan 1/1
+  150/518 kab, 18906 sekolah, gagal=29
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:072000/master:2 percobaan 1/1
+  151/518 kab, 18906 sekolah, gagal=30
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:072100/master:2 percobaan 1/1
+  152/518 kab, 18906 sekolah, gagal=31
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:072400/master:2 percobaan 1/1
+  155/518 kab, 19041 sekolah, gagal=32
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:072600/master:2 percobaan 1/1
+  157/518 kab, 19109 sekolah, gagal=33
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:072700/master:2 percobaan 1/1
+  158/518 kab, 19109 sekolah, gagal=34
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:072800/master:2 percobaan 1/1
+  159/518 kab, 19109 sekolah, gagal=35
+  160/518 kab, 19522 sekolah, gagal=35
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:076200/master:2 percobaan 1/1
+  162/518 kab, 19591 sekolah, gagal=36
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:076400/master:2 percobaan 1/1
+  164/518 kab, 19653 sekolah, gagal=37
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:076500/master:2 percobaan 1/1
+  165/518 kab, 19653 sekolah, gagal=38
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:076700/master:2 percobaan 1/1
+  167/518 kab, 19703 sekolah, gagal=39
+  170/518 kab, 19895 sekolah, gagal=39
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:080700/master:2 percobaan 1/1
+  174/518 kab, 20101 sekolah, gagal=40
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:080800/master:2 percobaan 1/1
+  175/518 kab, 20101 sekolah, gagal=41
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:081000/master:2 percobaan 1/1
+  176/518 kab, 20101 sekolah, gagal=42
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:081100/master:2 percobaan 1/1
+  177/518 kab, 20101 sekolah, gagal=43
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:081200/master:2 percobaan 1/1
+  178/518 kab, 20101 sekolah, gagal=44
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:081300/master:2 percobaan 1/1
+  179/518 kab, 20101 sekolah, gagal=45
+  180/518 kab, 20138 sekolah, gagal=45
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:086300/master:2 percobaan 1/1
+  183/518 kab, 20315 sekolah, gagal=46
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:086400/master:2 percobaan 1/1
+  184/518 kab, 20315 sekolah, gagal=47
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:086600/master:2 percobaan 1/1
+  186/518 kab, 20353 sekolah, gagal=48
+  190/518 kab, 20874 sekolah, gagal=48
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:091500/master:2 percobaan 1/1
+  196/518 kab, 21363 sekolah, gagal=49
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:100100/master:2 percobaan 1/1
+  199/518 kab, 21606 sekolah, gagal=50
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:100200/master:2 percobaan 1/1
+  200/518 kab, 21606 sekolah, gagal=51
+  gagal TimeoutError: The read operation timed out https://snpmb.id/ajax/id:100300/master:2 percobaan 1/1
+  201/518 kab, 21606 sekolah, gagal=52
+  gagal HTTP 503 https://snpmb.id/ajax/id:100400/master:2 percobaan 1/1
+  202/518 kab, 21606 sekolah, gagal=53
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:100500/master:2 percobaan 1/1
+  203/518 kab, 21606 sekolah, gagal=54
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:100600/master:2 percobaan 1/1
+  204/518 kab, 21606 sekolah, gagal=55
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:100700/master:2 percobaan 1/1
+  205/518 kab, 21606 sekolah, gagal=56
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:100800/master:2 percobaan 1/1
+  206/518 kab, 21606 sekolah, gagal=57
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:100900/master:2 percobaan 1/1
+  207/518 kab, 21606 sekolah, gagal=58
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:106000/master:2 percobaan 1/1
+  208/518 kab, 21606 sekolah, gagal=59
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:106100/master:2 percobaan 1/1
+  209/518 kab, 21606 sekolah, gagal=60
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:110100/master:2 percobaan 1/1
+  210/518 kab, 21606 sekolah, gagal=61
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:110200/master:2 percobaan 1/1
+  211/518 kab, 21606 sekolah, gagal=62
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:110300/master:2 percobaan 1/1
+  212/518 kab, 21606 sekolah, gagal=63
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:110400/master:2 percobaan 1/1
+  213/518 kab, 21606 sekolah, gagal=64
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:110500/master:2 percobaan 1/1
+  214/518 kab, 21606 sekolah, gagal=65
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:110600/master:2 percobaan 1/1
+  215/518 kab, 21606 sekolah, gagal=66
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:110700/master:2 percobaan 1/1
+  216/518 kab, 21606 sekolah, gagal=67
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:110800/master:2 percobaan 1/1
+  217/518 kab, 21606 sekolah, gagal=68
+  gagal URLError: <urlopen error timed out> https://snpmb.id/ajax/id:110900/master:2 percobaan 1/1
+=== pass lanjut4 2026-12-29T10:28:12Z sesudah jeda ===
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+Prov. D.I. Yogyakarta: 5 kab/kota
+Prov. Jawa Timur: 38 kab/kota
+Prov. Aceh: 23 kab/kota
+Prov. Sumatera Utara: 33 kab/kota
+Prov. Sumatera Barat: 19 kab/kota
+Prov. Riau: 12 kab/kota
+Prov. Jambi: 11 kab/kota
+Prov. Sumatera Selatan: 17 kab/kota
+Prov. Lampung: 15 kab/kota
+Prov. Kalimantan Barat: 14 kab/kota
+Prov. Kalimantan Tengah: 14 kab/kota
+Prov. Kalimantan Selatan: 13 kab/kota
+Prov. Kalimantan Timur: 10 kab/kota
+Prov. Sulawesi Utara: 15 kab/kota
+Prov. Sulawesi Tengah: 13 kab/kota
+Prov. Sulawesi Selatan: 24 kab/kota
+Prov. Sulawesi Tenggara: 17 kab/kota
+Prov. Maluku: 11 kab/kota
+Prov. Bali: 9 kab/kota
+Prov. Nusa Tenggara Barat: 10 kab/kota
+Prov. Nusa Tenggara Timur: 22 kab/kota
+Prov. Papua: 9 kab/kota
+Prov. Bengkulu: 10 kab/kota
+Prov. Maluku Utara: 10 kab/kota
+Prov. Banten: 8 kab/kota
+Prov. Kepulauan Bangka Belitung: 7 kab/kota
+Prov. Gorontalo: 6 kab/kota
+Prov. Kepulauan Riau: 7 kab/kota
+Prov. Papua Barat: 7 kab/kota
+Prov. Sulawesi Barat: 6 kab/kota
+Prov. Kalimantan Utara: 5 kab/kota
+Luar Negeri: 12 kab/kota
+Prov. Papua Tengah: 8 kab/kota
+Prov. Papua Selatan: 4 kab/kota
+Prov. Papua Pegunungan: 8 kab/kota
+Prov. Papua Barat Daya: 6 kab/kota
+total kab/kota: 526
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 1/1
+  8/526 kab, 2059 sekolah, gagal=1
+  10/526 kab, 2906 sekolah, gagal=1
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:022000/master:2 percobaan 1/1
+  20/526 kab, 5069 sekolah, gagal=2
+  30/526 kab, 7236 sekolah, gagal=2
+  40/526 kab, 8180 sekolah, gagal=2
+  50/526 kab, 9171 sekolah, gagal=2
+  60/526 kab, 10254 sekolah, gagal=2
+  70/526 kab, 11305 sekolah, gagal=2
+  80/526 kab, 12989 sekolah, gagal=2
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:051100/master:2 percobaan 1/1
+  84/526 kab, 13233 sekolah, gagal=3
+  90/526 kab, 13890 sekolah, gagal=3
+  100/526 kab, 16460 sekolah, gagal=3
+  110/526 kab, 17727 sekolah, gagal=3
+  120/526 kab, 18396 sekolah, gagal=3
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:061500/master:2 percobaan 1/1
+  124/526 kab, 18570 sekolah, gagal=4
+  130/526 kab, 18744 sekolah, gagal=4
+  140/526 kab, 19852 sekolah, gagal=4
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:070900/master:2 percobaan 1/1
+  143/526 kab, 20002 sekolah, gagal=5
+  150/526 kab, 20368 sekolah, gagal=5
+  160/526 kab, 21343 sekolah, gagal=5
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:076700/master:2 percobaan 1/1
+  167/526 kab, 21615 sekolah, gagal=6
+  170/526 kab, 21807 sekolah, gagal=6
+  180/526 kab, 22344 sekolah, gagal=6
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:086600/master:2 percobaan 1/1
+  186/526 kab, 22593 sekolah, gagal=7
+  190/526 kab, 23114 sekolah, gagal=7
+  200/526 kab, 24027 sekolah, gagal=7
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:100700/master:2 percobaan 1/1
+  205/526 kab, 24303 sekolah, gagal=8
+  210/526 kab, 24666 sekolah, gagal=8
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:110200/master:2 percobaan 1/1
+  211/526 kab, 24666 sekolah, gagal=9
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:110500/master:2 percobaan 1/1
+  214/526 kab, 24823 sekolah, gagal=10
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:110800/master:2 percobaan 1/1
+  217/526 kab, 25019 sekolah, gagal=11
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:111000/master:2 percobaan 1/1
+  219/526 kab, 25069 sekolah, gagal=12
+  220/526 kab, 25095 sekolah, gagal=12
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:116300/master:2 percobaan 1/1
+  226/526 kab, 25504 sekolah, gagal=13
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:120400/master:2 percobaan 1/1
+  230/526 kab, 26006 sekolah, gagal=14
+  240/526 kab, 26810 sekolah, gagal=14
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:130100/master:2 percobaan 1/1
+  242/526 kab, 26867 sekolah, gagal=15
+  250/526 kab, 27342 sekolah, gagal=15
+  260/526 kab, 28015 sekolah, gagal=15
+  270/526 kab, 28371 sekolah, gagal=15
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:150200/master:2 percobaan 1/1
+  271/526 kab, 28371 sekolah, gagal=16
+  280/526 kab, 28708 sekolah, gagal=16
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:156100/master:2 percobaan 1/1
+  282/526 kab, 28776 sekolah, gagal=17
+  290/526 kab, 29272 sekolah, gagal=17
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:170600/master:2 percobaan 1/1
+  298/526 kab, 29607 sekolah, gagal=18
+  300/526 kab, 29635 sekolah, gagal=18
+  310/526 kab, 30016 sekolah, gagal=18
+  320/526 kab, 30522 sekolah, gagal=18
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:190200/master:2 percobaan 1/1
+  322/526 kab, 30615 sekolah, gagal=19
+  330/526 kab, 31195 sekolah, gagal=19
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:191700/master:2 percobaan 1/1
+  337/526 kab, 31477 sekolah, gagal=20
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:192600/master:2 percobaan 1/1
+  340/526 kab, 31592 sekolah, gagal=21
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:200500/master:2 percobaan 1/1
+  349/526 kab, 32243 sekolah, gagal=22
+  350/526 kab, 32277 sekolah, gagal=22
+  360/526 kab, 32626 sekolah, gagal=22
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:206100/master:2 percobaan 1/1
+  361/526 kab, 32626 sekolah, gagal=23
+  370/526 kab, 33075 sekolah, gagal=23
+  380/526 kab, 33465 sekolah, gagal=23
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:230500/master:2 percobaan 1/1
+  386/526 kab, 34607 sekolah, gagal=24
+  390/526 kab, 34910 sekolah, gagal=24
+  400/526 kab, 35561 sekolah, gagal=24
+  410/526 kab, 36016 sekolah, gagal=24
+  420/526 kab, 36307 sekolah, gagal=24
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:260100/master:2 percobaan 1/1
+  423/526 kab, 36371 sekolah, gagal=25
+  430/526 kab, 36586 sekolah, gagal=25
+  440/526 kab, 37111 sekolah, gagal=25
+  450/526 kab, 39271 sekolah, gagal=25
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:296000/master:2 percobaan 1/1
+  457/526 kab, 39437 sekolah, gagal=26
+  460/526 kab, 39553 sekolah, gagal=26
+  470/526 kab, 40011 sekolah, gagal=26
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:321100/master:2 percobaan 1/1
+  476/526 kab, 40106 sekolah, gagal=27
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:330100/master:2 percobaan 1/1
+  478/526 kab, 40116 sekolah, gagal=28
+  480/526 kab, 40238 sekolah, gagal=28
+  490/526 kab, 40540 sekolah, gagal=28
+  500/526 kab, 40554 sekolah, gagal=28
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:370100/master:2 percobaan 1/1
+  509/526 kab, 40696 sekolah, gagal=29
+  510/526 kab, 40710 sekolah, gagal=29
+  520/526 kab, 40852 sekolah, gagal=29
+SELESAI kab=526/526 sekolah=40999 gagal=29
+=== pass retry gagal 2026-12-29T10:54:58Z ===
+provinsi: 39
+Prov. D.K.I. Jakarta: 6 kab/kota
+Prov. Jawa Barat: 27 kab/kota
+Prov. Jawa Tengah: 35 kab/kota
+Prov. D.I. Yogyakarta: 5 kab/kota
+Prov. Jawa Timur: 38 kab/kota
+Prov. Aceh: 23 kab/kota
+Prov. Sumatera Utara: 33 kab/kota
+Prov. Sumatera Barat: 19 kab/kota
+Prov. Riau: 12 kab/kota
+Prov. Jambi: 11 kab/kota
+Prov. Sumatera Selatan: 17 kab/kota
+Prov. Lampung: 15 kab/kota
+Prov. Kalimantan Barat: 14 kab/kota
+Prov. Kalimantan Tengah: 14 kab/kota
+Prov. Kalimantan Selatan: 13 kab/kota
+Prov. Kalimantan Timur: 10 kab/kota
+Prov. Sulawesi Utara: 15 kab/kota
+Prov. Sulawesi Tengah: 13 kab/kota
+Prov. Sulawesi Selatan: 24 kab/kota
+Prov. Sulawesi Tenggara: 17 kab/kota
+Prov. Maluku: 11 kab/kota
+Prov. Bali: 9 kab/kota
+Prov. Nusa Tenggara Barat: 10 kab/kota
+Prov. Nusa Tenggara Timur: 22 kab/kota
+Prov. Papua: 9 kab/kota
+Prov. Bengkulu: 10 kab/kota
+Prov. Maluku Utara: 10 kab/kota
+Prov. Banten: 8 kab/kota
+Prov. Kepulauan Bangka Belitung: 7 kab/kota
+Prov. Gorontalo: 6 kab/kota
+Prov. Kepulauan Riau: 7 kab/kota
+Prov. Papua Barat: 7 kab/kota
+Prov. Sulawesi Barat: 6 kab/kota
+Prov. Kalimantan Utara: 5 kab/kota
+Luar Negeri: 12 kab/kota
+Prov. Papua Tengah: 8 kab/kota
+Prov. Papua Selatan: 4 kab/kota
+Prov. Papua Pegunungan: 8 kab/kota
+Prov. Papua Barat Daya: 6 kab/kota
+total kab/kota: 526
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:020600/master:2 percobaan 1/1
+  8/526 kab, 2059 sekolah, gagal=1
+  10/526 kab, 2906 sekolah, gagal=1
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:022000/master:2 percobaan 1/1
+  20/526 kab, 5069 sekolah, gagal=2
+  30/526 kab, 7236 sekolah, gagal=2
+  40/526 kab, 8180 sekolah, gagal=2
+  50/526 kab, 9171 sekolah, gagal=2
+  60/526 kab, 10254 sekolah, gagal=2
+  70/526 kab, 11305 sekolah, gagal=2
+  80/526 kab, 12989 sekolah, gagal=2
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:051100/master:2 percobaan 1/1
+  84/526 kab, 13233 sekolah, gagal=3
+  90/526 kab, 13890 sekolah, gagal=3
+  100/526 kab, 16460 sekolah, gagal=3
+  110/526 kab, 17727 sekolah, gagal=3
+  120/526 kab, 18396 sekolah, gagal=3
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:061500/master:2 percobaan 1/1
+  124/526 kab, 18570 sekolah, gagal=4
+  130/526 kab, 18744 sekolah, gagal=4
+  140/526 kab, 19852 sekolah, gagal=4
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:070900/master:2 percobaan 1/1
+  143/526 kab, 20002 sekolah, gagal=5
+  150/526 kab, 20368 sekolah, gagal=5
+  160/526 kab, 21343 sekolah, gagal=5
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:076700/master:2 percobaan 1/1
+  167/526 kab, 21615 sekolah, gagal=6
+  170/526 kab, 21807 sekolah, gagal=6
+  180/526 kab, 22344 sekolah, gagal=6
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:086600/master:2 percobaan 1/1
+  186/526 kab, 22593 sekolah, gagal=7
+  190/526 kab, 23114 sekolah, gagal=7
+  200/526 kab, 24027 sekolah, gagal=7
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:100700/master:2 percobaan 1/1
+  205/526 kab, 24303 sekolah, gagal=8
+  210/526 kab, 24666 sekolah, gagal=8
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:110200/master:2 percobaan 1/1
+  211/526 kab, 24666 sekolah, gagal=9
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:110500/master:2 percobaan 1/1
+  214/526 kab, 24823 sekolah, gagal=10
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:110800/master:2 percobaan 1/1
+  217/526 kab, 25019 sekolah, gagal=11
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:111000/master:2 percobaan 1/1
+  219/526 kab, 25069 sekolah, gagal=12
+  220/526 kab, 25095 sekolah, gagal=12
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:116300/master:2 percobaan 1/1
+  226/526 kab, 25504 sekolah, gagal=13
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:120400/master:2 percobaan 1/1
+  230/526 kab, 26006 sekolah, gagal=14
+  240/526 kab, 26810 sekolah, gagal=14
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:130100/master:2 percobaan 1/1
+  242/526 kab, 26867 sekolah, gagal=15
+  250/526 kab, 27342 sekolah, gagal=15
+  260/526 kab, 28015 sekolah, gagal=15
+  270/526 kab, 28371 sekolah, gagal=15
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:150200/master:2 percobaan 1/1
+  271/526 kab, 28371 sekolah, gagal=16
+  280/526 kab, 28708 sekolah, gagal=16
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:156100/master:2 percobaan 1/1
+  282/526 kab, 28776 sekolah, gagal=17
+  290/526 kab, 29272 sekolah, gagal=17
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:170600/master:2 percobaan 1/1
+  298/526 kab, 29607 sekolah, gagal=18
+  300/526 kab, 29635 sekolah, gagal=18
+  310/526 kab, 30016 sekolah, gagal=18
+  320/526 kab, 30522 sekolah, gagal=18
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:190200/master:2 percobaan 1/1
+  322/526 kab, 30615 sekolah, gagal=19
+  330/526 kab, 31195 sekolah, gagal=19
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:191700/master:2 percobaan 1/1
+  337/526 kab, 31477 sekolah, gagal=20
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:192600/master:2 percobaan 1/1
+  340/526 kab, 31592 sekolah, gagal=21
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:200500/master:2 percobaan 1/1
+  349/526 kab, 32243 sekolah, gagal=22
+  350/526 kab, 32277 sekolah, gagal=22
+  360/526 kab, 32626 sekolah, gagal=22
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:206100/master:2 percobaan 1/1
+  361/526 kab, 32626 sekolah, gagal=23
+  370/526 kab, 33075 sekolah, gagal=23
+  380/526 kab, 33465 sekolah, gagal=23
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:230500/master:2 percobaan 1/1
+  386/526 kab, 34607 sekolah, gagal=24
+  390/526 kab, 34910 sekolah, gagal=24
+  400/526 kab, 35561 sekolah, gagal=24
+  410/526 kab, 36016 sekolah, gagal=24
+  420/526 kab, 36307 sekolah, gagal=24
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:260100/master:2 percobaan 1/1
+  423/526 kab, 36371 sekolah, gagal=25
+  430/526 kab, 36586 sekolah, gagal=25
+  440/526 kab, 37111 sekolah, gagal=25
+  450/526 kab, 39271 sekolah, gagal=25
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:296000/master:2 percobaan 1/1
+  457/526 kab, 39437 sekolah, gagal=26
+  460/526 kab, 39553 sekolah, gagal=26
+  470/526 kab, 40011 sekolah, gagal=26
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:321100/master:2 percobaan 1/1
+  476/526 kab, 40106 sekolah, gagal=27
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:330100/master:2 percobaan 1/1
+  478/526 kab, 40116 sekolah, gagal=28
+  480/526 kab, 40238 sekolah, gagal=28
+  490/526 kab, 40540 sekolah, gagal=28
+  500/526 kab, 40554 sekolah, gagal=28
+  gagal decode: Expecting value: line 1 column 1 (char 0) https://snpmb.id/ajax/id:370100/master:2 percobaan 1/1
+  509/526 kab, 40696 sekolah, gagal=29
+  510/526 kab, 40710 sekolah, gagal=29
+  520/526 kab, 40852 sekolah, gagal=29
+SELESAI kab=526/526 sekolah=40999 gagal=29

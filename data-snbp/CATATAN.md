@@ -1,0 +1,1 @@
+- User 2026-12-27: kategori data tertutup (nilai rapor PDSS, peringkat, nama eligible, bobot PTN, indeks sekolah, nilai minimum lolos, TKA per siswa) tidak usah disebut lagi dalam daftar status data SNBP.

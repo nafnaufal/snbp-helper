@@ -1,0 +1,57 @@
+study_program_id,name,degree,code
+3401,Bahasa Jepang,D3,79404
+3402,Agribisnis,S1,54201
+3403,Agrobisnis Perikanan,S1,54245
+3404,Agronomi,S1,54204
+3405,Agroteknologi,S1,54211
+3406,Akuntansi,S1,62201
+3407,Antropologi Sosial,S1,82201
+3408,Arsitektur,S1,23201
+3409,Biologi,S1,46201
+3410,Budidaya Perairan,S1,54243
+3411,Ekonomi Pembangunan,S1,60201
+3412,Farmasi,S1,48201
+3413,Fisika,S1,45201
+3414,Ilmu Administrasi Negara,S1,63201
+3415,Ilmu Administrasi Niaga,S1,63211
+3416,Ilmu Hukum,S1,74201
+3417,Ilmu Kelautan,S1,54241
+3418,Ilmu Keperawatan,S1,14201
+3419,Ilmu Kesehatan Masyarakat,S1,13201
+3420,Ilmu Komunikasi,S1,70201
+3421,Ilmu Pemerintahan,S1,65201
+3422,Ilmu Perpustakaan,S1,71201
+3423,Ilmu Politik,S1,67201
+3424,Ilmu Sejarah,S1,80201
+3425,Ilmu Tanah,S1,54294
+3426,Kehutanan,S1,54251
+3427,Kimia,S1,47201
+3428,Manajemen,S1,61201
+3429,Manajemen Sumber Daya Perairan,S1,54242
+3430,Matematika,S1,44201
+3431,Pemanfaatan Sumber Daya Perikanan,S1,54246
+3432,Pendidikan Dokter,S1,11201
+3433,Pendidikan Dokter Gigi,S1,12201
+3434,Perencanaan Wilayah Dan Kota,S1,35201
+3435,Peternakan,S1,54231
+3436,Proteksi Tanaman,S1,54295
+3437,Sastra Indonesia,S1,79201
+3438,Sastra Inggris,S1,79202
+3439,Sastra Jerman,S1,79206
+3440,Sistem Informasi,S1,57201
+3441,Sosiologi,S1,69201
+3442,Teknik Elektro,S1,20201
+3443,Teknik Industri,S1,26201
+3444,Teknik Informatika,S1,55201
+3445,Teknik Lingkungan,S1,352045
+3446,Teknik Mesin,S1,21201
+3447,Teknik Pertanian,S1,41201
+3448,Teknik Sipil,S1,22201
+3449,Teknologi Hasil Perikanan,S1,54244
+3450,Teknologi Pangan,S1,41231
+3451,Pendidikan Profesi Apoteker,profesi,48901
+3452,Profesi Akuntan,profesi,62901
+3453,Profesi Dokter,profesi,11901
+3454,Profesi Dokter Gigi,profesi,12901
+3455,Profesi Ners,profesi,14901
+3456,Program Profesi Insinyur,profesi,23902

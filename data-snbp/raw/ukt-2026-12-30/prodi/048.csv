@@ -1,0 +1,126 @@
+study_program_id,name,degree,code
+2632,Administrasi Negara,D4,63301
+2633,Analisis Performa Olahraga,D4,85212
+2634,Arsitektur Bangunan Gedung,D4,54319
+2635,Desain Grafis,D4,90342
+2636,Kepelatihan Olahraga,D4,85206
+2637,Manajemen Informatika,D4,57301
+2638,Produksi Media,D4,90347
+2639,Rekayasa Multimedia Edukasi Digital,D4,90354
+2640,Tata Boga,D4,62305
+2641,Tata Busana,D4,94410
+2642,Teknik Listrik,D4,20305
+2643,Teknik Mesin,D4,21302
+2644,Teknik Sipil,D4,22305
+2645,Teknologi Rekayasa Otomotif,D4,21304
+2646,Transportasi,D4,39301
+2647,Agribisnis Digital,S1,54228
+2648,Akuakultur,S1,54250
+2649,Akuntansi,S1,62201
+2650,Akuntansi (Kampus Kabupaten Magetan),S1,62213
+2651,Bimbingan Dan Konseling,S1,86201
+2652,Bimbingan dan Konseling (Kampus Kabupaten Magetan),S1,862011
+2653,Biologi,S1,46201
+2654,Biosains Hewan,S1,46207
+2655,Bioteknologi,S1,54207
+2656,Bisnis Digital,S1,61209
+2657,Desain Komunikasi Visual,S1,90241
+2658,Ekonomi,S1,87220
+2659,Ekonomi Islam,S1,60202
+2660,Film dan Animasi,S1,91261
+2661,Fisika,S1,45201
+2662,Fisioterapi,S1,11202
+2663,Gizi,S1,13211
+2664,Hubungan Internasional,S1,64201
+2665,Ilmu Administrasi Negara,S1,63201
+2666,Ilmu Administrasi Negara (PSDKU Magetan),S1,63208
+2667,Ilmu Hukum,S1,74201
+2668,Ilmu Hukum (Kampus Kabupaten Magetan),S1,74209
+2669,Ilmu Keolahragaan,S1,89201
+2670,Ilmu Komunikasi,S1,70201
+2671,Ilmu Komunikasi (Kampus Kabupaten Magetan),S1,70207
+2672,Ilmu Politik,S1,67201
+2673,Informatika (Kampus Kabupaten Magetan),S1,55214
+2674,Kebidanan,S1,15903
+2675,Kecerdasan Artifisial,S1,55283
+2676,Kedokteran,S1,11203
+2677,Kedokteran Gigi,S1,12201
+2678,Keperawatan,S1,14206
+2679,Kimia,S1,47201
+2680,Manajemen,S1,61201
+2681,Manajemen (Kampus Kabupaten Magetan),S1,61223
+2682,Manajemen Olahraga,S1,89301
+2683,Manajemen Pendidikan,S1,86204
+2684,Masase,S1,89204
+2685,Matematika,S1,44201
+2686,Musik,S1,91223
+2687,Pariwisata,S1,93207
+2688,Pendidikan Administrasi Perkantoran,S1,87210
+2689,Pendidikan Akuntansi,S1,87209
+2690,Pendidikan Bahasa Dan Sastra Indonesia,S1,88201
+2692,Pendidikan Bahasa Dan Sastra Jawa,S1,88202
+2693,Pendidikan Bahasa Inggris,S1,88203
+2694,Pendidikan Bahasa Jepang,S1,88205
+2695,Pendidikan Bahasa Jerman,S1,88207
+2696,Pendidikan Bahasa Mandarin,S1,88208
+2691,Pendidikan Bahasa dan Sastra Indonesia (Kampus Kabupaten Magetan),S1,882011
+2697,Pendidikan Biologi,S1,84205
+2698,Pendidikan Bisnis,S1,87207
+2699,Pendidikan Ekonomi,S1,87203
+2700,Pendidikan Fisika,S1,84203
+2701,Pendidikan Geografi,S1,87202
+2702,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+2703,Pendidikan Guru Pendidikan Anak Usia Dini (Kampus Kabupaten Magetan),S1,86252
+2704,Pendidikan Guru Sekolah Dasar,S1,86206
+2705,Pendidikan Guru Sekolah Dasar (Kampus Kabupaten Magetan),S1,86243
+2707,Pendidikan IPS,S1,84207
+2706,Pendidikan Ilmu Pengetahuan Alam,S1,84208
+2708,"Pendidikan Jasmani, Kesehatan, dan Rekreasi",S1,85201
+2709,"Pendidikan Jasmani, Kesehatan, dan Rekreasi (Kampus Kabupaten Magetan)",S1,85208
+2710,Pendidikan Kepelatihan Olahraga,S1,85202
+2711,Pendidikan Kepelatihan Olahraga (Kampus Kabupaten Magetan),S1,85304
+2712,Pendidikan Kimia,S1,84204
+2713,Pendidikan Luar Biasa,S1,86202
+2714,Pendidikan Luar Sekolah,S1,86205
+2715,Pendidikan Matematika,S1,84202
+2716,Pendidikan Matematika (Kampus Kabupaten Magetan),S1,84212
+2717,Pendidikan Pancasila Dan Kewarganegaraan,S1,87205
+2718,Pendidikan Sejarah,S1,87201
+2719,"Pendidikan Seni Drama, Tari Dan Musik",S1,88209
+2720,Pendidikan Seni Rupa,S1,88210
+2721,Pendidikan Tata Boga,S1,83211
+2722,Pendidikan Tata Busana,S1,83212
+2723,Pendidikan Tata Rias,S1,83213
+2724,Pendidikan Tata Rias (Kampus Kabupaten Magetan),S1,83214
+2725,Pendidikan Teknik Bangunan,S1,83205
+2726,Pendidikan Teknik Elektro,S1,83201
+2727,Pendidikan Teknik Mesin,S1,83203
+2728,Pendidikan Teknologi Informasi,S1,83207
+2729,Pendidikan Vokasional Teknologi Otomotif,S1,85213
+2730,Perencanaan Wilayah dan Kota,S1,35201
+2731,Psikologi,S1,73201
+2732,Sains Aktuaria,S1,94207
+2733,Sains Data,S1,49202
+2734,Sastra Indonesia,S1,79201
+2735,Sastra Inggris,S1,79202
+2736,Sastra Inggris (Kampus Kabupaten Magetan),S1,79221
+2737,Sastra Jerman,S1,79206
+2738,Seni Rupa Murni,S1,90201
+2739,Sistem Informasi,S1,57201
+2740,Sosiologi,S1,69201
+2741,Teknik Elektro,S1,20201
+2742,Teknik Informatika,S1,55202
+2743,Teknik Mesin,S1,21201
+2744,Teknik Metalurgi,S1,27201
+2745,Teknik Pertambangan,S1,31201
+2746,Teknik Sipil,S1,22201
+2747,Teknologi Pangan dan Hasil Pertanian,S1,41223
+2748,Teknologi Pendidikan,S1,86203
+2749,Teknologi Pendidikan (Kampus Kabupaten Magetan),S1,862031
+2750,Ners,profesi,14901
+2751,Pendidikan Profesi Akuntan,profesi,62902
+2752,Pendidikan Profesi Bidan,profesi,15901
+2753,Pendidikan Profesi Dokter,profesi,11903
+2754,Pendidikan Profesi Dokter Gigi,profesi,12902
+2755,Pendidikan Profesi Guru,profesi,86904
+2756,Program Profesi Insinyur,profesi,23907

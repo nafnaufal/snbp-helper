@@ -1,0 +1,17 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 200 OK
+date: Wed, 30 Dec 2026 12:31:54 GMT
+server: Apache
+permissions-policy: geolocation=(),midi=(),sync-xhr=(),microphone=(),camera=(),magnetometer=(),gyroscope=(),fullscreen=(self),payment=()
+cache-control: max-age=604800
+expires: Wed, 06 Jan 2027 12:31:54 GMT
+vary: Accept-Encoding,User-Agent
+strict-transport-security: max-age=16000000; includeSubDomains; preload
+content-type: text/html; charset=UTF-8
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+transfer-encoding: chunked
+

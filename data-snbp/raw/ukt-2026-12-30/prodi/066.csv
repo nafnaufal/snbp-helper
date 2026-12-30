@@ -1,0 +1,54 @@
+study_program_id,name,degree,code
+3822,Administrasi Pajak,D3,61403
+3823,Akuntansi,D3,62401
+3824,Keperawatan,D3,14401
+3825,Manajemen Pemasaran,D3,61404
+3826,Perbankan dan Keuangan,D3,61406
+3827,Administrasi Publik,S1,63201
+3828,Agribisnis,S1,54201
+3829,Agroekoteknologi,S1,54211
+3830,Akuntansi,S1,62201
+3831,Bimbingan Dan Konseling,S1,86201
+3832,Ekonomi Pembangunan,S1,60201
+3833,Ekonomi Syariah,S1,60202
+3834,Gizi,S1,13211
+3835,Hukum,S1,74201
+3836,Ilmu Kelautan,S1,54241
+3837,Ilmu Keolahragaan,S1,89201
+3838,Ilmu Komunikasi,S1,70201
+3839,Ilmu Pemerintahan,S1,65201
+3840,Ilmu Perikanan,S1,54247
+3841,Informatika,S1,55201
+3842,Kedokteran,S1,11201
+3843,Keperawatan,S1,14201
+3844,Manajemen,S1,61201
+3845,Pendidikan Bahasa Indonesia,S1,88201
+3846,Pendidikan Bahasa Inggris,S1,88203
+3847,Pendidikan Biologi,S1,84205
+3848,Pendidikan Fisika,S1,84203
+3849,Pendidikan Guru Pendidikan Anak Usia Dini,S1,86207
+3850,Pendidikan Guru Sekolah Dasar,S1,86206
+3851,Pendidikan Ilmu Pengetahuan Alam,S1,84201
+3852,Pendidikan Khusus,S1,86202
+3853,Pendidikan Kimia,S1,84204
+3854,Pendidikan Matematika,S1,84202
+3855,Pendidikan Non Formal,S1,86205
+3856,Pendidikan Pancasila dan Kewarganegaraan,S1,87205
+3857,Pendidikan Sejarah,S1,87201
+3858,Pendidikan Seni Pertunjukan,S1,88214
+3859,Pendidikan Sosiologi,S1,87204
+3860,Pendidikan Vokasional Teknik Elektro,S1,83201
+3861,Pendidikan Vokasional Teknik Mesin,S1,83203
+3862,Peternakan,S1,54231
+3863,Statistika,S1,49201
+3864,Teknik Elektro,S1,20201
+3865,Teknik Industri,S1,26201
+3866,Teknik Kimia,S1,24201
+3867,Teknik Mesin,S1,21201
+3868,Teknik Metalurgi,S1,27201
+3869,Teknik Sipil,S1,22201
+3870,Teknologi Pangan,S1,41221
+3871,Pendidikan Profesi Dokter,profesi,11901
+3872,Pendidikan Profesi Guru,profesi,86904
+3873,Pendidikan Profesi Ners,profesi,14901
+3874,Program Profesi Insinyur,profesi,23907

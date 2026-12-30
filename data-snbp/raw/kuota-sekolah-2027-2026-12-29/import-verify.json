@@ -1,0 +1,30 @@
+{
+  "master_schools_before": 40245,
+  "schools_total_after": 43237,
+  "schools_distinct_npsn": 43237,
+  "quota_rows_db": 65273,
+  "quota_schools_db": 40996,
+  "fk_check": [],
+  "accreditation_counts": {
+    "B": 17795,
+    "A": 13139,
+    "": 1523,
+    "C": 7948,
+    "Tidak Terakreditasi": 407,
+    "Sertifikat Kedaluwarsa": 184
+  },
+  "pct_counts": {
+    "30.0": 17795,
+    "40.0": 13139,
+    "20.0": 10062
+  },
+  "kab": 497,
+  "schools_seen": 40996,
+  "quota_rows": 65273,
+  "new_schools": 2992,
+  "dup_npsn": 0,
+  "unmatched_region": 0,
+  "form_inferred": 2613,
+  "form_null": 379,
+  "no_data_entries": 3
+}

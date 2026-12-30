@@ -1,0 +1,1827 @@
+{
+  "20100189": {
+    "nama sekolah": "SMAS KRISTEN KANAAN JAKARTA",
+    "npsn": "20100189",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-05-25",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "25"
+    },
+    "kuota siswa": {
+      "Umum": "10"
+    }
+  },
+  "20100165": {
+    "nama sekolah": "SMKN 31 JAKARTA",
+    "npsn": "20100165",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Akuntansi dan Keuangan Lembaga": "70",
+      "Pemasaran": "34",
+      "Animasi": "35",
+      "Desain Komunikasi Visual": "36",
+      "Manajemen Perkantoran dan Layanan Bisnis": "36"
+    },
+    "kuota siswa": {
+      "Akuntansi dan Keuangan Lembaga": "28",
+      "Pemasaran": "14",
+      "Animasi": "14",
+      "Desain Komunikasi Visual": "15",
+      "Manajemen Perkantoran dan Layanan Bisnis": "15"
+    }
+  },
+  "20108383": {
+    "nama sekolah": "SMA SANTA URSULA",
+    "npsn": "20108383",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "248"
+    },
+    "kuota siswa": {
+      "Umum": "100"
+    }
+  },
+  "20100286": {
+    "nama sekolah": "SMKS YAPERMAS JAKARTA",
+    "npsn": "20100286",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "1900-01-01",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Pemasaran": "112",
+      "Akuntansi dan Keuangan Lembaga": "36"
+    },
+    "kuota siswa": {
+      "Pemasaran": "34",
+      "Akuntansi dan Keuangan Lembaga": "11"
+    }
+  },
+  "20100115": {
+    "nama sekolah": "SMKS MUHAMMADIYAH 1 JAKARTA",
+    "npsn": "20100115",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Teknik Jaringan Komputer dan Telekomunikasi": "99",
+      "Teknik Ketenagalistrikan": "33",
+      "Teknik Otomotif": "120"
+    },
+    "kuota siswa": {
+      "Teknik Jaringan Komputer dan Telekomunikasi": "40",
+      "Teknik Ketenagalistrikan": "14",
+      "Teknik Otomotif": "48"
+    }
+  },
+  "20100288": {
+    "nama sekolah": "SMK YP IPPI PETOJO",
+    "npsn": "20100288",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Akuntansi dan Keuangan Lembaga": "37",
+      "Pemasaran": "37",
+      "Pengembangan Perangkat Lunak dan Gim": "27",
+      "Manajemen Perkantoran dan Layanan Bisnis": "75",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "74"
+    },
+    "kuota siswa": {
+      "Akuntansi dan Keuangan Lembaga": "15",
+      "Pemasaran": "15",
+      "Pengembangan Perangkat Lunak dan Gim": "11",
+      "Manajemen Perkantoran dan Layanan Bisnis": "30",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "30"
+    }
+  },
+  "20100157": {
+    "nama sekolah": "SMKN 44 JAKARTA",
+    "npsn": "20100157",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Pemasaran": "66",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "36",
+      "Manajemen Perkantoran dan Layanan Bisnis": "71",
+      "Akuntansi dan Keuangan Lembaga": "36"
+    },
+    "kuota siswa": {
+      "Pemasaran": "27",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "15",
+      "Manajemen Perkantoran dan Layanan Bisnis": "29",
+      "Akuntansi dan Keuangan Lembaga": "15"
+    }
+  },
+  "20100303": {
+    "nama sekolah": "SMKS STRADA 1 JAKARTA",
+    "npsn": "20100303",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "1900-01-01",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Desain Komunikasi Visual": "70",
+      "Akuntansi dan Keuangan Lembaga": "55"
+    },
+    "kuota siswa": {
+      "Desain Komunikasi Visual": "21",
+      "Akuntansi dan Keuangan Lembaga": "17"
+    }
+  },
+  "60725437": {
+    "nama sekolah": "MAS AL QALAM",
+    "npsn": "60725437",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2026-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "13"
+    },
+    "kuota siswa": {
+      "Umum": "4"
+    }
+  },
+  "20100182": {
+    "nama sekolah": "SMAS MUHAMMADIYAH 2 JAKARTA",
+    "npsn": "20100182",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "113"
+    },
+    "kuota siswa": {
+      "Umum": "46"
+    }
+  },
+  "20100296": {
+    "nama sekolah": "SMK TAMANSISWA 2",
+    "npsn": "20100296",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Teknik Jaringan Komputer dan Telekomunikasi": "73",
+      "Teknik Mesin": "33",
+      "Teknik Otomotif": "135",
+      "Teknik Ketenagalistrikan": "28",
+      "Pengembangan Perangkat Lunak dan Gim": "70"
+    },
+    "kuota siswa": {
+      "Teknik Jaringan Komputer dan Telekomunikasi": "30",
+      "Teknik Mesin": "14",
+      "Teknik Otomotif": "54",
+      "Teknik Ketenagalistrikan": "12",
+      "Pengembangan Perangkat Lunak dan Gim": "28"
+    }
+  },
+  "60725008": {
+    "nama sekolah": "MAS JAMIAT KHEIR",
+    "npsn": "60725008",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "17"
+    },
+    "kuota siswa": {
+      "Umum": "7"
+    }
+  },
+  "20100490": {
+    "nama sekolah": "SMAS PSKD 1 JAKARTA",
+    "npsn": "20100490",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "70"
+    },
+    "kuota siswa": {
+      "Umum": "28"
+    }
+  },
+  "20100484": {
+    "nama sekolah": "SMA AT-TAQWA",
+    "npsn": "20100484",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "22"
+    },
+    "kuota siswa": {
+      "Umum": "9"
+    }
+  },
+  "20108507": {
+    "nama sekolah": "SMA ST. BELLARMINUS",
+    "npsn": "20108507",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-09-18",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "36"
+    },
+    "kuota siswa": {
+      "Umum": "15"
+    }
+  },
+  "20100159": {
+    "nama sekolah": "SMKN 16 JAKARTA",
+    "npsn": "20100159",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Pemasaran": "33",
+      "Desain Komunikasi Visual": "36",
+      "Akuntansi dan Keuangan Lembaga": "72",
+      "Manajemen Perkantoran dan Layanan Bisnis": "70"
+    },
+    "kuota siswa": {
+      "Pemasaran": "14",
+      "Desain Komunikasi Visual": "15",
+      "Akuntansi dan Keuangan Lembaga": "29",
+      "Manajemen Perkantoran dan Layanan Bisnis": "28"
+    }
+  },
+  "20100131": {
+    "nama sekolah": "SMK AT TAQWA",
+    "npsn": "20100131",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "1900-01-01",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Pemasaran": "8",
+      "Akuntansi dan Keuangan Lembaga": "3"
+    },
+    "kuota siswa": {
+      "Pemasaran": "4",
+      "Akuntansi dan Keuangan Lembaga": "2"
+    }
+  },
+  "20109970": {
+    "nama sekolah": "SLBN 3 JAKARTA",
+    "npsn": "20109970",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2026-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "69889008": {
+    "nama sekolah": "SMTK BETHEL JAKARTA",
+    "npsn": "69889008",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-12-12",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "SMAK Bimas Kristen - IPS": "44"
+    },
+    "kuota siswa": {
+      "SMAK Bimas Kristen - IPS": "18"
+    }
+  },
+  "20108509": {
+    "nama sekolah": "SMK MUHAMMADIYAH 5",
+    "npsn": "20108509",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Pemasaran": "55",
+      "Akuntansi dan Keuangan Lembaga": "27",
+      "Desain Komunikasi Visual": "46"
+    },
+    "kuota siswa": {
+      "Pemasaran": "17",
+      "Akuntansi dan Keuangan Lembaga": "9",
+      "Desain Komunikasi Visual": "14"
+    }
+  },
+  "20100294": {
+    "nama sekolah": "SMKS TAMAN SISWA 1 JAKARTA",
+    "npsn": "20100294",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Broadcasting dan Perfilman": "32",
+      "Akuntansi dan Keuangan Lembaga": "66",
+      "Manajemen Perkantoran dan Layanan Bisnis": "101",
+      "Pemasaran": "71"
+    },
+    "kuota siswa": {
+      "Broadcasting dan Perfilman": "13",
+      "Akuntansi dan Keuangan Lembaga": "27",
+      "Manajemen Perkantoran dan Layanan Bisnis": "41",
+      "Pemasaran": "29"
+    }
+  },
+  "20100161": {
+    "nama sekolah": "SMKN 2 JAKARTA",
+    "npsn": "20100161",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Desain Komunikasi Visual": "71",
+      "Manajemen Perkantoran dan Layanan Bisnis": "35",
+      "Akuntansi dan Keuangan Lembaga": "34",
+      "Pengembangan Perangkat Lunak dan Gim": "72",
+      "Pemasaran": "35"
+    },
+    "kuota siswa": {
+      "Desain Komunikasi Visual": "29",
+      "Manajemen Perkantoran dan Layanan Bisnis": "14",
+      "Akuntansi dan Keuangan Lembaga": "14",
+      "Pengembangan Perangkat Lunak dan Gim": "29",
+      "Pemasaran": "14"
+    }
+  },
+  "20100210": {
+    "nama sekolah": "SMAN 5 JAKARTA",
+    "npsn": "20100210",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "280"
+    },
+    "kuota siswa": {
+      "Umum": "112"
+    }
+  },
+  "20100175": {
+    "nama sekolah": "SMAS ADVENT SALEMBA",
+    "npsn": "20100175",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-05-25",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "70"
+    },
+    "kuota siswa": {
+      "Umum": "28"
+    }
+  },
+  "20100167": {
+    "nama sekolah": "SMKN 38 JAKARTA",
+    "npsn": "20100167",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-12-12",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Kuliner": "70",
+      "Busana": "69",
+      "Perhotelan": "71"
+    },
+    "kuota siswa": {
+      "Kuliner": "28",
+      "Busana": "28",
+      "Perhotelan": "29"
+    }
+  },
+  "20100213": {
+    "nama sekolah": "SMAS TRIWIBAWA JAKARTA",
+    "npsn": "20100213",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "54"
+    },
+    "kuota siswa": {
+      "Umum": "17"
+    }
+  },
+  "20100153": {
+    "nama sekolah": "SMKS PGRI 4 JAKARTA",
+    "npsn": "20100153",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Akuntansi dan Keuangan Lembaga": "9",
+      "Manajemen Perkantoran dan Layanan Bisnis": "16",
+      "Pemasaran": "9"
+    },
+    "kuota siswa": {
+      "Akuntansi dan Keuangan Lembaga": "3",
+      "Manajemen Perkantoran dan Layanan Bisnis": "5",
+      "Pemasaran": "3"
+    }
+  },
+  "20100117": {
+    "nama sekolah": "SMK JAKARTA DUA",
+    "npsn": "20100117",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "10",
+      "Pemasaran": "9",
+      "Akuntansi dan Keuangan Lembaga": "5"
+    },
+    "kuota siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "3",
+      "Pemasaran": "3",
+      "Akuntansi dan Keuangan Lembaga": "2"
+    }
+  },
+  "20100193": {
+    "nama sekolah": "SMAS  PERGURUAN KSATRYA",
+    "npsn": "20100193",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "174"
+    },
+    "kuota siswa": {
+      "Umum": "70"
+    }
+  },
+  "20100199": {
+    "nama sekolah": "SMAN 68 JAKARTA",
+    "npsn": "20100199",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "283"
+    },
+    "kuota siswa": {
+      "Umum": "114"
+    }
+  },
+  "20100140": {
+    "nama sekolah": "SMK AL-IHSAN",
+    "npsn": "20100140",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "66"
+    },
+    "kuota siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "20"
+    }
+  },
+  "20100173": {
+    "nama sekolah": "SMAS PASKALIS",
+    "npsn": "20100173",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "44"
+    },
+    "kuota siswa": {
+      "Umum": "18"
+    }
+  },
+  "20100158": {
+    "nama sekolah": "SMKN 14 JAKARTA",
+    "npsn": "20100158",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-05-25",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Akuntansi dan Keuangan Lembaga": "72",
+      "Manajemen Perkantoran dan Layanan Bisnis": "71",
+      "Pemasaran": "72",
+      "Desain Komunikasi Visual": "108"
+    },
+    "kuota siswa": {
+      "Akuntansi dan Keuangan Lembaga": "29",
+      "Manajemen Perkantoran dan Layanan Bisnis": "29",
+      "Pemasaran": "29",
+      "Desain Komunikasi Visual": "44"
+    }
+  },
+  "20100196": {
+    "nama sekolah": "SMAS TAMAN MADYA 5 JAKARTA",
+    "npsn": "20100196",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "110"
+    },
+    "kuota siswa": {
+      "Umum": "44"
+    }
+  },
+  "20100156": {
+    "nama sekolah": "SMKN 54 JAKARTA",
+    "npsn": "20100156",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Teknik Jaringan Komputer dan Telekomunikasi": "70",
+      "Teknik Otomotif": "139",
+      "Teknik Ketenagalistrikan": "66"
+    },
+    "kuota siswa": {
+      "Teknik Jaringan Komputer dan Telekomunikasi": "28",
+      "Teknik Otomotif": "56",
+      "Teknik Ketenagalistrikan": "27"
+    }
+  },
+  "20100108": {
+    "nama sekolah": "SMK JAKARTA PUSAT 1",
+    "npsn": "20100108",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-09-18",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Pemasaran": "67",
+      "Akuntansi dan Keuangan Lembaga": "63",
+      "Pengembangan Perangkat Lunak dan Gim": "68",
+      "Manajemen Perkantoran dan Layanan Bisnis": "69"
+    },
+    "kuota siswa": {
+      "Pemasaran": "27",
+      "Akuntansi dan Keuangan Lembaga": "26",
+      "Pengembangan Perangkat Lunak dan Gim": "28",
+      "Manajemen Perkantoran dan Layanan Bisnis": "28"
+    }
+  },
+  "20100170": {
+    "nama sekolah": "SMA KANISIUS",
+    "npsn": "20100170",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "247"
+    },
+    "kuota siswa": {
+      "Umum": "99"
+    }
+  },
+  "20100198": {
+    "nama sekolah": "SMA SANTA THERESIA",
+    "npsn": "20100198",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "162"
+    },
+    "kuota siswa": {
+      "Umum": "65"
+    }
+  },
+  "20100505": {
+    "nama sekolah": "SMAS ISLAM AL - JIHAD JAKARTA",
+    "npsn": "20100505",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "27"
+    },
+    "kuota siswa": {
+      "Umum": "9"
+    }
+  },
+  "20100185": {
+    "nama sekolah": "SMAS KARTINI 1 JAKARTA",
+    "npsn": "20100185",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "134"
+    },
+    "kuota siswa": {
+      "Umum": "54"
+    }
+  },
+  "20100139": {
+    "nama sekolah": "SMKS FRANCISKUS 2",
+    "npsn": "20100139",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2027-10-20",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Akuntansi dan Keuangan Lembaga": "29"
+    },
+    "kuota siswa": {
+      "Akuntansi dan Keuangan Lembaga": "9"
+    }
+  },
+  "20100179": {
+    "nama sekolah": "SMAS SANTO PAULUS JAKARTA",
+    "npsn": "20100179",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "1900-01-01",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "28"
+    },
+    "kuota siswa": {
+      "Umum": "9"
+    }
+  },
+  "20100164": {
+    "nama sekolah": "SMKN 3 JAKARTA",
+    "npsn": "20100164",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "69",
+      "Pemasaran": "36",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "36",
+      "Akuntansi dan Keuangan Lembaga": "69"
+    },
+    "kuota siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "28",
+      "Pemasaran": "15",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "15",
+      "Akuntansi dan Keuangan Lembaga": "28"
+    }
+  },
+  "20107251": {
+    "nama sekolah": "Sekolah Menengah Atas Universal",
+    "npsn": "20107251",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2030-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Ilmu Pengetahuan Sosial": "13",
+      "MIPA": "30"
+    },
+    "kuota siswa": {
+      "Ilmu Pengetahuan Sosial": "6",
+      "MIPA": "12"
+    }
+  },
+  "20100211": {
+    "nama sekolah": "SMAN 4 JAKARTA",
+    "npsn": "20100211",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "208"
+    },
+    "kuota siswa": {
+      "Umum": "84"
+    }
+  },
+  "20108510": {
+    "nama sekolah": "SMK JAYAWISATA 1",
+    "npsn": "20108510",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Perhotelan": "15",
+      "Usaha Layanan Pariwisata": "13",
+      "Kuliner": "17"
+    },
+    "kuota siswa": {
+      "Perhotelan": "5",
+      "Usaha Layanan Pariwisata": "4",
+      "Kuliner": "6"
+    }
+  },
+  "20100299": {
+    "nama sekolah": "SMK SANTA MARIA",
+    "npsn": "20100299",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Busana": "16",
+      "Desain Komunikasi Visual": "46",
+      "Kuliner": "55"
+    },
+    "kuota siswa": {
+      "Busana": "7",
+      "Desain Komunikasi Visual": "19",
+      "Kuliner": "22"
+    }
+  },
+  "20100190": {
+    "nama sekolah": "SMA KRISTEN KARUNIA",
+    "npsn": "20100190",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "25"
+    },
+    "kuota siswa": {
+      "Umum": "10"
+    }
+  },
+  "20100282": {
+    "nama sekolah": "SMKS PSKD 1 JAKARTA",
+    "npsn": "20100282",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2027-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Desain Komunikasi Visual": "6"
+    },
+    "kuota siswa": {
+      "Desain Komunikasi Visual": "2"
+    }
+  },
+  "20100174": {
+    "nama sekolah": "SMAS PERGURUAN NASIONAL JAKARTA",
+    "npsn": "20100174",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2030-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "41"
+    },
+    "kuota siswa": {
+      "Umum": "13"
+    }
+  },
+  "20107252": {
+    "nama sekolah": "SMK BUNDA MULIA 1",
+    "npsn": "20107252",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Usaha Layanan Pariwisata": "32",
+      "Akuntansi dan Keuangan Lembaga": "18",
+      "Desain Komunikasi Visual": "73"
+    },
+    "kuota siswa": {
+      "Usaha Layanan Pariwisata": "13",
+      "Akuntansi dan Keuangan Lembaga": "8",
+      "Desain Komunikasi Visual": "30"
+    }
+  },
+  "20100195": {
+    "nama sekolah": "SMAS MUHAMMADIYAH 1 JAKARTA",
+    "npsn": "20100195",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "125"
+    },
+    "kuota siswa": {
+      "Umum": "50"
+    }
+  },
+  "20100162": {
+    "nama sekolah": "SMKN 21 JAKARTA",
+    "npsn": "20100162",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Pengembangan Perangkat Lunak dan Gim": "30",
+      "Akuntansi dan Keuangan Lembaga": "36",
+      "Manajemen Perkantoran dan Layanan Bisnis": "71",
+      "Pemasaran": "29"
+    },
+    "kuota siswa": {
+      "Pengembangan Perangkat Lunak dan Gim": "12",
+      "Akuntansi dan Keuangan Lembaga": "15",
+      "Manajemen Perkantoran dan Layanan Bisnis": "29",
+      "Pemasaran": "12"
+    }
+  },
+  "20107258": {
+    "nama sekolah": "SMKS STRADA JAKARTA",
+    "npsn": "20107258",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Teknik Otomotif": "49",
+      "Teknik Mesin": "30",
+      "Pengembangan Perangkat Lunak dan Gim": "68",
+      "Teknik Elektronika": "55"
+    },
+    "kuota siswa": {
+      "Teknik Otomotif": "20",
+      "Teknik Mesin": "12",
+      "Pengembangan Perangkat Lunak dan Gim": "28",
+      "Teknik Elektronika": "22"
+    }
+  },
+  "69981907": {
+    "nama sekolah": "SMK Global Multimedia",
+    "npsn": "69981907",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Desain Komunikasi Visual": "86"
+    },
+    "kuota siswa": {
+      "Desain Komunikasi Visual": "26"
+    }
+  },
+  "20100119": {
+    "nama sekolah": "SMK AL IRSYAD",
+    "npsn": "20100119",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Akuntansi dan Keuangan Lembaga": "27",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "50"
+    },
+    "kuota siswa": {
+      "Akuntansi dan Keuangan Lembaga": "9",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "15"
+    }
+  },
+  "20100116": {
+    "nama sekolah": "SMKS MUHAMMADIYAH 10 JAKARTA",
+    "npsn": "20100116",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Akuntansi dan Keuangan Lembaga": "10"
+    },
+    "kuota siswa": {
+      "Akuntansi dan Keuangan Lembaga": "3"
+    }
+  },
+  "70042328": {
+    "nama sekolah": "SMA Kristen Saint John",
+    "npsn": "70042328",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "35"
+    },
+    "kuota siswa": {
+      "Umum": "14"
+    }
+  },
+  "20100216": {
+    "nama sekolah": "SMAN 1 JAKARTA",
+    "npsn": "20100216",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "277"
+    },
+    "kuota siswa": {
+      "Umum": "111"
+    }
+  },
+  "20100114": {
+    "nama sekolah": "SMKS KSATRYA",
+    "npsn": "20100114",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "29",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "28"
+    },
+    "kuota siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "12",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "12"
+    }
+  },
+  "20100200": {
+    "nama sekolah": "SMAN 7 JAKARTA",
+    "npsn": "20100200",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "233"
+    },
+    "kuota siswa": {
+      "Umum": "94"
+    }
+  },
+  "20100104": {
+    "nama sekolah": "SMK KARTINI",
+    "npsn": "20100104",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Kuliner": "8",
+      "Perhotelan": "4"
+    },
+    "kuota siswa": {
+      "Kuliner": "3",
+      "Perhotelan": "2"
+    }
+  },
+  "20100483": {
+    "nama sekolah": "SMAS PSKD 3 JAKARTA",
+    "npsn": "20100483",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "37"
+    },
+    "kuota siswa": {
+      "Umum": "12"
+    }
+  },
+  "20100188": {
+    "nama sekolah": "SMA KRISTEN BETHEL",
+    "npsn": "20100188",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "18"
+    },
+    "kuota siswa": {
+      "Umum": "8"
+    }
+  },
+  "20100191": {
+    "nama sekolah": "SMAS KRISTEN KETAPANG 1 JAKARTA",
+    "npsn": "20100191",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "34"
+    },
+    "kuota siswa": {
+      "Umum": "14"
+    }
+  },
+  "20109314": {
+    "nama sekolah": "SMK FARMASI BPK PENABUR",
+    "npsn": "20109314",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Teknologi Farmasi": "21"
+    },
+    "kuota siswa": {
+      "Teknologi Farmasi": "9"
+    }
+  },
+  "69830450": {
+    "nama sekolah": "MAS Istiqlal",
+    "npsn": "69830450",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2026-12-09",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "39"
+    },
+    "kuota siswa": {
+      "Umum": "16"
+    }
+  },
+  "20100197": {
+    "nama sekolah": "SMAS TARSISIUS 1 JAKARTA",
+    "npsn": "20100197",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "114"
+    },
+    "kuota siswa": {
+      "Umum": "46"
+    }
+  },
+  "69758962": {
+    "nama sekolah": "SMA GANDHI MEMORIAL INTERCONTINENTAL SCHOOL",
+    "npsn": "69758962",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2030-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "20100215": {
+    "nama sekolah": "SMA YP IPPI PETOJO",
+    "npsn": "20100215",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "124"
+    },
+    "kuota siswa": {
+      "Umum": "50"
+    }
+  },
+  "20100187": {
+    "nama sekolah": "SMA KRISTEN 3 PENABUR",
+    "npsn": "20100187",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "161"
+    },
+    "kuota siswa": {
+      "Umum": "65"
+    }
+  },
+  "70054019": {
+    "nama sekolah": "SMAN 117 JAKARTA",
+    "npsn": "70054019",
+    "akreditasi": "",
+    "tanggal kadaluarsa": "",
+    "persen kuota": "20%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "20100151": {
+    "nama sekolah": "SMK PGRI 31 JAKARTA",
+    "npsn": "20100151",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "20100295": {
+    "nama sekolah": "SMK TAMAN SISWA 3",
+    "npsn": "20100295",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Akuntansi dan Keuangan Lembaga": "20",
+      "Manajemen Perkantoran dan Layanan Bisnis": "25",
+      "Desain Komunikasi Visual": "13"
+    },
+    "kuota siswa": {
+      "Akuntansi dan Keuangan Lembaga": "6",
+      "Manajemen Perkantoran dan Layanan Bisnis": "8",
+      "Desain Komunikasi Visual": "4"
+    }
+  },
+  "20178283": {
+    "nama sekolah": "SMKS CEMPAKA",
+    "npsn": "20178283",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2028-12-12",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Pemasaran": "70",
+      "Akuntansi dan Keuangan Lembaga": "26"
+    },
+    "kuota siswa": {
+      "Pemasaran": "21",
+      "Akuntansi dan Keuangan Lembaga": "8"
+    }
+  },
+  "20100214": {
+    "nama sekolah": "SMAS YAPERMAS JAKARTA",
+    "npsn": "20100214",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "77"
+    },
+    "kuota siswa": {
+      "Umum": "31"
+    }
+  },
+  "20107259": {
+    "nama sekolah": "SMKS TUNAS HARAPAN CEMPAKA PUTIH",
+    "npsn": "20107259",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "24"
+    },
+    "kuota siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "8"
+    }
+  },
+  "20108499": {
+    "nama sekolah": "SMA DWI SAKA",
+    "npsn": "20108499",
+    "akreditasi": "C",
+    "tanggal kadaluarsa": "2026-12-09",
+    "persen kuota": "20%",
+    "jumlah total siswa": {
+      "Umum": "1"
+    },
+    "kuota siswa": {
+      "Umum": "1"
+    }
+  },
+  "20100160": {
+    "nama sekolah": "SMKN 19 JAKARTA",
+    "npsn": "20100160",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "71",
+      "Akuntansi dan Keuangan Lembaga": "72",
+      "Broadcasting dan Perfilman": "67",
+      "Pemasaran": "34"
+    },
+    "kuota siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "29",
+      "Akuntansi dan Keuangan Lembaga": "29",
+      "Broadcasting dan Perfilman": "27",
+      "Pemasaran": "14"
+    }
+  },
+  "20112472": {
+    "nama sekolah": "SLB C CEMPAKA PUTIH",
+    "npsn": "20112472",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2026-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "20100201": {
+    "nama sekolah": "SMAN 77 JAKARTA",
+    "npsn": "20100201",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-05-25",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "216"
+    },
+    "kuota siswa": {
+      "Umum": "87"
+    }
+  },
+  "20110023": {
+    "nama sekolah": "SLB B-C MAKNA BAKTI",
+    "npsn": "20110023",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2026-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "20100194": {
+    "nama sekolah": "SMA MAHATMA GANDHI SCHOOL",
+    "npsn": "20100194",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2030-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "32"
+    },
+    "kuota siswa": {
+      "Umum": "10"
+    }
+  },
+  "20100180": {
+    "nama sekolah": "SMAS SUNDA KELAPA JAKARTA",
+    "npsn": "20100180",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "73"
+    },
+    "kuota siswa": {
+      "Umum": "30"
+    }
+  },
+  "20107249": {
+    "nama sekolah": "SMA BUDI MULIA",
+    "npsn": "20107249",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "252"
+    },
+    "kuota siswa": {
+      "Umum": "101"
+    }
+  },
+  "20100163": {
+    "nama sekolah": "SMKN 27 JAKARTA",
+    "npsn": "20100163",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Perhotelan": "142",
+      "Usaha Layanan Pariwisata": "72",
+      "Kuliner": "143",
+      "Kecantikan dan Spa": "67",
+      "Desain Komunikasi Visual": "36",
+      "Busana": "67"
+    },
+    "kuota siswa": {
+      "Perhotelan": "57",
+      "Usaha Layanan Pariwisata": "29",
+      "Kuliner": "58",
+      "Kecantikan dan Spa": "27",
+      "Desain Komunikasi Visual": "15",
+      "Busana": "27"
+    }
+  },
+  "20100143": {
+    "nama sekolah": "SMKN 1 JAKARTA",
+    "npsn": "20100143",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Desain Komunikasi Visual": "36",
+      "Teknik Konstruksi dan Perumahan": "63",
+      "Desain Pemodelan dan Informasi Bangunan": "66",
+      "Teknik Mesin": "103",
+      "Teknik Otomotif": "62",
+      "Teknik Ketenagalistrikan": "98",
+      "Pengembangan Perangkat Lunak dan Gim": "67",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "36"
+    },
+    "kuota siswa": {
+      "Desain Komunikasi Visual": "15",
+      "Teknik Konstruksi dan Perumahan": "26",
+      "Desain Pemodelan dan Informasi Bangunan": "27",
+      "Teknik Mesin": "42",
+      "Teknik Otomotif": "25",
+      "Teknik Ketenagalistrikan": "40",
+      "Pengembangan Perangkat Lunak dan Gim": "27",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "15"
+    }
+  },
+  "20100486": {
+    "nama sekolah": "SMA BUNDA MULIA",
+    "npsn": "20100486",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "141"
+    },
+    "kuota siswa": {
+      "Umum": "57"
+    }
+  },
+  "20100489": {
+    "nama sekolah": "SMAS FRANSISKUS 1 JAKARTA",
+    "npsn": "20100489",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-09-18",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "12"
+    },
+    "kuota siswa": {
+      "Umum": "5"
+    }
+  },
+  "20107255": {
+    "nama sekolah": "SMKS FARMASI TUNAS BANGSA",
+    "npsn": "20107255",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2026-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Teknologi Farmasi": "30",
+      "Pengembangan Perangkat Lunak dan Gim": "11"
+    },
+    "kuota siswa": {
+      "Teknologi Farmasi": "12",
+      "Pengembangan Perangkat Lunak dan Gim": "5"
+    }
+  },
+  "20108501": {
+    "nama sekolah": "SMAS HATI SUCI",
+    "npsn": "20108501",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-12-12",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "28"
+    },
+    "kuota siswa": {
+      "Umum": "12"
+    }
+  },
+  "20100223": {
+    "nama sekolah": "SMAN 27 JAKARTA",
+    "npsn": "20100223",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "243"
+    },
+    "kuota siswa": {
+      "Umum": "98"
+    }
+  },
+  "20100142": {
+    "nama sekolah": "SMKS MUHAMMADIYAH 2 JAKARTA",
+    "npsn": "20100142",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Pemasaran": "9",
+      "Akuntansi dan Keuangan Lembaga": "13",
+      "Manajemen Perkantoran dan Layanan Bisnis": "11"
+    },
+    "kuota siswa": {
+      "Pemasaran": "3",
+      "Akuntansi dan Keuangan Lembaga": "4",
+      "Manajemen Perkantoran dan Layanan Bisnis": "4"
+    }
+  },
+  "20100183": {
+    "nama sekolah": "SMAS MUHAMMADIYAH 16 JAKARTA",
+    "npsn": "20100183",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "74"
+    },
+    "kuota siswa": {
+      "Umum": "23"
+    }
+  },
+  "20100224": {
+    "nama sekolah": "SMAN 30 JAKARTA",
+    "npsn": "20100224",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "285"
+    },
+    "kuota siswa": {
+      "Umum": "114"
+    }
+  },
+  "20100300": {
+    "nama sekolah": "SMK SANTA THERESIA",
+    "npsn": "20100300",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Usaha Layanan Pariwisata": "31"
+    },
+    "kuota siswa": {
+      "Usaha Layanan Pariwisata": "13"
+    }
+  },
+  "20108502": {
+    "nama sekolah": "SMAS ISLAM SAID NA UM JAKARTA",
+    "npsn": "20108502",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "61"
+    },
+    "kuota siswa": {
+      "Umum": "25"
+    }
+  },
+  "20100181": {
+    "nama sekolah": "SMAS TAMAN MADYA I JAKARTA",
+    "npsn": "20100181",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-10-20",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "247"
+    },
+    "kuota siswa": {
+      "Umum": "99"
+    }
+  },
+  "20108514": {
+    "nama sekolah": "SMKS REX MUNDI",
+    "npsn": "20108514",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "1900-01-01",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Usaha Layanan Pariwisata": "13",
+      "Desain Komunikasi Visual": "16"
+    },
+    "kuota siswa": {
+      "Usaha Layanan Pariwisata": "6",
+      "Desain Komunikasi Visual": "7"
+    }
+  },
+  "20100306": {
+    "nama sekolah": "SMKS AL MAKMUR",
+    "npsn": "20100306",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Pemasaran": "10"
+    },
+    "kuota siswa": {
+      "Pemasaran": "3"
+    }
+  },
+  "20108498": {
+    "nama sekolah": "SMAS ADVENT 1 JAKARTA",
+    "npsn": "20108498",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-05-25",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "66"
+    },
+    "kuota siswa": {
+      "Umum": "27"
+    }
+  },
+  "20100110": {
+    "nama sekolah": "SMK KATOLIK SINT JOSEPH",
+    "npsn": "20100110",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Desain Komunikasi Visual": "41",
+      "Teknik Otomotif": "27"
+    },
+    "kuota siswa": {
+      "Desain Komunikasi Visual": "13",
+      "Teknik Otomotif": "9"
+    }
+  },
+  "20100221": {
+    "nama sekolah": "SMAN 25 JAKARTA",
+    "npsn": "20100221",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "168"
+    },
+    "kuota siswa": {
+      "Umum": "68"
+    }
+  },
+  "70061038": {
+    "nama sekolah": "SMAK CHANDLER BELLANN ACADEMY",
+    "npsn": "70061038",
+    "akreditasi": "",
+    "tanggal kadaluarsa": "",
+    "persen kuota": "20%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "69985969": {
+    "nama sekolah": "SLB SARASWATI LEARNING CENTER",
+    "npsn": "69985969",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "60725003": {
+    "nama sekolah": "MAS JAKARTA PUSAT",
+    "npsn": "60725003",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2026-12-09",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "39"
+    },
+    "kuota siswa": {
+      "Umum": "12"
+    }
+  },
+  "20100218": {
+    "nama sekolah": "SMAN 20 JAKARTA",
+    "npsn": "20100218",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "175"
+    },
+    "kuota siswa": {
+      "Umum": "70"
+    }
+  },
+  "20100168": {
+    "nama sekolah": "SMKN 39 JAKARTA",
+    "npsn": "20100168",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Teknik Elektronika": "200",
+      "Teknik Otomotif": "127"
+    },
+    "kuota siswa": {
+      "Teknik Elektronika": "80",
+      "Teknik Otomotif": "51"
+    }
+  },
+  "20100212": {
+    "nama sekolah": "SMAN 35 JAKARTA",
+    "npsn": "20100212",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "242"
+    },
+    "kuota siswa": {
+      "Umum": "97"
+    }
+  },
+  "20100105": {
+    "nama sekolah": "SMKS KAMPUNG JAWA JAKARTA",
+    "npsn": "20100105",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2027-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Teknik Otomotif": "43",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "22",
+      "Teknik Ketenagalistrikan": "25"
+    },
+    "kuota siswa": {
+      "Teknik Otomotif": "13",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "7",
+      "Teknik Ketenagalistrikan": "8"
+    }
+  },
+  "20110024": {
+    "nama sekolah": "SLB C DIAN GRAHITA",
+    "npsn": "20110024",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-12-12",
+    "persen kuota": "40%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "20100186": {
+    "nama sekolah": "SMAK 2 PENABUR",
+    "npsn": "20100186",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2028-11-29",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "96"
+    },
+    "kuota siswa": {
+      "Umum": "39"
+    }
+  },
+  "20100118": {
+    "nama sekolah": "SMKS SAID NAUM",
+    "npsn": "20100118",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2030-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "13",
+      "Desain Komunikasi Visual": "16",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "13",
+      "Akuntansi dan Keuangan Lembaga": "15"
+    },
+    "kuota siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "6",
+      "Desain Komunikasi Visual": "7",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "6",
+      "Akuntansi dan Keuangan Lembaga": "6"
+    }
+  },
+  "20100132": {
+    "nama sekolah": "SMK KRISTEN BETHEL",
+    "npsn": "20100132",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2027-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "2",
+      "Akuntansi dan Keuangan Lembaga": "7",
+      "Desain Komunikasi Visual": "9"
+    },
+    "kuota siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "1",
+      "Akuntansi dan Keuangan Lembaga": "3",
+      "Desain Komunikasi Visual": "3"
+    }
+  },
+  "20100307": {
+    "nama sekolah": "SMKS PONCOL",
+    "npsn": "20100307",
+    "akreditasi": "Tidak Terakreditasi",
+    "tanggal kadaluarsa": "",
+    "persen kuota": "20%",
+    "jumlah total siswa": {
+      "Pemasaran": "21",
+      "Akuntansi dan Keuangan Lembaga": "15",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "27",
+      "Pengembangan Perangkat Lunak dan Gim": "18",
+      "Desain Komunikasi Visual": "22",
+      "Teknik Otomotif": "64"
+    },
+    "kuota siswa": {
+      "Pemasaran": "5",
+      "Akuntansi dan Keuangan Lembaga": "3",
+      "Teknik Jaringan Komputer dan Telekomunikasi": "6",
+      "Pengembangan Perangkat Lunak dan Gim": "4",
+      "Desain Komunikasi Visual": "5",
+      "Teknik Otomotif": "13"
+    }
+  },
+  "69977357": {
+    "nama sekolah": "MA AN-NUR",
+    "npsn": "69977357",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "23"
+    },
+    "kuota siswa": {
+      "Umum": "10"
+    }
+  },
+  "20107254": {
+    "nama sekolah": "SMK DITKESAD",
+    "npsn": "20107254",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2030-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Teknologi Farmasi": "79"
+    },
+    "kuota siswa": {
+      "Teknologi Farmasi": "32"
+    }
+  },
+  "20100166": {
+    "nama sekolah": "SMKN 34 JAKARTA",
+    "npsn": "20100166",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Desain Komunikasi Visual": "36",
+      "Teknik Ketenagalistrikan": "69",
+      "Teknik Otomotif": "66",
+      "Teknik Mesin": "67"
+    },
+    "kuota siswa": {
+      "Desain Komunikasi Visual": "15",
+      "Teknik Ketenagalistrikan": "28",
+      "Teknik Otomotif": "27",
+      "Teknik Mesin": "27"
+    }
+  },
+  "20100141": {
+    "nama sekolah": "SMKS MUHAMMADIYAH 11 JAKARTA",
+    "npsn": "20100141",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2021-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "33",
+      "Desain Komunikasi Visual": "13",
+      "Akuntansi dan Keuangan Lembaga": "13"
+    },
+    "kuota siswa": {
+      "Manajemen Perkantoran dan Layanan Bisnis": "10",
+      "Desain Komunikasi Visual": "4",
+      "Akuntansi dan Keuangan Lembaga": "4"
+    }
+  },
+  "20100217": {
+    "nama sekolah": "SMAN 10 JAKARTA",
+    "npsn": "20100217",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "160"
+    },
+    "kuota siswa": {
+      "Umum": "64"
+    }
+  },
+  "20109319": {
+    "nama sekolah": "SMK Dental Asisten Sekesal Jakarta",
+    "npsn": "20109319",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "1900-01-01",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Layanan Kesehatan": "38"
+    },
+    "kuota siswa": {
+      "Layanan Kesehatan": "16"
+    }
+  },
+  "60725001": {
+    "nama sekolah": "MAN 3 JAKARTA",
+    "npsn": "60725001",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "232"
+    },
+    "kuota siswa": {
+      "Umum": "93"
+    }
+  },
+  "20109554": {
+    "nama sekolah": "SLB BC HARAPAN IBU",
+    "npsn": "20109554",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2028-09-18",
+    "persen kuota": "30%",
+    "jumlah total siswa": {},
+    "kuota siswa": {}
+  },
+  "60724994": {
+    "nama sekolah": "MAS AL MUDDATSIRIYAH",
+    "npsn": "60724994",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "40"
+    },
+    "kuota siswa": {
+      "Umum": "16"
+    }
+  },
+  "20100184": {
+    "nama sekolah": "SMAS MUHAMMADIYAH 14 JAKARTA",
+    "npsn": "20100184",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "2029-12-31",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Umum": "43"
+    },
+    "kuota siswa": {
+      "Umum": "13"
+    }
+  },
+  "20100301": {
+    "nama sekolah": "SMKS SANTO PAULUS",
+    "npsn": "20100301",
+    "akreditasi": "B",
+    "tanggal kadaluarsa": "1900-01-01",
+    "persen kuota": "30%",
+    "jumlah total siswa": {
+      "Akuntansi dan Keuangan Lembaga": "19",
+      "Manajemen Perkantoran dan Layanan Bisnis": "11"
+    },
+    "kuota siswa": {
+      "Akuntansi dan Keuangan Lembaga": "6",
+      "Manajemen Perkantoran dan Layanan Bisnis": "4"
+    }
+  },
+  "20100219": {
+    "nama sekolah": "SMAN 24 JAKARTA",
+    "npsn": "20100219",
+    "akreditasi": "A",
+    "tanggal kadaluarsa": "2027-11-28",
+    "persen kuota": "40%",
+    "jumlah total siswa": {
+      "Umum": "169"
+    },
+    "kuota siswa": {
+      "Umum": "68"
+    }
+  }
+}

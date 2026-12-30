@@ -1,0 +1,66 @@
+study_program_id,name,degree,code
+540,Administrasi Perkantoran,D3,61401
+541,Akuntansi,D3,62401
+542,Manajemen Pemasaran,D3,61404
+543,Perbankan dan Keuangan,D3,61417
+544,Administrasi Publik,S1,63203
+545,Agribisnis,S1,54201
+546,Agroekoteknologi,S1,54282
+547,Agroteknologi,S1,54211
+548,Akuntansi,S1,62201
+549,Antropologi Sosial,S1,82201
+550,Arkeologi,S1,81201
+551,Arsitektur,S1,23201
+552,Biologi,S1,46201
+553,Ekonomi,S1,87221
+554,Ekonomi Islam,S1,60230
+555,Ekonomi Pembangunan (Kampus Payakumbuh),S1,60270
+556,Farmasi,S1,48201
+557,Fisika,S1,45201
+558,Gizi,S1,13211
+559,Hubungan Internasional,S1,84201
+560,Hukum,S1,74207
+561,Ilmu Biomedis,S1,11223
+562,Ilmu Komunikasi,S1,70201
+563,Ilmu Politik,S1,67201
+564,Ilmu Tanah,S1,54294
+565,Informatika,S1,55202
+566,Kebidanan,S1,15201
+567,Kedokteran,S1,11201
+568,Kedokteran Gigi,S1,12202
+569,Keperawatan,S1,14206
+570,Kesehatan Masyarakat,S1,13201
+571,Kewirausahaan,S1,94202
+572,Kimia,S1,47201
+573,Manajemen,S1,61201
+574,Manajemen (Kampus Payakumbuh),S1,61271
+575,Matematika,S1,44201
+576,Penyuluhan Pertanian,S1,54203
+577,Peternakan,S1,54231
+578,"Peternakan, Kampus Payakumbuh",S1,54271
+579,Proteksi Tanaman,S1,54295
+580,Psikologi,S1,73201
+581,Sastra Indonesia,S1,79201
+582,Sastra Inggris,S1,79202
+583,Sastra Jepang,S1,79204
+584,Sastra Minangkabau,S1,79211
+585,Sejarah,S1,80204
+586,Sistem Informasi,S1,57201
+587,Sosiologi,S1,69201
+588,Statistika dan Sains Data,S1,49205
+589,Teknik Elektro,S1,20201
+590,Teknik Industri,S1,26201
+591,Teknik Komputer,S1,56201
+592,Teknik Lingkungan,S1,25201
+593,Teknik Mesin,S1,21201
+594,Teknik Pertanian dan Biosistem,S1,80203
+595,Teknik Sipil,S1,22201
+596,Teknologi Industri Pertanian,S1,41211
+597,Teknologi Pangan dan Hasil Pertanian,S1,41231
+598,Pendidikan Profesi Akuntan,profesi,62902
+599,Pendidikan Profesi Apoteker,profesi,48903
+600,Pendidikan Profesi Bidan,profesi,15901
+601,Pendidikan Profesi Dokter,profesi,11901
+602,Pendidikan Profesi Dokter Gigi,profesi,12902
+603,Pendidikan Profesi Insinyur,profesi,23905
+604,Pendidikan Profesi Ners,profesi,14905

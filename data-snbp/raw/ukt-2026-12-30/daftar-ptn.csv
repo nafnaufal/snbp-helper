@@ -1,0 +1,160 @@
+university_id,name,short_name,kind,ukt_prodi_existing
+8,Institut Pertanian Bogor,IPB,akademik,0
+1,Institut Seni Budaya Indonesia Aceh,ISBI Aceh,akademik,0
+2,Institut Seni Budaya Indonesia Bandung,ISBI Bandung,akademik,0
+3,Institut Seni Budaya Indonesia Tanah Papua,ISBI Tanah Papua,akademik,0
+4,Institut Seni Indonesia Bali,ISI Bali,akademik,0
+5,Institut Seni Indonesia Padang Panjang,ISI Padang Panjang,akademik,0
+6,Institut Seni Indonesia Surakarta,ISI Surakarta,akademik,0
+7,Institut Seni Indonesia Yogyakarta,ISI Yogyakarta,akademik,0
+9,Institut Teknologi Bacharuddin Jusuf Habibie,IT BJ Habibie,akademik,0
+10,Institut Teknologi Bandung,ITB,akademik,0
+11,Institut Teknologi Kalimantan,ITK,akademik,0
+12,Institut Teknologi Sepuluh Nopember,ITS,akademik,0
+13,Institut Teknologi Sumatera,ITERA,akademik,0
+17,Universitas Airlangga,UNAIR,akademik,58
+18,Universitas Andalas,UNAND,akademik,0
+19,Universitas Bangka Belitung,UBB,akademik,0
+20,Universitas Bengkulu,UNIB,akademik,0
+21,Universitas Borneo Tarakan,UBT,akademik,0
+22,Universitas Brawijaya,UB,akademik,85
+23,Universitas Cenderawasih,UNCEN,akademik,0
+24,Universitas Diponegoro,UNDIP,akademik,68
+25,Universitas Gadjah Mada,UGM,akademik,93
+26,Universitas Haluoleo,UHO,akademik,0
+27,Universitas Hasanuddin,UNHAS,akademik,85
+28,Universitas Indonesia,UI,akademik,2
+29,Universitas Jambi,UNJA,akademik,0
+30,Universitas Jember,UNEJ,akademik,0
+31,Universitas Jenderal Soedirman,UNSOED,akademik,0
+32,Universitas Khairun,UNKHAIR,akademik,0
+33,Universitas Lambung Mangkurat,ULM,akademik,0
+34,Universitas Lampung,UNILA,akademik,0
+35,Universitas Malikussaleh,UNIMAL,akademik,0
+36,Universitas Maritim Raja Ali Haji,UMRAH,akademik,0
+37,Universitas Mataram,UNRAM,akademik,0
+38,Universitas Mulawarman,UNMUL,akademik,0
+39,Universitas Musamus Merauke,UNMUS,akademik,0
+40,Universitas Negeri Gorontalo,UNG,akademik,0
+41,Universitas Negeri Jakarta,UNJ,akademik,0
+42,Universitas Negeri Makassar,UNM,akademik,0
+43,Universitas Negeri Malang,UM,akademik,0
+44,Universitas Negeri Manado,UNIMA,akademik,0
+45,Universitas Negeri Medan,UNIMED,akademik,0
+46,Universitas Negeri Padang,UNP,akademik,0
+47,Universitas Negeri Semarang,UNNES,akademik,0
+48,Universitas Negeri Surabaya,UNESA,akademik,0
+49,Universitas Negeri Yogyakarta,UNY,akademik,81
+50,Universitas Nusa Cendana,UNDANA,akademik,0
+51,Universitas Padjadjaran,UNPAD,akademik,72
+52,Universitas Palangka Raya,UPR,akademik,0
+53,Universitas Papua,UNIPA,akademik,0
+54,Universitas Pattimura,UNPATTI,akademik,0
+14,Universitas Pembangunan Nasional Veteran Jakarta,UPN Veteran Jakarta,akademik,0
+15,Universitas Pembangunan Nasional Veteran Jawa Timur,UPN Veteran Jawa Timur,akademik,0
+16,Universitas Pembangunan Nasional Veteran Yogyakarta,UPN Veteran Yogyakarta,akademik,0
+55,Universitas Pendidikan Ganesha,UNDIKSHA,akademik,0
+56,Universitas Pendidikan Indonesia,UPI,akademik,0
+57,Universitas Riau,UNRI,akademik,0
+58,Universitas Sam Ratulangi,UNSRAT,akademik,0
+59,Universitas Samudra,UNSAM,akademik,0
+60,Universitas Sebelas Maret,UNS,akademik,98
+61,Universitas Sembilan Belas November Kolaka,USN Kolaka,akademik,0
+62,Universitas Siliwangi,UNSIL,akademik,0
+63,Universitas Singaperbangsa Karawang,UNSIKA,akademik,0
+64,Universitas Sriwijaya,UNSRI,akademik,0
+65,Universitas Sulawesi Barat,UNSULBAR,akademik,0
+66,Universitas Sultan Ageng Tirtayasa,UNTIRTA,akademik,0
+67,Universitas Sumatera Utara,USU,akademik,65
+68,Universitas Syiah Kuala,USK,akademik,0
+69,Universitas Tadulako,UNTAD,akademik,0
+70,Universitas Tanjungpura,UNTAN,akademik,0
+71,Universitas Terbuka,UT,akademik,0
+72,Universitas Teuku Umar,UTU,akademik,0
+73,Universitas Tidar,UNTIDAR,akademik,0
+74,Universitas Timor,UNIMOR,akademik,0
+75,Universitas Trunojoyo Madura,UTM,akademik,0
+76,Universitas Udayana,UNUD,akademik,0
+77,Politeknik Elektronika Negeri Surabaya,PENS,vokasi,0
+78,Politeknik Manufaktur Bandung,POLMAN Bandung,vokasi,0
+79,Politeknik Manufaktur Negeri Bangka Belitung,POLMAN Babel,vokasi,0
+80,Politeknik Maritim Negeri Indonesia,POLIMARIN,vokasi,0
+81,Politeknik Negeri Ambon,POLNAM,vokasi,0
+82,Politeknik Negeri Bali,PNB,vokasi,0
+83,Politeknik Negeri Balikpapan,POLTEKBA,vokasi,0
+84,Politeknik Negeri Bandung,POLBAN,vokasi,0
+85,Politeknik Negeri Banjarmasin,POLIBAN,vokasi,0
+86,Politeknik Negeri Banyuwangi,POLIWANGI,vokasi,0
+87,Politeknik Negeri Batam,POLIBATAM,vokasi,0
+88,Politeknik Negeri Bengkalis,POLBENG,vokasi,0
+89,Politeknik Negeri Cilacap,PNC,vokasi,0
+90,Politeknik Negeri Fakfak,POLINEF,vokasi,0
+91,Politeknik Negeri Indramayu,POLINDRA,vokasi,0
+92,Politeknik Negeri Jakarta,PNJ,vokasi,0
+93,Politeknik Negeri Jember,POLIJE,vokasi,0
+94,Politeknik Negeri Ketapang,POLITAP,vokasi,0
+95,Politeknik Negeri Kupang,PNK,vokasi,0
+96,Politeknik Negeri Lampung,POLINELA,vokasi,0
+97,Politeknik Negeri Lhokseumawe,PNL,vokasi,0
+98,Politeknik Negeri Madiun,PNM,vokasi,0
+99,Politeknik Negeri Madura,POLTERA,vokasi,0
+100,Politeknik Negeri Malang,POLINEMA,vokasi,0
+101,Politeknik Negeri Manado,POLIMDO,vokasi,0
+102,Politeknik Negeri Medan,POLMED,vokasi,0
+103,Politeknik Negeri Media Kreatif,POLIMEDIA,vokasi,0
+104,Politeknik Negeri Nunukan,PNN,vokasi,0
+105,Politeknik Negeri Nusa Utara,POLNUSTAR,vokasi,0
+106,Politeknik Negeri Padang,PNP,vokasi,0
+107,Politeknik Negeri Pontianak,POLNEP,vokasi,0
+108,Politeknik Negeri Samarinda,POLNES,vokasi,0
+109,Politeknik Negeri Sambas,POLTESA,vokasi,0
+110,Politeknik Negeri Semarang,POLINES,vokasi,0
+111,Politeknik Negeri Sriwijaya,POLSRI,vokasi,0
+112,Politeknik Negeri Subang,POLSUB,vokasi,0
+113,Politeknik Negeri Tanah Laut,POLITALA,vokasi,0
+114,Politeknik Negeri Ujung Pandang,PNUP,vokasi,0
+115,Politeknik Perikanan Negeri Tual,POLIKANT,vokasi,0
+116,Politeknik Perkapalan Negeri Surabaya,PPNS,vokasi,0
+117,Politeknik Pertanian Negeri Kupang,POLITANI Kupang,vokasi,0
+118,Politeknik Pertanian Negeri Pangkajene Kepulauan,POLITANI Pangkep,vokasi,0
+119,Politeknik Pertanian Negeri Payakumbuh,POLITANI Payakumbuh,vokasi,0
+120,Politeknik Pertanian Negeri Samarinda,POLITANI Samarinda,vokasi,0
+158,Universitas Islam Negeri Abdul Muthalib Sangadji Ambon,UIN Abdul Muthalib Sangadji,ptkin,0
+121,Universitas Islam Negeri Alauddin Makassar,UIN Alauddin,ptkin,0
+122,Universitas Islam Negeri Antasari Banjarmasin,UIN Antasari,ptkin,0
+123,Universitas Islam Negeri Ar-Raniry Banda Aceh,UIN Ar-Raniry,ptkin,0
+124,Universitas Islam Negeri Datokarama Palu,UIN Datokarama,ptkin,0
+148,Universitas Islam Negeri Fatmawati Sukarno Bengkulu,UIN Fatmawati Sukarno,ptkin,0
+125,Universitas Islam Negeri Imam Bonjol Padang,UIN Imam Bonjol,ptkin,0
+149,Universitas Islam Negeri Jurai Siwo Lampung,UIN Jurai Siwo,ptkin,0
+127,Universitas Islam Negeri K.H. Abdurrahman Wahid Pekalongan,UIN Gus Dur,ptkin,0
+156,Universitas Islam Negeri Kiai Ageng Muhammad Besari Ponorogo,UIN Kiai Ageng Muhammad Besari,ptkin,0
+152,Universitas Islam Negeri Kiai Haji Achmad Siddiq Jember,UIN KHAS Jember,ptkin,0
+153,Universitas Islam Negeri Madura,UIN Madura,ptkin,0
+128,Universitas Islam Negeri Mahmud Yunus Batusangkar,UIN Mahmud Yunus,ptkin,0
+130,Universitas Islam Negeri Mataram,UIN Mataram,ptkin,0
+129,Universitas Islam Negeri Maulana Malik Ibrahim Malang,UIN Malang,ptkin,0
+157,Universitas Islam Negeri Palangka Raya,UIN Palangka Raya,ptkin,0
+159,Universitas Islam Negeri Palopo,UIN Palopo,ptkin,0
+131,Universitas Islam Negeri Profesor Kiai Haji Saifuddin Zuhri Purwokerto,UIN Saifuddin Zuhri,ptkin,0
+132,Universitas Islam Negeri Raden Fatah Palembang,UIN Raden Fatah,ptkin,0
+133,Universitas Islam Negeri Raden Intan Lampung,UIN Raden Intan,ptkin,0
+134,Universitas Islam Negeri Raden Mas Said Surakarta,UIN Raden Mas Said,ptkin,0
+135,Universitas Islam Negeri Salatiga,UIN Salatiga,ptkin,0
+155,Universitas Islam Negeri Sayyid Ali Rahmatullah Tulungagung,UIN Sayyid Ali Rahmatullah,ptkin,0
+150,Universitas Islam Negeri Siber Syekh Nurjati Cirebon,UIN Siber Syekh Nurjati,ptkin,0
+136,Universitas Islam Negeri Sjech M. Djamil Djambek Bukittinggi,UIN Bukittinggi,ptkin,0
+137,Universitas Islam Negeri Sultan Aji Muhammad Idris Samarinda,UINSI Samarinda,ptkin,0
+138,Universitas Islam Negeri Sultan Maulana Hasanuddin Banten,UIN SMH Banten,ptkin,0
+139,Universitas Islam Negeri Sultan Syarif Kasim Riau,UIN Suska Riau,ptkin,0
+147,Universitas Islam Negeri Sultanah Nahrasiyah Lhokseumawe,UIN Sultanah Nahrasiyah,ptkin,0
+140,Universitas Islam Negeri Sulthan Thaha Saifuddin Jambi,UIN STS Jambi,ptkin,0
+141,Universitas Islam Negeri Sumatera Utara,UINSU,ptkin,0
+142,Universitas Islam Negeri Sunan Ampel Surabaya,UINSA Surabaya,ptkin,0
+143,Universitas Islam Negeri Sunan Gunung Djati Bandung,UIN Bandung,ptkin,0
+144,Universitas Islam Negeri Sunan Kalijaga Yogyakarta,UIN Sunan Kalijaga,ptkin,0
+151,Universitas Islam Negeri Sunan Kudus,UIN Sunan Kudus,ptkin,0
+126,Universitas Islam Negeri Syarif Hidayatullah Jakarta,UIN Jakarta,ptkin,0
+145,Universitas Islam Negeri Syekh Ali Hasan Ahmad Addary Padangsidimpuan,UIN Syahada,ptkin,0
+154,Universitas Islam Negeri Syekh Wasil Kediri,UIN Syekh Wasil,ptkin,0
+146,Universitas Islam Negeri Walisongo Semarang,UIN Walisongo,ptkin,0
