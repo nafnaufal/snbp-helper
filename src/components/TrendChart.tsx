@@ -245,7 +245,7 @@ export function TrendChart({ selected, metric }: { selected: Program[]; metric: 
       {tip && tipPt && (
         <div
           role="tooltip"
-          className="pointer-events-none absolute z-10 w-56 rounded-lg border border-line bg-surface p-3 text-[13px] shadow-[0_8px_24px_rgba(0,0,0,0.10)]"
+          className="pointer-events-none absolute z-10 w-56 border border-ink bg-surface p-3 text-[13px]"
           style={{
             left: `clamp(0px, calc(${(tipX / width) * 100}% - 7rem), calc(100% - 14rem))`,
             top: `calc(${(tipY / height) * 100}% ${tipY < height * 0.45 ? '+ 18px' : '- 18px - 8rem'})`,

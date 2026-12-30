@@ -185,7 +185,7 @@ function Subjects({ p }: { p: Program }) {
       {merdeka.length ? (
         <ul className="flex flex-wrap gap-1.5">
           {merdeka.map((m) => (
-            <li key={m} className="rounded bg-sunken px-2 py-0.5 text-sm">
+            <li key={m} className="bg-sunken px-2 py-0.5 text-sm">
               {m}
             </li>
           ))}
@@ -348,7 +348,7 @@ export function CompareTable({ selected }: { selected: Program[] }) {
         ))}
       </div>
 
-      <div className="mt-12 rounded-lg bg-sunken p-5 sm:p-6">
+      <div className="mt-12 border-t-2 border-ink pt-5">
         <h3 className="font-semibold">Catatan data</h3>
         <div className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {selected.map((p, idx) => (

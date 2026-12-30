@@ -25,7 +25,7 @@ const TONES: Record<Tone, string> = {
 
 export function Badge({ tone = 'neutral', children }: { tone?: Tone; children: ReactNode }) {
   return (
-    <span className={cx('inline-flex items-center rounded px-1.5 py-0.5 text-xs font-medium', TONES[tone])}>{children}</span>
+    <span className={cx('inline-flex items-center px-1.5 py-0.5 text-xs font-medium', TONES[tone])}>{children}</span>
   );
 }
 
@@ -107,7 +107,7 @@ export function Disclosure({
 }
 
 export function EmptyState({ children }: { children: ReactNode }) {
-  return <div className="rounded-lg bg-sunken px-5 py-10 text-center text-[15px] text-muted">{children}</div>;
+  return <div className="border-y border-line py-8 text-[15px] text-muted">{children}</div>;
 }
 
 export function Skeleton({ className }: { className?: string }) {
@@ -127,7 +127,7 @@ export function LoadingBlock({ rows, label = 'Memuat data…' }: { rows: number;
 
 export function ErrorBox({ title, detail }: { title: string; detail?: string }) {
   return (
-    <div className="rounded-lg bg-danger-soft p-5 text-danger" role="alert">
+    <div className="border-l-4 border-danger py-1 pl-5 text-danger" role="alert">
       <p className="font-semibold">{title}</p>
       <p className="mt-1 text-sm">Coba muat ulang halaman.{detail ? ` (${detail})` : ''}</p>
     </div>

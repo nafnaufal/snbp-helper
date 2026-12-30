@@ -4,11 +4,13 @@ import { useEffect, useState } from 'react';
 import type { ProgramCard } from '@/lib/types';
 import { searchPrograms } from '@/lib/api';
 import { useDebounced } from '@/lib/useMeta';
-import { MAX_SELECTED, SERIES, isPtkinInference, uniDisplay } from '@/lib/program';
+import { MAX_SELECTED, SERIES, isPtkinInference, uniDisplay, uniShortOf } from '@/lib/program';
 import { formatDegree, formatInt, formatRatio } from '@/lib/format';
 import { Badge, EmptyState, SeriesMark, Skeleton, cx } from './ui';
 
 const PAGE = 8;
+// Kolom tabel hasil: prodi | kursi 2026 | peminat per kursi | tombol. Header dan baris memakai grid yang sama.
+const ROW = 'grid grid-cols-[1fr_3.25rem_4rem_2.25rem] gap-x-3 sm:grid-cols-[1fr_8rem_8rem_8rem] sm:gap-x-0';
 
 interface Results {
   key: string;
@@ -151,15 +153,21 @@ export function SearchPanel({
         </div>
       </form>
 
-      <div className="mt-10 flex items-baseline justify-between gap-4 border-b border-line pb-3">
-        <p className="text-[13px] text-muted" aria-live="polite">
-          {results ? `${formatInt(total)} prodi` : 'Mencari…'}
+      <div className={cx(ROW, 'mt-10 items-end border-b border-ink pb-2 text-xs leading-tight text-muted sm:text-[13px]')}>
+        <p aria-live="polite">{results ? `${formatInt(total)} prodi` : 'Mencari…'}</p>
+        <p className="text-right">
+          Kursi<span className="sm:hidden">
+            <br />
+          </span>{' '}
+          2026
         </p>
-        <div className="hidden gap-0 text-[13px] text-muted sm:flex">
-          <span className="w-32 text-right">Kursi 2026</span>
-          <span className="w-32 text-right">Peminat per kursi</span>
-          <span className="w-32" />
-        </div>
+        <p className="text-right">
+          Peminat<span className="sm:hidden">
+            <br />
+          </span>{' '}
+          per kursi
+        </p>
+        <span />
       </div>
 
       {error ? (
@@ -184,40 +192,38 @@ export function SearchPanel({
             const cap = p.cap2026;
             const ratio = p.ratio != null && p.ratioYear != null ? { value: p.ratio, year: p.ratioYear } : null;
             return (
-              <li
-                key={p.id}
-                className="grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-2 py-4 sm:grid-cols-[1fr_8rem_8rem_8rem] sm:gap-x-0"
-              >
+              <li key={p.id} className={cx(ROW, 'items-start py-4 sm:items-center')}>
                 <div className="min-w-0 sm:pr-6">
-                  <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <p className="flex flex-wrap items-center gap-x-2 gap-y-1 leading-snug">
                     {isSelected && <SeriesMark s={SERIES[selIdx]} size={9} />}
                     <span className="font-semibold">{p.name}</span>
                     <span className="text-[13px] text-muted">{formatDegree(p.degree)}</span>
                     {isPtkinInference(p) && <Badge tone="warn">Belum ada data keikutsertaan 2027</Badge>}
                   </p>
-                  <p className="mt-0.5 truncate text-sm text-ink-2">{uniDisplay(p)}</p>
+                  <p className="mt-0.5 text-sm text-ink-2 sm:truncate">{uniDisplay(p)}</p>
                   <p className="text-[13px] text-muted">{[p.city, p.province].filter(Boolean).join(', ')}</p>
                 </div>
 
-                <div className="col-span-2 row-start-2 flex gap-8 sm:contents">
-                  <Stat label="Kursi 2026" value={cap != null ? formatInt(cap) : null} />
-                  <Stat
-                    label="Peminat per kursi"
-                    value={ratio ? formatRatio(ratio.value) : null}
-                    sub={ratio && ratio.year !== 2026 ? String(ratio.year) : undefined}
-                  />
-                </div>
+                <Stat value={cap != null ? formatInt(cap) : null} />
+                <Stat value={ratio ? formatRatio(ratio.value) : null} sub={ratio && ratio.year !== 2026 ? String(ratio.year) : undefined} />
 
-                <div className="col-start-2 row-start-1 justify-self-end sm:col-start-auto sm:row-start-auto">
+                <div className="justify-self-end">
                   <button
                     type="button"
                     onClick={() => onToggle(p.id)}
                     disabled={!isSelected && atLimit}
                     title={!isSelected && atLimit ? 'Maksimal tiga prodi' : undefined}
                     aria-pressed={isSelected}
-                    className={cx('btn btn-sm w-24', isSelected ? 'btn-primary' : 'btn-secondary')}
+                    aria-label={`${isSelected ? 'Hapus' : 'Tambah'} ${p.name}, ${uniShortOf(p)}`}
+                    className={cx(
+                      'btn btn-sm size-9 px-0 sm:size-auto sm:h-8 sm:w-24 sm:px-3',
+                      isSelected ? 'btn-primary' : 'btn-secondary',
+                    )}
                   >
-                    {isSelected ? 'Dipilih' : 'Tambah'}
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className="sm:hidden">
+                      {isSelected ? <path d="M2.5 7.5l3 3 6-7" /> : <path d="M7 2v10M2 7h10" />}
+                    </svg>
+                    <span className="hidden sm:inline">{isSelected ? 'Dipilih' : 'Tambah'}</span>
                   </button>
                 </div>
               </li>
@@ -240,17 +246,21 @@ export function SearchPanel({
   );
 }
 
-function Stat({ label, value, sub }: { label: string; value: string | null; sub?: string }) {
+function Stat({ value, sub }: { value: string | null; sub?: string }) {
   return (
-    <div className="sm:text-right">
-      <p className="text-xs text-muted sm:hidden">{label}</p>
+    <div className="text-right">
       {value ? (
-        <p className="text-[15px] font-medium">
+        <p className="text-[15px] leading-snug font-medium">
           {value}
-          {sub && <span className="ml-1 text-xs font-normal text-muted">({sub})</span>}
+          {sub && <span className="block text-[11px] font-normal text-muted sm:ml-1 sm:inline sm:text-xs">({sub})</span>}
         </p>
       ) : (
-        <p className="na">Belum ada data</p>
+        <p className="na">
+          <span className="sm:hidden" aria-hidden="true">
+            –
+          </span>
+          <span className="sr-only sm:not-sr-only">Belum ada data</span>
+        </p>
       )}
     </div>
   );

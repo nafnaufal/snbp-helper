@@ -32,7 +32,7 @@ export function SeatsChart() {
         {!meta
           ? Array.from({ length: 6 }, (_, i) => (
               <div key={i} className="flex h-full flex-col justify-end">
-                <div style={{ height: `${40 + i * 7}%` }} className="animate-pulse rounded-t-[3px] bg-ink/[0.06]" />
+                <div style={{ height: `${40 + i * 7}%` }} className="animate-pulse bg-ink/[0.06]" />
                 <p className="border-t border-ink pt-2 pb-5 text-xs text-transparent sm:text-[13px]">0</p>
               </div>
             ))
@@ -45,7 +45,7 @@ export function SeatsChart() {
                     <span className="hidden sm:inline">{formatInt(d.capacity)}</span>
                   </p>
                   <div
-                    className={cx('mt-1.5 rounded-t-[3px]', isLast ? 'bg-accent' : 'bg-ink/15')}
+                    className={cx('mt-1.5', isLast ? 'bg-accent' : 'bg-ink/15')}
                     style={{ height: `${(d.capacity / max) * 78}%` }}
                   />
                   <p className="border-t border-ink pt-2 pb-5 text-xs text-muted sm:text-[13px]">{d.year}</p>

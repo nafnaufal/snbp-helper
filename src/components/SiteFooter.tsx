@@ -9,7 +9,7 @@ export function SiteFooter() {
     <footer className="bg-tint">
       <div className="container-x flex flex-col gap-3 py-10 text-[13px] text-muted sm:flex-row sm:items-center sm:justify-between">
         <p className="flex items-center gap-2 font-semibold text-ink">
-          <span className="size-2.5 rounded-[2px] bg-accent" aria-hidden="true" />
+          <span className="size-2.5 bg-accent" aria-hidden="true" />
           Banding Prodi SNBP
         </p>
         <p>

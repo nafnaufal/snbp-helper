@@ -24,42 +24,70 @@ export function SelectedTray({
           Dipilih <span className="font-semibold text-ink">{selected.length}</span> dari {MAX_SELECTED}
         </p>
 
-        <ol className="scroll-x -mx-1 flex min-w-0 flex-1 gap-2 px-1 py-0.5 sm:grid sm:grid-cols-3">
+        <ol className="grid min-w-0 flex-1 grid-cols-3 gap-2">
           {slots.map((p, idx) => {
             const s = SERIES[idx];
             if (!p) {
               return (
                 <li
                   key={'empty-' + idx}
-                  className="flex h-12 min-w-[10rem] items-center sm:min-w-0 rounded-md border border-dashed border-line-strong px-3 text-[13px] text-faint"
+                  className="flex h-12 min-w-0 items-center border border-dashed border-line-strong px-2.5 text-xs text-faint sm:px-3 sm:text-[13px]"
                 >
-                  {loading ? 'Memuat…' : `${orderLabel(idx)}: kosong`}
+                  <span className="truncate">
+                    {loading ? 'Memuat…' : (
+                      <>
+                        <span className="sm:hidden">{idx < 2 ? `Pilihan ${idx + 1}` : 'Pembanding'}</span>
+                        <span className="hidden sm:inline">{orderLabel(idx)}: kosong</span>
+                      </>
+                    )}
+                  </span>
                 </li>
               );
             }
             return (
-              <li
-                key={p.id}
-                className="flex h-12 min-w-[13rem] items-center sm:min-w-0 gap-2.5 rounded-md border border-line bg-surface pr-1 pl-3 shadow-[0_1px_2px_rgba(0,0,0,0.04)]"
-              >
-                <SeriesMark s={s} size={9} />
-                <div className="min-w-0 flex-1 leading-tight">
-                  <p className="truncate text-[13px] font-semibold" title={`${p.name}, ${p.uni}`}>
-                    {p.name}
+              <li key={p.id} className="min-w-0 border border-line bg-surface">
+                {/* HP: dua baris rapat (PTN + tombol, lalu nama prodi) */}
+                <div className="grid h-12 grid-cols-[1fr_auto] grid-rows-2 items-center pl-2 sm:hidden">
+                  <p className="flex min-w-0 items-center gap-1.5 text-xs font-semibold">
+                    <SeriesMark s={s} size={7} />
+                    <span className="truncate">{uniShortOf(p)}</span>
                   </p>
-                  <p className="truncate text-xs text-muted">
-                    {orderLabel(idx)} · {uniShortOf(p)}
-                  </p>
-                </div>
-                <div className="flex shrink-0 items-center">
-                  {idx > 0 && (
-                    <IconButton label={`Pindahkan ${p.name} ke kiri`} onClick={() => onMove(p.id, -1)}>
-                      <path d="M8.5 3L4.5 7l4 4" />
-                    </IconButton>
-                  )}
-                  <IconButton label={`Hapus ${p.name}`} onClick={() => onRemove(p.id)}>
+                  <IconButton small label={`Hapus ${p.name}`} onClick={() => onRemove(p.id)}>
                     <path d="M4 4l6 6M10 4l-6 6" />
                   </IconButton>
+                  <p className="truncate text-[11px] text-muted" title={`${p.name}, ${p.uni}`}>
+                    {p.name}
+                  </p>
+                  {idx > 0 ? (
+                    <IconButton small label={`Pindahkan ${p.name} ke kiri`} onClick={() => onMove(p.id, -1)}>
+                      <path d="M8.5 3L4.5 7l4 4" />
+                    </IconButton>
+                  ) : (
+                    <span />
+                  )}
+                </div>
+
+                {/* Tablet dan desktop */}
+                <div className="hidden h-12 items-center gap-2.5 pr-1 pl-3 sm:flex">
+                  <SeriesMark s={s} size={9} />
+                  <div className="min-w-0 flex-1 leading-tight">
+                    <p className="truncate text-[13px] font-semibold" title={`${p.name}, ${p.uni}`}>
+                      {p.name}
+                    </p>
+                    <p className="truncate text-xs text-muted">
+                      {orderLabel(idx)} · {uniShortOf(p)}
+                    </p>
+                  </div>
+                  <div className="flex shrink-0 items-center">
+                    {idx > 0 && (
+                      <IconButton label={`Pindahkan ${p.name} ke kiri`} onClick={() => onMove(p.id, -1)}>
+                        <path d="M8.5 3L4.5 7l4 4" />
+                      </IconButton>
+                    )}
+                    <IconButton label={`Hapus ${p.name}`} onClick={() => onRemove(p.id)}>
+                      <path d="M4 4l6 6M10 4l-6 6" />
+                    </IconButton>
+                  </div>
                 </div>
               </li>
             );
@@ -78,16 +106,37 @@ export function SelectedTray({
   );
 }
 
-function IconButton({ children, label, onClick }: { children: React.ReactNode; label: string; onClick: () => void }) {
+function IconButton({
+  children,
+  label,
+  onClick,
+  small,
+}: {
+  children: React.ReactNode;
+  label: string;
+  onClick: () => void;
+  small?: boolean;
+}) {
   return (
     <button
       type="button"
       onClick={onClick}
       aria-label={label}
       title={label}
-      className="grid size-8 place-items-center rounded text-muted transition-colors hover:bg-sunken hover:text-ink"
+      className={cx(
+        'grid place-items-center text-muted transition-colors hover:bg-sunken hover:text-ink',
+        small ? 'h-6 w-7' : 'size-8',
+      )}
     >
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+      <svg
+        width={small ? 12 : 14}
+        height={small ? 12 : 14}
+        viewBox="0 0 14 14"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        aria-hidden="true"
+      >
         {children}
       </svg>
     </button>

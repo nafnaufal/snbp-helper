@@ -154,8 +154,8 @@ function SchoolCardView({ school, onClear }: { school: SchoolDetail; onClear: ()
   const byMajor = quotas.length > 1 || (quotas[0]?.major ?? '') !== '';
 
   return (
-    <article className="rounded-lg border border-line bg-white">
-      <header className="flex items-start justify-between gap-4 border-b border-line p-5">
+    <article className="border-t-2 border-ink">
+      <header className="flex items-start justify-between gap-4 border-b border-line py-5">
         <div className="min-w-0">
           <h3 className="text-lg font-semibold tracking-[-0.015em]">{school.name}</h3>
           <p className="text-[13px] text-muted">
@@ -167,12 +167,12 @@ function SchoolCardView({ school, onClear }: { school: SchoolDetail; onClear: ()
         </button>
       </header>
 
-      <div className="p-5">
+      <div className="py-5">
         <p className="label">Kuota siswa eligible SNBP {year ?? 2027}</p>
         {quotas.length ? (
           <>
             <p className="mt-2 flex items-baseline gap-2">
-              <span className="text-[40px] leading-none font-semibold tracking-[-0.03em]">{formatInt(totalQuota)}</span>
+              <span className="text-[56px] leading-none font-semibold tracking-[-0.04em]">{formatInt(totalQuota)}</span>
               <span className="text-[15px] text-ink-2">siswa</span>
             </p>
             {!byMajor && (
@@ -224,7 +224,7 @@ function SchoolCardView({ school, onClear }: { school: SchoolDetail; onClear: ()
         )}
       </div>
 
-      <div className="grid gap-6 border-t border-line p-5 sm:grid-cols-2">
+      <div className="grid gap-6 border-t border-line py-5 sm:grid-cols-2">
         <div>
           <p className="label">PDSS 2026</p>
           {school.pdss ? (

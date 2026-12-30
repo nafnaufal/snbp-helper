@@ -45,10 +45,10 @@ export function RuleChecker({
       <div
         aria-live="polite"
         className={cx(
-          'mt-6 rounded-lg p-5',
-          verdict.tone === 'ok' && 'bg-ok-soft',
-          verdict.tone === 'danger' && 'bg-danger-soft',
-          verdict.tone === 'neutral' && 'bg-sunken',
+          'mt-6 border-l-4 py-1 pl-5',
+          verdict.tone === 'ok' && 'border-ok',
+          verdict.tone === 'danger' && 'border-danger',
+          verdict.tone === 'neutral' && 'border-line-strong',
         )}
       >
         <p

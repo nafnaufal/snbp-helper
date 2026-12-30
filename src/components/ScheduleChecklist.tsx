@@ -140,7 +140,7 @@ function ScheduleList({ schedule }: { schedule: ScheduleItem[] }) {
               {(status === 'now' || key === firstUpcoming) && (
                 <span
                   className={cx(
-                    'ml-2 rounded px-1.5 py-0.5 text-xs font-medium whitespace-nowrap',
+                    'ml-2 px-1.5 py-0.5 text-xs font-medium whitespace-nowrap',
                     status === 'now' ? 'bg-accent text-white' : 'bg-sunken text-ink',
                   )}
                 >

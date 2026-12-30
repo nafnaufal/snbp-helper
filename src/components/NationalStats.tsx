@@ -88,12 +88,12 @@ export function NationalStats() {
           </div>
           <dl className="mt-3 flex flex-wrap gap-x-8 gap-y-1 text-sm">
             <div className="flex items-center gap-2">
-              <span className="size-2.5 rounded-[2px] bg-ink" aria-hidden="true" />
+              <span className="size-2.5 bg-ink" aria-hidden="true" />
               <dt className="text-muted">Pilihan 1</dt>
               <dd className="font-medium tabular-nums">{formatInt(split.first)} siswa</dd>
             </div>
             <div className="flex items-center gap-2">
-              <span className="size-2.5 rounded-[2px] bg-accent" aria-hidden="true" />
+              <span className="size-2.5 bg-accent" aria-hidden="true" />
               <dt className="text-muted">Pilihan 2</dt>
               <dd className="font-medium tabular-nums">{formatInt(split.second)} siswa</dd>
             </div>

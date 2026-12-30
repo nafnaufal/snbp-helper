@@ -13,7 +13,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 h-14 border-b border-ink/10 bg-tint/90 backdrop-blur-md">
       <div className="container-x flex h-full items-center justify-between gap-6">
         <a href="#top" className="flex shrink-0 items-center gap-2 text-[15px] font-semibold tracking-[-0.01em]">
-          <span className="size-3 rounded-[2px] bg-accent" aria-hidden="true" />
+          <span className="size-3 bg-accent" aria-hidden="true" />
           Banding Prodi SNBP
         </a>
         <nav aria-label="Navigasi halaman" className="scroll-x -mr-2 min-w-0">

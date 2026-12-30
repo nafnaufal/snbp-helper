@@ -29,7 +29,7 @@ export function TrendSection({ selected, coverage2026 }: { selected: Program[]; 
       </div>
       <p className="mt-4 max-w-[60ch] text-[15px] text-ink-2">{METRICS[metric].detail}</p>
 
-      <div className="mt-6 rounded-xl border border-line bg-surface p-4 sm:p-6">
+      <div className="mt-6 border-t border-ink pt-5">
         <ul className="mb-4 flex flex-wrap gap-x-5 gap-y-1.5 text-sm">
           {selected.map((p, idx) => (
             <li key={p.id} className="flex items-center gap-2">
