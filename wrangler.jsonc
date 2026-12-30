@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "snbp-helper",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out"
+  },
+  "routes": [
+    { "pattern": "laiblab.my.id", "custom_domain": true },
+    { "pattern": "www.laiblab.my.id", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}
