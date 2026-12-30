@@ -1,0 +1,106 @@
+import type { ReactNode } from 'react';
+import type { SeriesStyle, Tone } from '@/lib/program';
+
+export function cx(...parts: (string | false | null | undefined)[]) {
+  return parts.filter(Boolean).join(' ');
+}
+
+export function SeriesMark({ s, size = 10, className }: { s: SeriesStyle; size?: number; className?: string }) {
+  const h = size / 2;
+  return (
+    <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} aria-hidden="true" className={cx('shrink-0', className)}>
+      {s.shape === 'circle' && <circle cx={h} cy={h} r={h} fill={s.color} />}
+      {s.shape === 'square' && <rect width={size} height={size} rx={1} fill={s.color} />}
+      {s.shape === 'diamond' && <polygon points={`${h},0 ${size},${h} ${h},${size} 0,${h}`} fill={s.color} />}
+    </svg>
+  );
+}
+
+const TONES: Record<Tone, string> = {
+  ok: 'bg-ok-soft text-ok',
+  warn: 'bg-warn-soft text-warn',
+  danger: 'bg-danger-soft text-danger',
+  neutral: 'bg-sunken text-ink-2',
+};
+
+export function Badge({ tone = 'neutral', children }: { tone?: Tone; children: ReactNode }) {
+  return (
+    <span className={cx('inline-flex items-center rounded px-1.5 py-0.5 text-xs font-medium', TONES[tone])}>{children}</span>
+  );
+}
+
+export function NA({ children = 'Tidak ada data' }: { children?: ReactNode }) {
+  return <span className="na">{children}</span>;
+}
+
+export function Section({
+  id,
+  title,
+  desc,
+  children,
+  first,
+}: {
+  id: string;
+  title: string;
+  desc?: ReactNode;
+  children: ReactNode;
+  first?: boolean;
+}) {
+  return (
+    <section
+      id={id}
+      aria-labelledby={`${id}-title`}
+      className={first ? 'pt-10 pb-14 sm:pt-14 sm:pb-20' : 'border-t border-ink py-14 sm:py-20'}
+    >
+      <div className="grid-12 gap-y-8">
+        <header className="col-span-4 sm:col-span-8 lg:col-span-3">
+          <div className="lg:sticky lg:top-32">
+            <h2 id={`${id}-title`} className="text-[28px] leading-tight font-semibold tracking-[-0.025em] sm:text-[32px]">
+              {title}
+            </h2>
+            {desc && <p className="mt-3 max-w-[40ch] text-[15px] leading-relaxed text-muted">{desc}</p>}
+          </div>
+        </header>
+        <div className="col-span-4 min-w-0 sm:col-span-8 lg:col-span-9">{children}</div>
+      </div>
+    </section>
+  );
+}
+
+export function Chevron() {
+  return (
+    <svg className="chev shrink-0" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+      <path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" strokeWidth="1.5" />
+    </svg>
+  );
+}
+
+export function Disclosure({
+  summary,
+  children,
+  defaultOpen,
+  className,
+}: {
+  summary: ReactNode;
+  children: ReactNode;
+  defaultOpen?: boolean;
+  className?: string;
+}) {
+  return (
+    <details className={cx('disclosure', className)} open={defaultOpen}>
+      <summary className="flex items-center justify-between gap-4 py-4 text-[15px] font-medium select-none">
+        <span>{summary}</span>
+        <Chevron />
+      </summary>
+      <div className="pb-4">{children}</div>
+    </details>
+  );
+}
+
+export function EmptyState({ children }: { children: ReactNode }) {
+  return <div className="rounded-lg bg-sunken px-5 py-10 text-center text-[15px] text-muted">{children}</div>;
+}
+
+export function Skeleton({ className }: { className?: string }) {
+  return <div className={cx('animate-pulse rounded-md bg-sunken', className)} />;
+}
