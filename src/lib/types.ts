@@ -113,6 +113,7 @@ export interface Meta {
     ptkinUnconfirmed: number;
   };
   yearTotals: { year: number; capacity: number }[];
+  uniSeats?: [string, number][];
   provinces: string[];
   schoolProvinces: string[];
   degrees: string[];

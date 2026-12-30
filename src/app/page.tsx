@@ -1,5 +1,6 @@
 import { SiteHeader } from '@/components/SiteHeader';
 import { Hero } from '@/components/Hero';
+import { SeatsChart } from '@/components/HeroData';
 import { Workbench } from '@/components/Workbench';
 import { NationalStats } from '@/components/NationalStats';
 import { ScheduleSection } from '@/components/ScheduleChecklist';
@@ -22,7 +23,10 @@ export default function Home() {
         <Workbench />
         <div className="container-x">
           <Section id="nasional" index={6} title="Angka nasional" desc="Total siswa eligible, pendaftar, dan yang diterima SNBP tiga tahun terakhir.">
-            <NationalStats />
+            <SeatsChart />
+            <div className="mt-12">
+              <NationalStats />
+            </div>
           </Section>
           <Section id="jadwal" index={7} title="Jadwal SNPMB 2027" desc="Status tiap tahap mengikuti tanggal hari ini.">
             <ScheduleSection />

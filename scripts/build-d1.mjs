@@ -248,6 +248,17 @@ const meta = {
         WHERE pathway IN ('SNBP', 'SNMPTN') AND capacity IS NOT NULL GROUP BY year ORDER BY year`,
     )
     .all(),
+  // Kursi SNBP per PTN di tahun terbaru, urut terbesar. Dipakai latar hero.
+  uniSeats: db
+    .prepare(
+      `SELECT COALESCE(u.short_name, u.name) AS name, SUM(o.capacity) AS seats
+         FROM program_offerings o JOIN universities u ON u.id = o.university_id
+        WHERE o.pathway = 'SNBP' AND o.capacity IS NOT NULL
+          AND o.year = (SELECT MAX(year) FROM program_offerings WHERE pathway = 'SNBP' AND capacity IS NOT NULL)
+        GROUP BY o.university_id ORDER BY seats DESC`,
+    )
+    .all()
+    .map((r) => [r.name, r.seats]),
   provinces: db
     .prepare(
       `SELECT DISTINCT pr.name FROM universities u JOIN provinces pr ON pr.id = u.province_id ORDER BY pr.name`,

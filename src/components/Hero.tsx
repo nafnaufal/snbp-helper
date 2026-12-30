@@ -1,46 +1,28 @@
-import { cx } from './ui';
-import { HeroData, SeatsChart } from './HeroData';
-
-function GridLines() {
-  return (
-    <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-      <div className="container-x grid-12 h-full">
-        {Array.from({ length: 12 }, (_, i) => (
-          <div
-            key={i}
-            className={cx(
-              'border-l border-ink/[0.07]',
-              i === 3 && 'border-r sm:border-r-0',
-              i === 7 && 'sm:border-r lg:border-r-0',
-              i === 11 && 'lg:border-r',
-              i >= 4 && 'hidden sm:block',
-              i >= 8 && 'sm:hidden lg:block',
-            )}
-          />
-        ))}
-      </div>
-    </div>
-  );
-}
+import { HeroFacts, SeatsSkyline } from './HeroData';
 
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden bg-tint">
-      <GridLines />
-      <div className="container-x relative">
-        <div className="grid-12 items-end gap-y-12 pt-14 sm:pt-20 lg:pt-24">
-          <div className="col-span-4 sm:col-span-8 lg:col-span-6 lg:pb-16">
-            <p className="label">Untuk persiapan SNBP 2027</p>
-            <h1 className="mt-4 text-display font-semibold">
-              Bandingkan
-              <br />
-              prodi SNBP
-            </h1>
-            <p className="mt-6 max-w-[34rem] text-[15px] leading-relaxed sm:text-lg text-ink-2">
+    <section id="top" className="bg-paper">
+      <div className="relative border-b-2 border-ink lg:min-h-[40rem]">
+        <div className="container-x relative z-10">
+          <div className="flex items-baseline justify-between gap-4 pt-8 sm:pt-12 lg:pt-14">
+            <p className="label flex items-center gap-2 text-ink">
+              <span className="size-2 bg-accent" aria-hidden="true" />
+              Untuk persiapan SNBP 2027
+            </p>
+            <p className="label hidden sm:block">Bukan situs resmi SNPMB</p>
+          </div>
+          <h1 className="mt-5 text-[clamp(3.25rem,10.5vw,9.5rem)] leading-[0.86] font-semibold tracking-[-0.055em] sm:mt-8">
+            Bandingkan
+            <br />
+            prodi SNBP
+          </h1>
+          <div className="mt-8 max-w-[30rem] pb-10 sm:mt-10 lg:pb-0">
+            <p className="text-[15px] leading-relaxed text-ink-2 sm:text-lg">
               Cek jumlah kursi, peminat, dan siswa yang diterima tiap prodi dari 2021 sampai 2026. Pilih sampai tiga prodi,
               lalu lihat angkanya berdampingan.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-7 flex flex-wrap gap-3">
               <a href="#cari" className="btn btn-primary h-11 px-5">
                 Cari prodi
               </a>
@@ -48,13 +30,14 @@ export function Hero() {
                 Jadwal SNPMB 2027
               </a>
             </div>
-            <HeroData />
-          </div>
-          <div className="col-span-4 sm:col-span-8 lg:col-span-5 lg:col-start-8">
-            <SeatsChart />
           </div>
         </div>
+        <SeatsSkyline />
+      </div>
+      <div className="container-x">
+        <HeroFacts />
       </div>
     </section>
   );
 }
+
