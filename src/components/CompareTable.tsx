@@ -80,6 +80,7 @@ const ROWS: Row[] = [
       return (
         <>
           {p.accred ? <span className="font-medium">{p.accred}</span> : <NA />}
+          {p.accredSk && <Note>SK {p.accredSk}</Note>}
           <span className="mt-1.5 block">
             <Badge tone={st.tone}>{st.label}</Badge>
           </span>
@@ -97,6 +98,7 @@ const ROWS: Row[] = [
         <>
           <span className="font-medium">{p.progAccred}</span>
           {p.progAccredUntil && <Note>Berlaku sampai {p.progAccredUntil}</Note>}
+          {p.progAccredSk && <Note>SK {p.progAccredSk}</Note>}
           <span className="mt-1.5 block">
             <Badge tone={st.tone}>{st.label}</Badge>
           </span>

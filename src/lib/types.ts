@@ -42,9 +42,11 @@ export interface Program {
   uniStatus: string;
   accred: string;
   accredStatus: string;
+  accredSk?: string | null;
   progAccred?: string | null;
   progAccredStatus?: string | null;
   progAccredUntil?: string | null;
+  progAccredSk?: string | null;
   group: string;
   subjects: Subjects;
   ukt: Ukt | null;
