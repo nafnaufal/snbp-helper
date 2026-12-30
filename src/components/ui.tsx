@@ -59,15 +59,15 @@ export function Section({
         {/* Mobile: nomor di kolom 1, judul dan deskripsi di kolom 2-4. Desktop: kolom kiri 3 dari 12. */}
         <header className="col-span-4 grid grid-cols-4 gap-x-5 sm:col-span-8 sm:grid-cols-8 sm:gap-x-6 lg:col-span-3 lg:block">
           {num && (
-            <p className="col-span-1 pt-1.5 text-[13px] font-semibold tabular-nums sm:pt-2 lg:pt-0" aria-hidden="true">
+            <p className="col-span-1 pt-1 text-xs font-semibold sm:text-[13px] tabular-nums sm:pt-2 lg:pt-0" aria-hidden="true">
               {num}
             </p>
           )}
           <div className={cx('lg:sticky lg:top-32', num ? 'col-span-3 sm:col-span-7 lg:mt-6' : 'col-span-4 sm:col-span-8')}>
-            <h2 id={`${id}-title`} className="text-[28px] leading-[1.05] font-semibold tracking-[-0.03em] sm:text-[32px]">
+            <h2 id={`${id}-title`} className="text-[22px] leading-[1.1] font-semibold tracking-[-0.025em] sm:text-[32px] sm:leading-[1.05] sm:tracking-[-0.03em]">
               {title}
             </h2>
-            {desc && <p className="mt-3 max-w-[40ch] text-[15px] leading-relaxed text-muted">{desc}</p>}
+            {desc && <p className="mt-3 max-w-[40ch] text-sm sm:text-[15px] leading-relaxed text-muted">{desc}</p>}
           </div>
         </header>
         <div className="col-span-4 min-w-0 sm:col-span-8 lg:col-span-9">{children}</div>
@@ -97,7 +97,7 @@ export function Disclosure({
 }) {
   return (
     <details className={cx('disclosure', className)} open={defaultOpen}>
-      <summary className="flex items-center justify-between gap-4 py-4 text-[15px] font-medium select-none">
+      <summary className="flex items-center justify-between gap-4 py-4 text-sm sm:text-[15px] font-medium select-none">
         <span>{summary}</span>
         <Chevron />
       </summary>
@@ -107,7 +107,7 @@ export function Disclosure({
 }
 
 export function EmptyState({ children }: { children: ReactNode }) {
-  return <div className="border-y border-line py-8 text-[15px] text-muted">{children}</div>;
+  return <div className="border-y border-line py-8 text-sm sm:text-[15px] text-muted">{children}</div>;
 }
 
 export function Skeleton({ className }: { className?: string }) {

@@ -33,7 +33,7 @@
   --radius-xl: 0;
   --radius-2xl: 0;
 
-  --text-display: clamp(3.25rem, 6.4vw, 5.5rem);
+  --text-display: clamp(2.75rem, 6vw, 5rem);
   --text-display--line-height: 0.98;
   --text-display--letter-spacing: -0.04em;
 }
@@ -45,7 +45,7 @@
     -webkit-text-size-adjust: 100%;
   }
   body {
-    @apply bg-paper text-[15px] leading-relaxed text-ink antialiased;
+    @apply bg-paper text-sm leading-relaxed sm:text-[15px] text-ink antialiased;
     font-family: var(--font-sans);
     font-variant-numeric: tabular-nums;
   }
@@ -84,7 +84,7 @@
     @apply grid grid-cols-4 gap-x-5 sm:grid-cols-8 sm:gap-x-6 lg:grid-cols-12 lg:gap-x-8;
   }
   .label {
-    @apply text-[13px] leading-snug font-medium text-muted;
+    @apply text-xs leading-snug font-medium text-muted sm:text-[13px];
   }
 
   .btn {
@@ -104,10 +104,10 @@
   }
 
   .field {
-    @apply h-11 w-full rounded-md border border-line-strong bg-surface px-3 text-[15px] text-ink transition-colors placeholder:text-faint hover:border-ink-2 focus:border-ink focus:outline-none;
+    @apply h-11 w-full rounded-md border border-line-strong bg-surface px-3 text-base text-ink transition-colors sm:text-[15px] placeholder:text-faint hover:border-ink-2 focus:border-ink focus:outline-none;
   }
   .select {
-    @apply h-11 w-full appearance-none rounded-md border border-line-strong bg-surface pr-9 pl-3 text-[15px] text-ink transition-colors hover:border-ink-2 focus:border-ink focus:outline-none;
+    @apply h-11 w-full appearance-none rounded-md border border-line-strong bg-surface pr-9 pl-3 text-base text-ink sm:text-[15px] transition-colors hover:border-ink-2 focus:border-ink focus:outline-none;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23171717' stroke-width='1.4'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 0.9rem center;

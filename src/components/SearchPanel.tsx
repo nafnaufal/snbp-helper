@@ -98,7 +98,7 @@ export function SearchPanel({
               setQuery(e.target.value);
                       }}
             placeholder="Contoh: kedokteran ui"
-            className="field h-14 rounded-lg pl-11 text-lg"
+            className="field h-12 pl-11 sm:h-14 sm:text-lg"
           />
         </div>
 
@@ -250,7 +250,7 @@ function Stat({ value, sub }: { value: string | null; sub?: string }) {
   return (
     <div className="text-right">
       {value ? (
-        <p className="text-[15px] leading-snug font-medium">
+        <p className="text-sm sm:text-[15px] leading-snug font-medium">
           {value}
           {sub && <span className="block text-[11px] font-normal text-muted sm:ml-1 sm:inline sm:text-xs">({sub})</span>}
         </p>

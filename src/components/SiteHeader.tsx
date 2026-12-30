@@ -12,7 +12,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 h-14 border-b border-ink/10 bg-tint/90 backdrop-blur-md">
       <div className="container-x flex h-full items-center justify-between gap-6">
-        <a href="#top" className="flex shrink-0 items-center gap-2 text-[15px] font-semibold tracking-[-0.01em]">
+        <a href="#top" className="flex shrink-0 items-center gap-2 text-sm font-semibold sm:text-[15px] tracking-[-0.01em]">
           <span className="size-3 bg-accent" aria-hidden="true" />
           Banding Prodi SNBP
         </a>

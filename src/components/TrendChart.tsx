@@ -120,7 +120,7 @@ export function TrendChart({ selected, metric }: { selected: Program[]; metric: 
   return (
     <div ref={wrapRef} className="relative w-full">
       {!hasAny ? (
-        <div className="grid h-[300px] place-items-center text-[15px] text-muted">
+        <div className="grid h-[300px] place-items-center text-sm sm:text-[15px] text-muted">
           Belum ada data {METRICS[metric].label.toLowerCase()} untuk prodi ini.
         </div>
       ) : (

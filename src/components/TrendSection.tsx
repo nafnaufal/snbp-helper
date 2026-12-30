@@ -27,7 +27,7 @@ export function TrendSection({ selected, coverage2026 }: { selected: Program[]; 
           ))}
         </div>
       </div>
-      <p className="mt-4 max-w-[60ch] text-[15px] text-ink-2">{METRICS[metric].detail}</p>
+      <p className="mt-4 max-w-[60ch] text-sm sm:text-[15px] text-ink-2">{METRICS[metric].detail}</p>
 
       <div className="mt-6 border-t border-ink pt-5">
         <ul className="mb-4 flex flex-wrap gap-x-5 gap-y-1.5 text-sm">

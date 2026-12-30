@@ -31,8 +31,12 @@ export function Hero() {
         <div className="grid-12 items-end gap-y-12 pt-14 sm:pt-20 lg:pt-24">
           <div className="col-span-4 sm:col-span-8 lg:col-span-6 lg:pb-16">
             <p className="label">Untuk persiapan SNBP 2027</p>
-            <h1 className="mt-4 text-display font-semibold">Bandingkan prodi SNBP</h1>
-            <p className="mt-6 max-w-[34rem] text-lg leading-relaxed text-ink-2">
+            <h1 className="mt-4 text-display font-semibold">
+              Bandingkan
+              <br />
+              prodi SNBP
+            </h1>
+            <p className="mt-6 max-w-[34rem] text-[15px] leading-relaxed sm:text-lg text-ink-2">
               Cek jumlah kursi, peminat, dan siswa yang diterima tiap prodi dari 2021 sampai 2026. Pilih sampai tiga prodi,
               lalu lihat angkanya berdampingan.
             </p>

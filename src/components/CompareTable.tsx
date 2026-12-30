@@ -25,7 +25,9 @@ interface Row {
   render: (p: Program) => ReactNode;
 }
 
-const Note = ({ children }: { children: ReactNode }) => <span className="mt-1 block text-[13px] text-muted">{children}</span>;
+const Note = ({ children }: { children: ReactNode }) => (
+  <span className="mt-1 block text-[13px] text-muted [overflow-wrap:anywhere]">{children}</span>
+);
 
 const ROWS: Row[] = [
   {
@@ -33,7 +35,7 @@ const ROWS: Row[] = [
     label: 'Kursi 2026',
     render: (p) => {
       const c = capacity2026(p);
-      return c != null ? <span className="text-2xl font-semibold tracking-tight">{formatInt(c)}</span> : <NA />;
+      return c != null ? <span className="text-xl font-semibold tracking-tight sm:text-2xl">{formatInt(c)}</span> : <NA />;
     },
   },
   {
@@ -43,7 +45,7 @@ const ROWS: Row[] = [
       const r = latestRatio(p);
       return r ? (
         <>
-          <span className="text-2xl font-semibold tracking-tight">{formatRatio(r.value)}</span>
+          <span className="text-xl font-semibold tracking-tight sm:text-2xl">{formatRatio(r.value)}</span>
           <Note>Data {r.year}</Note>
         </>
       ) : (
@@ -154,7 +156,10 @@ function UktCell({ p }: { p: Program }) {
                 <tbody>
                   {t.rows.map((r) => (
                     <tr key={`${r.groupKind}-${r.groupNo}`} className="border-t border-line first:border-t-0">
-                      <td className="py-1 pr-3 text-muted">{groupName(r.groupKind, r.groupNo)}</td>
+                      <td className="py-1 pr-2 text-muted md:pr-3">
+                        <span className="md:hidden">{r.groupKind === 'tarif_tunggal' ? 'Tunggal' : r.groupNo}</span>
+                        <span className="hidden md:inline">{groupName(r.groupKind, r.groupNo)}</span>
+                      </td>
                       <td className="py-1 text-right tabular-nums">{formatRupiah(r.amount)}</td>
                     </tr>
                   ))}
@@ -222,16 +227,24 @@ function groupRows() {
   return groups;
 }
 
-function ColumnHead({ p, idx }: { p: Program; idx: number }) {
+function ColumnHead({ p, idx, compact }: { p: Program; idx: number; compact?: boolean }) {
   const s = SERIES[idx];
   return (
-    <div className="border-t-2 pt-3" style={{ borderColor: s.color }}>
+    <div className="min-w-0 border-t-2 pt-3" style={{ borderColor: s.color }}>
       <p className="flex items-center gap-1.5 text-[13px] text-muted">
         <SeriesMark s={s} size={8} />
         {orderLabel(idx)}
       </p>
-      <p className="mt-1 text-lg leading-snug font-semibold tracking-[-0.015em]">{p.name}</p>
-      <p className="text-sm text-muted">
+      <p
+        className={
+          compact
+            ? 'mt-1 text-sm leading-tight font-semibold tracking-[-0.01em] [overflow-wrap:anywhere]'
+            : 'mt-1 text-lg leading-snug font-semibold tracking-[-0.015em]'
+        }
+      >
+        {p.name}
+      </p>
+      <p className={compact ? 'mt-0.5 text-xs text-muted' : 'text-sm text-muted'}>
         {uniShortOf(p)}, {formatDegree(p.degree)}
       </p>
     </div>
@@ -263,12 +276,13 @@ export function CompareTable({ selected }: { selected: Program[] }) {
     return <EmptyState>Belum ada prodi yang dipilih. Tambahkan dari pencarian di atas.</EmptyState>;
   }
   const groups = groupRows();
+  const cols = { gridTemplateColumns: `repeat(${selected.length}, minmax(0, 1fr))` };
 
   return (
     <>
       {/* Tablet dan desktop */}
       <div className="scroll-x hidden md:block" tabIndex={0} aria-label="Tabel perbandingan prodi">
-        <table className="w-full min-w-[40rem] table-fixed border-collapse text-[15px]">
+        <table className="w-full min-w-[40rem] table-fixed border-collapse text-sm sm:text-[15px]">
           <colgroup>
             <col className="w-[10.5rem]" />
             {selected.map((p) => (
@@ -311,40 +325,29 @@ export function CompareTable({ selected }: { selected: Program[] }) {
         </table>
       </div>
 
-      {/* HP */}
+      {/* HP: kolom tetap berdampingan, semua grup terbuka */}
       <div className="md:hidden">
-        <ol className="grid gap-4">
+        <div className="grid gap-x-3" style={cols}>
           {selected.map((p, idx) => (
-            <li key={p.id}>
-              <ColumnHead p={p} idx={idx} />
-            </li>
+            <ColumnHead key={p.id} p={p} idx={idx} compact />
           ))}
-        </ol>
-        {groups.map((g, gi) => (
-          <details key={g.name} className="disclosure mt-6 border-t border-line" open={gi === 0}>
-            <summary className="flex items-center justify-between py-4 font-semibold">
-              {g.name}
-              <Chevron />
-            </summary>
-            <div className="divide-y divide-line">
-              {g.rows.map((row) => (
-                <div key={row.label} className="py-3.5">
-                  <p className="text-[13px] text-muted">{row.label}</p>
-                  <div className="mt-2 grid gap-3">
-                    {selected.map((p, idx) => (
-                      <div key={p.id} className="grid grid-cols-[5rem_1fr] gap-3">
-                        <span className="flex min-w-0 items-center gap-1.5 self-start pt-0.5 text-[13px] text-muted">
-                          <SeriesMark s={SERIES[idx]} size={8} />
-                          <span className="truncate">{uniShortOf(p)}</span>
-                        </span>
-                        <div className="min-w-0">{row.render(p)}</div>
-                      </div>
-                    ))}
-                  </div>
+        </div>
+        {groups.map((g) => (
+          <div key={g.name} className="mt-8">
+            <h3 className="border-b-2 border-ink pb-2 text-[13px] font-semibold">{g.name}</h3>
+            {g.rows.map((row) => (
+              <div key={row.label} className="border-b border-line py-3">
+                <p className="text-xs text-muted">{row.label}</p>
+                <div className="mt-1.5 grid gap-x-3 text-sm leading-snug" style={cols}>
+                  {selected.map((p) => (
+                    <div key={p.id} className="min-w-0 [overflow-wrap:anywhere]">
+                      {row.render(p)}
+                    </div>
+                  ))}
                 </div>
-              ))}
-            </div>
-          </details>
+              </div>
+            ))}
+          </div>
         ))}
       </div>
 

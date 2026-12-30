@@ -157,7 +157,7 @@ function SchoolCardView({ school, onClear }: { school: SchoolDetail; onClear: ()
     <article className="border-t-2 border-ink">
       <header className="flex items-start justify-between gap-4 border-b border-line py-5">
         <div className="min-w-0">
-          <h3 className="text-lg font-semibold tracking-[-0.015em]">{school.name}</h3>
+          <h3 className="text-base font-semibold tracking-[-0.015em] sm:text-lg">{school.name}</h3>
           <p className="text-[13px] text-muted">
             NPSN {school.npsn} · {place(school)}
           </p>
@@ -172,11 +172,11 @@ function SchoolCardView({ school, onClear }: { school: SchoolDetail; onClear: ()
         {quotas.length ? (
           <>
             <p className="mt-2 flex items-baseline gap-2">
-              <span className="text-[56px] leading-none font-semibold tracking-[-0.04em]">{formatInt(totalQuota)}</span>
-              <span className="text-[15px] text-ink-2">siswa</span>
+              <span className="text-[40px] leading-none font-semibold tracking-[-0.04em] sm:text-[56px]">{formatInt(totalQuota)}</span>
+              <span className="text-sm sm:text-[15px] text-ink-2">siswa</span>
             </p>
             {!byMajor && (
-              <p className="mt-2 text-[15px] text-ink-2">
+              <p className="mt-2 text-sm sm:text-[15px] text-ink-2">
                 {quotas[0].pct}% dari {formatInt(quotas[0].students)} siswa kelas 12
                 {quotas[0].accreditation ? `, akreditasi sekolah ${quotas[0].accreditation}` : ''}.
               </p>
@@ -228,7 +228,7 @@ function SchoolCardView({ school, onClear }: { school: SchoolDetail; onClear: ()
         <div>
           <p className="label">PDSS 2026</p>
           {school.pdss ? (
-            <p className="mt-1.5 text-[15px]">
+            <p className="mt-1.5 text-sm sm:text-[15px]">
               {school.pdss.finalized === 1 ? 'Pengisian nilai selesai' : 'Pengisian nilai tidak tercatat selesai'}
               <span className="block text-[13px] text-muted">Status per {formatIsoDate(school.pdss.checkedAt)}</span>
             </p>
@@ -269,7 +269,7 @@ function Reports({ reports }: { reports: SchoolReport[] }) {
   return (
     <ul className="mt-1.5 space-y-2">
       {totals.slice(0, 3).map((r, i) => (
-        <li key={i} className="text-[15px]">
+        <li key={i} className="text-sm sm:text-[15px]">
           <span className="font-medium">{formatInt(r.accepted)} siswa</span> <span className="text-ink-2">tahun {r.year}</span>
           <span className="block text-[13px] text-muted">
             {[CONFIDENCE[r.confidence], COVERAGE[r.coverage]].filter(Boolean).join(', ')}

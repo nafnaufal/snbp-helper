@@ -78,7 +78,7 @@ export function NationalStats() {
       {split && (
         <div className="mt-12">
           <h3 className="font-semibold">Pilihan 1 atau pilihan 2</h3>
-          <p className="mt-2 max-w-[60ch] text-[15px] leading-relaxed text-ink-2">
+          <p className="mt-2 max-w-[60ch] text-sm sm:text-[15px] leading-relaxed text-ink-2">
             Dari semua yang diterima SNBP {split.year}, {nfPct.format(share)} lolos di pilihan pertama. Pilihan kedua
             tetap dihitung, tapi porsinya kecil.
           </p>

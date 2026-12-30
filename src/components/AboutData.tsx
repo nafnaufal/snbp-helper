@@ -33,7 +33,7 @@ export function AboutData() {
     <div>
       <div className="grid gap-10 md:grid-cols-2 xl:grid-cols-3">
         <Block title="Sumber">
-          <ul className="space-y-3 text-[15px] leading-relaxed text-ink-2">
+          <ul className="space-y-3 text-sm sm:text-[15px] leading-relaxed text-ink-2">
             <li>
               Kursi, peminat, dan jumlah diterima SNMPTN 2021–2022 dan SNBP 2023–2026. Sebagian angka 2026 dari paparan resmi
               SNPMB.
@@ -62,7 +62,7 @@ export function AboutData() {
           </ul>
         </Block>
         <Block title="Menyusul">
-          <dl className="space-y-3 text-[15px] leading-relaxed">
+          <dl className="space-y-3 text-sm sm:text-[15px] leading-relaxed">
             {upcoming.map(([k, v]) => (
               <div key={k}>
                 <dt className="font-medium">{k}</dt>
@@ -72,7 +72,7 @@ export function AboutData() {
           </dl>
         </Block>
         <Block title="Perlu diingat">
-          <ul className="space-y-3 text-[15px] leading-relaxed text-ink-2">
+          <ul className="space-y-3 text-sm sm:text-[15px] leading-relaxed text-ink-2">
             <li>Angka tahun lalu tidak menjamin hasil tahun ini.</li>
             <li>
               Tiap PTN punya cara menilai sendiri (nilai rapor, mapel pendukung, prestasi, rekam jejak sekolah) dan tidak
@@ -87,7 +87,7 @@ export function AboutData() {
         </Block>
       </div>
 
-      <p className="mt-12 border-t border-line pt-6 text-[15px] leading-relaxed text-ink-2">
+      <p className="mt-12 border-t border-line pt-6 text-sm sm:text-[15px] leading-relaxed text-ink-2">
         <span className="font-semibold text-ink">Tidak ada di sini:</span> persentase peluang lolos, passing grade, label aman
         atau ambisius, dan ranking prodi. Cara PTN menilai tidak dibuka, jadi angka seperti itu hanya tebakan.
       </p>

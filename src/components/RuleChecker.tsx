@@ -53,14 +53,14 @@ export function RuleChecker({
       >
         <p
           className={cx(
-            'text-lg font-semibold',
+            'text-base font-semibold sm:text-lg',
             verdict.tone === 'ok' && 'text-ok',
             verdict.tone === 'danger' && 'text-danger',
           )}
         >
           {verdict.title}
         </p>
-        <p className="mt-1 text-[15px] text-ink-2">{verdict.body}</p>
+        <p className="mt-1 text-sm sm:text-[15px] text-ink-2">{verdict.body}</p>
       </div>
 
       <ul className="mt-6 divide-y divide-line border-y border-line">
